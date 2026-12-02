@@ -1,0 +1,10 @@
+{
+  "total": 4000,
+  "translated": 4000,
+  "rate_limited": false,
+  "errors": [],
+  "policy": "Machine translations are labeled. Existing reviewed translations override. Original catalog and frozen study are unchanged.",
+  "manual_renderings": 3,
+  "label_prefixes_cleaned": 1683,
+  "coverage": "4000/4000 work-level Chinese descriptions; machine translations remain labeled"
+}

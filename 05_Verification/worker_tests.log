@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "checks": [
+    "invalid token",
+    "no algorithm leakage",
+    "QA no persistence",
+    "complete ratings required",
+    "IDs validated",
+    "idempotent submit",
+    "admin protected",
+    "CSV six rows per participant",
+    "20-person near-balanced order",
+    "all frozen lane categories and IDs"
+  ],
+  "formal_production_submissions_created": 0
+}

@@ -1,0 +1,308 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>盲评表 · 推荐方案对比</title><style>
+:root{--bg:#f6f7fa;--card:#fff;--ink:#1d2433;--muted:#6b7488;--line:#e4e8f0;--accent:#3b6fd9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:36px 24px 80px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:34px 0 14px;padding-left:11px;border-left:4px solid var(--accent)}
+h3{font-size:15px;margin:20px 0 10px}
+.sub{color:var(--muted);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:14px 0;box-shadow:0 1px 3px rgba(20,30,60,.04)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{background:#f0f3f9;font-weight:600;color:#3a4457;white-space:nowrap}
+tr:hover td{background:#fafbfe}
+.badge{display:inline-block;padding:2px 9px;border-radius:20px;background:#eaf0ff;color:#2b57b8;font-size:12px;margin-right:6px}
+.kpi{font-size:22px;font-weight:700;color:var(--accent)}
+.kpi-label{font-size:12px;color:var(--muted)}
+.note{background:#fff8e9;border:1px solid #f2dfae;border-radius:8px;padding:12px 15px;color:#6a5320;font-size:13px}
+.charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:12px}
+.chart{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.case{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin:12px 0}
+.case .q{font-weight:600}
+.reason{color:#4a5364;font-size:13px}
+.tag{display:inline-block;background:#eef2fa;border-radius:5px;padding:1px 7px;margin:2px 4px 2px 0;font-size:12px;color:#40527a}
+ul{margin:6px 0 6px 20px;padding:0}li{margin:3px 0}
+.footer{color:var(--muted);font-size:12px;margin-top:40px;text-align:center}
+code{background:#eef1f7;padding:1px 5px;border-radius:4px;font-size:12px}
+
+.trial{border:1px solid var(--line);border-radius:12px;background:#fff;padding:18px 20px;margin:14px 0}
+.list{border:1px solid var(--line);border-radius:9px;padding:12px 14px;margin:10px 0;background:#fafbfe}
+.list h4{margin:0 0 6px;font-size:14px}
+.rating{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:8px;font-size:13px}
+.rating label{display:flex;gap:5px;align-items:center}
+input[type=number]{width:58px;padding:3px 6px;border:1px solid var(--line);border-radius:5px}
+button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:10px 20px;font-size:14px;cursor:pointer}
+.hint{color:var(--muted);font-size:12px}
+</style></head><body><div class="wrap">
+<h1>推荐方案盲评表</h1>
+<p class="sub">共 10 组 · 每组 3 个列表 · 参与者不知道算法名称，列表顺序已随机排列。
+请如实评分；参与人数与局限需在实验报告中说明。</p>
+<div class="note">评分保存：点击页面底部「导出评分」会下载一个 JSON 文件，把它交给 B 同学汇总即可。
+也可以直接用 <code>outputs/blind_evaluation.csv</code> 纸质版。</div>
+<div class="trial" data-trial="T01" data-work="jw_ts254568">
+<h3>第 1 组 · 当前作品《The Last Word》<span class="badge">真人剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L1516">
+<h4>列表甲</h4><ol><li>Death at a Funeral <span class="tag">真人电影</span></li><li>Silverton Siege <span class="tag">真人电影</span></li><li>City of Ghosts <span class="tag">动画剧集</span></li><li>Despite Everything <span class="tag">真人电影</span></li><li>Zig and Sharko <span class="tag">动画剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L1411">
+<h4>列表乙</h4><ol><li>Death at a Funeral <span class="tag">真人电影</span></li><li>Silverton Siege <span class="tag">真人电影</span></li><li>Despite Everything <span class="tag">真人电影</span></li><li>London Has Fallen <span class="tag">真人电影</span></li><li>City of Ghosts <span class="tag">动画剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L1832">
+<h4>列表丙</h4><ol><li>Death at a Funeral <span class="tag">真人电影</span></li><li>Despite Everything <span class="tag">真人电影</span></li><li>London Has Fallen <span class="tag">真人电影</span></li><li>Silverton Siege <span class="tag">真人电影</span></li><li>Quién te cantará <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T02" data-work="jw_ts33840">
+<h3>第 2 组 · 当前作品《Nagi-Asu: A Lull in the Sea》<span class="badge">动画剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L2026">
+<h4>列表甲</h4><ol><li>His House <span class="tag">真人电影</span></li><li>The Cave <span class="tag">真人电影</span></li><li>Octonauts and the Caves of Sac Actun <span class="tag">动画电影</span></li><li>Mr. Peabody &amp; Sherman <span class="tag">动画电影</span></li><li>Cloudy with a Chance of Meatballs <span class="tag">动画电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L2993">
+<h4>列表乙</h4><ol><li>His House <span class="tag">真人电影</span></li><li>The Barrier <span class="tag">真人剧集</span></li><li>Familiar Wife <span class="tag">真人剧集</span></li><li>The Sea Beast <span class="tag">动画电影</span></li><li>And Breathe Normally <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L1908">
+<h4>列表丙</h4><ol><li>His House <span class="tag">真人电影</span></li><li>The Barrier <span class="tag">真人剧集</span></li><li>Familiar Wife <span class="tag">真人剧集</span></li><li>Hello, Me! <span class="tag">真人剧集</span></li><li>Another Miss Oh <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T03" data-work="jw_ts4">
+<h3>第 3 组 · 当前作品《Breaking Bad》<span class="badge">真人剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L6662">
+<h4>列表甲</h4><ol><li>Paddleton <span class="tag">真人电影</span></li><li>Mudbound <span class="tag">真人电影</span></li><li>Blue Period <span class="tag">动画剧集</span></li><li>Coin Heist <span class="tag">真人电影</span></li><li>Twin Murders: The Silence of the White City <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L7840">
+<h4>列表乙</h4><ol><li>Paddleton <span class="tag">真人电影</span></li><li>Mudbound <span class="tag">真人电影</span></li><li>Blue Period <span class="tag">动画剧集</span></li><li>Coin Heist <span class="tag">真人电影</span></li><li>Twin Murders: The Silence of the White City <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L3055">
+<h4>列表丙</h4><ol><li>Paddleton <span class="tag">真人电影</span></li><li>Mudbound <span class="tag">真人电影</span></li><li>Blue Period <span class="tag">动画剧集</span></li><li>Linewatch <span class="tag">真人电影</span></li><li>Mucho Mucho Amor: The Legend of Walter Mercado <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T04" data-work="jw_tm1141346">
+<h3>第 4 组 · 当前作品《StarBeam: Beaming in the New Year》<span class="badge">动画电影</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L3659">
+<h4>列表甲</h4><ol><li>Zoey 101 <span class="tag">真人剧集</span></li><li>Pac-Man and the Ghostly Adventures <span class="tag">动画剧集</span></li><li>Care Bears and Cousins <span class="tag">动画剧集</span></li><li>Svaha: The Sixth Finger <span class="tag">真人电影</span></li><li>Diablero <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L1224">
+<h4>列表乙</h4><ol><li>Pac-Man and the Ghostly Adventures <span class="tag">动画剧集</span></li><li>Zoey 101 <span class="tag">真人剧集</span></li><li>Death at a Funeral <span class="tag">真人电影</span></li><li>Teenage Bounty Hunters <span class="tag">真人剧集</span></li><li>The Hollow <span class="tag">动画剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L9395">
+<h4>列表丙</h4><ol><li>Zoey 101 <span class="tag">真人剧集</span></li><li>Pac-Man and the Ghostly Adventures <span class="tag">动画剧集</span></li><li>Care Bears and Cousins <span class="tag">动画剧集</span></li><li>Svaha: The Sixth Finger <span class="tag">真人电影</span></li><li>The Hollow <span class="tag">动画剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T05" data-work="jw_ts42127">
+<h3>第 5 组 · 当前作品《The Windsors》<span class="badge">真人剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L1883">
+<h4>列表甲</h4><ol><li>Strong Island <span class="tag">真人电影</span></li><li>Ever After High <span class="tag">动画剧集</span></li><li>DOTA: Dragon&#x27;s Blood <span class="tag">动画剧集</span></li><li>Rang De Basanti <span class="tag">真人电影</span></li><li>Barbie: Princess Adventure <span class="tag">动画电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L8829">
+<h4>列表乙</h4><ol><li>Strong Island <span class="tag">真人电影</span></li><li>Ever After High <span class="tag">动画剧集</span></li><li>DOTA: Dragon&#x27;s Blood <span class="tag">动画剧集</span></li><li>A Christmas Prince: The Royal Baby <span class="tag">真人电影</span></li><li>Rang De Basanti <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L2480">
+<h4>列表丙</h4><ol><li>Barbie: Princess Adventure <span class="tag">动画电影</span></li><li>Octonauts <span class="tag">动画剧集</span></li><li>L.O.L. Surprise: The Movie <span class="tag">动画电影</span></li><li>Rang De Basanti <span class="tag">真人电影</span></li><li>Prayers for the Stolen <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T06" data-work="jw_ts281225">
+<h3>第 6 组 · 当前作品《Wrong Side of the Tracks》<span class="badge">真人剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L9574">
+<h4>列表甲</h4><ol><li>The Railway Man <span class="tag">真人电影</span></li><li>Te3n <span class="tag">真人电影</span></li><li>Raat Akeli Hai <span class="tag">真人电影</span></li><li>Jingle Jangle: A Christmas Journey <span class="tag">真人电影</span></li><li>Murder by the Coast <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L6492">
+<h4>列表乙</h4><ol><li>Kate <span class="tag">真人电影</span></li><li>Ava <span class="tag">真人电影</span></li><li>The Takedown <span class="tag">真人电影</span></li><li>Triple Frontier <span class="tag">真人电影</span></li><li>Doctor <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L7925">
+<h4>列表丙</h4><ol><li>Kate <span class="tag">真人电影</span></li><li>Ava <span class="tag">真人电影</span></li><li>The Takedown <span class="tag">真人电影</span></li><li>Triple Frontier <span class="tag">真人电影</span></li><li>Doctor <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T07" data-work="jw_ts241248">
+<h3>第 7 组 · 当前作品《Cocomelon》<span class="badge">动画剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L4131">
+<h4>列表甲</h4><ol><li>Brainchild <span class="tag">真人剧集</span></li><li>Super Monsters: Once Upon a Rhyme <span class="tag">动画电影</span></li><li>Persona <span class="tag">真人剧集</span></li><li>Fun Mom Dinner <span class="tag">真人电影</span></li><li>The Baby-Sitters Club <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L8221">
+<h4>列表乙</h4><ol><li>Brainchild <span class="tag">真人剧集</span></li><li>Super Monsters: Once Upon a Rhyme <span class="tag">动画电影</span></li><li>Persona <span class="tag">真人剧集</span></li><li>Fun Mom Dinner <span class="tag">真人电影</span></li><li>Yes Day <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L2839">
+<h4>列表丙</h4><ol><li>Brainchild <span class="tag">真人剧集</span></li><li>Super Monsters: Once Upon a Rhyme <span class="tag">动画电影</span></li><li>Pihu <span class="tag">真人电影</span></li><li>The Baby-Sitters Club <span class="tag">真人剧集</span></li><li>Yes Day <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T08" data-work="jw_ts11397">
+<h3>第 8 组 · 当前作品《Adventures of Sonic the Hedgehog》<span class="badge">动画剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L2339">
+<h4>列表甲</h4><ol><li>Latte and the Magic Waterstone <span class="tag">动画电影</span></li><li>Mind Game <span class="tag">真人剧集</span></li><li>Aunty Donna&#x27;s Big Ol House of Fun <span class="tag">真人剧集</span></li><li>L.O.L. Surprise: The Movie <span class="tag">动画电影</span></li><li>Pinkfong &amp; Baby Shark&#x27;s Space Adventure <span class="tag">动画电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L7769">
+<h4>列表乙</h4><ol><li>Latte and the Magic Waterstone <span class="tag">动画电影</span></li><li>L.O.L. Surprise: The Movie <span class="tag">动画电影</span></li><li>We Can Be Heroes <span class="tag">真人电影</span></li><li>Lost in Space <span class="tag">真人剧集</span></li><li>Wynonna Earp <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L3267">
+<h4>列表丙</h4><ol><li>Latte and the Magic Waterstone <span class="tag">动画电影</span></li><li>L.O.L. Surprise: The Movie <span class="tag">动画电影</span></li><li>We Can Be Heroes <span class="tag">真人电影</span></li><li>Lost in Space <span class="tag">真人剧集</span></li><li>Wynonna Earp <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T09" data-work="jw_tm425138">
+<h3>第 9 组 · 当前作品《Godzilla: The Planet Eater》<span class="badge">动画电影</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L9765">
+<h4>列表甲</h4><ol><li>Alice in Borderland <span class="tag">真人剧集</span></li><li>I, Frankenstein <span class="tag">真人电影</span></li><li>Bakugan: Battle Planet <span class="tag">动画剧集</span></li><li>Vampire Knight <span class="tag">动画剧集</span></li><li>Creeped Out <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L5237">
+<h4>列表乙</h4><ol><li>Alice in Borderland <span class="tag">真人剧集</span></li><li>I, Frankenstein <span class="tag">真人电影</span></li><li>Vampire Knight <span class="tag">动画剧集</span></li><li>Bakugan: Battle Planet <span class="tag">动画剧集</span></li><li>Godzilla Singular Point <span class="tag">动画剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L2687">
+<h4>列表丙</h4><ol><li>Alice in Borderland <span class="tag">真人剧集</span></li><li>The 100 <span class="tag">真人剧集</span></li><li>Neon Genesis Evangelion <span class="tag">动画剧集</span></li><li>Cargo <span class="tag">真人电影</span></li><li>Jiu Jitsu <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div><div class="trial" data-trial="T10" data-work="jw_ts86021">
+<h3>第 10 组 · 当前作品《Molang》<span class="badge">动画剧集</span></h3>
+<p class="hint">请分别给下面三个推荐列表打分（1=很低，5=很高）。列表顺序已随机，算法名称已隐藏。</p>
+<div class="list" data-code="L9382">
+<h4>列表甲</h4><ol><li>Raajneeti <span class="tag">真人电影</span></li><li>Close Enemies <span class="tag">真人电影</span></li><li>The Neighbor <span class="tag">真人剧集</span></li><li>The Perfect Mother <span class="tag">真人剧集</span></li><li>Sparking Joy with Marie Kondo <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L3220">
+<h4>列表乙</h4><ol><li>How I Became a Super Hero <span class="tag">真人电影</span></li><li>A Monster Calls <span class="tag">动画电影</span></li><li>Dragon Rider <span class="tag">动画电影</span></li><li>Despite Everything <span class="tag">真人电影</span></li><li>Grown Ups <span class="tag">真人电影</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div><div class="list" data-code="L2099">
+<h4>列表丙</h4><ol><li>How I Became a Super Hero <span class="tag">真人电影</span></li><li>A Monster Calls <span class="tag">动画电影</span></li><li>Despite Everything <span class="tag">真人电影</span></li><li>Dragon Rider <span class="tag">动画电影</span></li><li>Call My Agent! <span class="tag">真人剧集</span></li></ol>
+<div class="rating">
+  <label>相关性 <input type="number" min="1" max="5" value="3" class="r" data-m="relevance"></label>
+  <label>多样性 <input type="number" min="1" max="5" value="3" class="r" data-m="diversity"></label>
+  <label>发现意愿 <input type="number" min="1" max="5" value="3" class="r" data-m="discovery"></label>
+  <label><input type="checkbox" class="tried" style="width:auto"> 有此前不了解、但愿意尝试的作品</label>
+</div></div></div>
+<div class="card"><button onclick="exportScores()">导出评分 JSON</button>
+<span class="hint" style="margin-left:12px">数据仅保存在本机浏览器，不会上传到任何服务器。</span></div>
+<script>
+function exportScores(){
+  const out = {"meta": {"seed": 42, "n_trials": 10, "n_strategies": 3, "lane": "cross", "generated_at": "2026-11-27T11:29:09", "note": "列表顺序已随机，算法名称已隐藏；匿名码对应关系见 blind_mapping.json（勿给参与者）。"}, "records": []};
+  document.querySelectorAll('.trial').forEach(tr => {
+    const tid = tr.dataset.trial;
+    tr.querySelectorAll('.list').forEach(li => {
+      const rec = {"trial_id": tid, "work_id": tr.dataset.work,
+                   "list_code": li.dataset.code, "list_display": li.querySelector('h4').textContent};
+      li.querySelectorAll('input.r').forEach(inp => rec[inp.dataset.m] = Number(inp.value));
+      rec["novel_try"] = li.querySelector('input.tried').checked;
+      out.records.push(rec);
+    });
+  });
+  const blob = new Blob([JSON.stringify(out, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'blind_scores.json'; a.click();
+}
+</script>
+<div class="footer">B 同学 · 实验分析 ｜ 面向兴趣拓展的影视作品发现与推荐系统</div>
+</div></body></html>

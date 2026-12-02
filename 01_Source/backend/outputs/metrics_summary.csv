@@ -1,0 +1,4 @@
+﻿strategy,n_samples,n_items,relevance_mean,relevance_top3,evidence_coverage,ild,genre_coverage,concept_coverage,category_coverage,series_repeat_rate,discovery_proxy,cross_novel_ratio,rare_ratio,elapsed_ms,strategy_label
+baseline,80,5.0,0.09559,0.109679,1.0,0.88238,7.7875,5.2625,1.6125,0.03125,0.611914,0.355,0.5125,0.684425,基础相似推荐
+diverse,80,5.0,0.189822,0.210176,1.0,0.845336,8.2,5.4375,1.9,0.004167,0.609156,0.38,0.5075,21.439625,向量 + 多样性重排
+vector,80,5.0,0.196208,0.215185,1.0,0.819169,7.525,5.225,1.475,0.048333,0.597357,0.36,0.49,0.63615,文本向量推荐

@@ -1,0 +1,18 @@
+2026-12-02提交副本检查
+核心算法与盲测：28项通过；B模块：24项通过；本机HTTP/资源：59项通过。
+页面DOM交互、双语/离线备份、Worker模拟、A原始清洗重建、4000部内容/3927图片完整解码、V1冻结600展示与CSV120行核验均通过，具体条目见同目录JSON与日志。
+测试在本机临时SQLite和回环服务进行，不写正式研究数据库，不生成真实受试者记录。首次受限沙箱阻止了回环连接；允许本机访问后完整重跑通过。不是把网络权限失败隐藏成产品通过。
+没有在本次重新逐条人工审校全部译文、辨识每张海报，或用实体手机逐机验收；不能证明所有浏览器零缺陷。73部无可靠海报，V2暂无新的人评。
+
+复现（在01_Source目录）：
+python -m unittest test_discovery test_study_server -v
+python handoff_check.py --output provenance/reviewer_http.json
+python feedback_report.py
+python verify_project.py
+进入backend：python -m unittest discover -s tests -v
+可选Node DOM测试见ui-tests/README.txt；Worker模拟：node hosted-study/test-worker.mjs。
+A清洗：进入data-preparation运行python build.py source.zip；输出独立保存，不直接覆盖修正后的集成输入。
+B重新构建/离线实验：进入backend运行python -m recsys build；python -m recsys experiment。注意这会改写产物，先复制一份以保留本次快照。
+运行完整Demo只需Python3.10+标准库，无需npm或外部依赖；海报审计使用了Pillow，运行Demo不需要Pillow。
+原B实验与V1人评是不同结果；重新跑离线实验不能更新或替代真实评分。
+本包更换公开演练凭据后独立验收，不包含历史正式服务绑定；真实研究内容在按匿名ID规范化后摘要完全相同。

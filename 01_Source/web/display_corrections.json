@@ -1,0 +1,8 @@
+{
+  "jw_tm92641": {
+    "remove_genres": ["music", "音乐"],
+    "reason": "The raw snapshot incorrectly labels Inception as music; do not propagate this label into V2 scoring or visible cards.",
+    "source": "https://www.imdb.com/title/tt1375666/",
+    "scope": "V2 product/display only; original data, B features, V1 frozen study and answers remain unchanged."
+  }
+}

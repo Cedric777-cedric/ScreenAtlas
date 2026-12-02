@@ -1,0 +1,34 @@
+[127.0.0.1] "GET /api/health HTTP/1.1" 200 -
+[127.0.0.1] "GET /api/recommend?id=S0000&strategy=diverse&exploration=0.8&k=3 HTTP/1.1" 200 -
+[127.0.0.1] "GET /api/categories HTTP/1.1" 200 -
+[127.0.0.1] "GET /api/strategies HTTP/1.1" 200 -
+test_batch_pregeneration (test_llm_reason.TestPolishIntegration.test_batch_pregeneration) ... ok
+test_default_provider_keeps_template (test_llm_reason.TestPolishIntegration.test_default_provider_keeps_template) ... ok
+test_hallucination_falls_back_to_template (test_llm_reason.TestPolishIntegration.test_hallucination_falls_back_to_template) ... ok
+test_legacy_two_argument_polisher (test_llm_reason.TestPolishIntegration.test_legacy_two_argument_polisher) ... ok
+test_live_call_then_cache_hit (test_llm_reason.TestPolishIntegration.test_live_call_then_cache_hit) ... ok
+test_no_key_never_calls_network (test_llm_reason.TestPolishIntegration.test_no_key_never_calls_network) ... ok
+test_online_cache_only_reads_pregenerated (test_llm_reason.TestPolishIntegration.test_online_cache_only_reads_pregenerated) ... ok
+test_accepts_clean_rewrite (test_llm_reason.TestPolishValidation.test_accepts_clean_rewrite) ... ok
+test_allows_known_work_title_only (test_llm_reason.TestPolishValidation.test_allows_known_work_title_only) ... ok
+test_blocks_hollow_rewrite (test_llm_reason.TestPolishValidation.test_blocks_hollow_rewrite) ... ok
+test_blocks_new_numbers_and_markup (test_llm_reason.TestPolishValidation.test_blocks_new_numbers_and_markup) ... ok
+test_length_and_empty (test_llm_reason.TestPolishValidation.test_length_and_empty) ... ok
+test_number_inside_allowed_title_is_fine (test_llm_reason.TestPolishValidation.test_number_inside_allowed_title_is_fine)
+作品名自带数字（Victim Number 8）不算新增事实。 ... ok
+test_parse_batch (test_llm_reason.TestPolishValidation.test_parse_batch) ... ok
+test_column_alias_mapping (test_smoke.TestDataContract.test_column_alias_mapping) ... ok
+test_dimension_separation_and_missing (test_smoke.TestDataContract.test_dimension_separation_and_missing) ... ok
+test_multi_format_sources (test_smoke.TestDataContract.test_multi_format_sources) ... ok
+test_scalar_parsers (test_smoke.TestDataContract.test_scalar_parsers) ... ok
+test_endpoints (test_smoke.TestHTTP.test_endpoints) ... ok
+test_experiment_outputs (test_smoke.TestRecommendation.test_experiment_outputs) ... ok
+test_exploration_changes_ranking (test_smoke.TestRecommendation.test_exploration_changes_ranking) ... ok
+test_health (test_smoke.TestRecommendation.test_health) ... ok
+test_search_explain_categories_feedback (test_smoke.TestRecommendation.test_search_explain_categories_feedback) ... ok
+test_three_strategies_two_lanes (test_smoke.TestRecommendation.test_three_strategies_two_lanes) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 16.696s
+
+OK

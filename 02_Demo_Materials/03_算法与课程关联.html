@@ -1,0 +1,33 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>算法与课程关联</title><style>body{font:17px/1.85 system-ui,"Microsoft YaHei";max-width:1050px;margin:36px auto;padding:24px;background:#0d151d;color:#edf3ef}h1,h2,a{color:#b8e2c5}pre{white-space:pre-wrap;font:inherit;background:#16232c;padding:24px;border-radius:14px}a{overflow-wrap:anywhere}li{margin:12px 0}.notice{background:#463720;padding:20px;border-radius:12px}small{color:#acb9bf}@media print{body{background:white;color:#14272c}pre{background:white}h1,h2,a{color:#143e32}}</style><h1>算法与课程关联</h1><pre>技术说明与课程内容对应（当前提交版本）
+
+研究问题
+输入一部喜欢的作品，在保证内容联系的同时发现不同作品形态。作品形态（电影/剧集）与表现形式（真人/动画）是分类维度；“同类”要求两维均相同，“跨类”至少一维不同。科幻/犯罪等是内容题材，不能与上述维度混为一谈。
+
+1. KDD流程与数据预处理（introDM课程）
+A从公开Netflix/JustWatch历史快照的titles与credits按ID连接，做Unicode及空白归一化、ID/IMDb去重、缺失检查、演职员聚合和四类采样，5850条原始作品筛选为4000条。小类别优先保留带来抽样偏差，不能代表全部影视艺术。
+原A快照将The Flash(2014)误归动画；集成阶段记录纠错，真人剧集1534→1535、动画剧集400→399。A原始输出与集成数据分别保留，不覆盖原始记录。数据清洗、集成、选择、变换、挖掘、评价、展示构成完整KDD链条。
+
+2. 高维表示与相似性搜索（DM / similar课程）
+B按字段权重构造文本特征，使用TF-IDF、概念词典与语料共现扩展，L2归一化后以稀疏余弦比较。配置text.tokenizer=english、representation.backend=concept；可选LSA/transformer/external不是当前默认。
+基础方案利用标签/题材/主创等结构化相似；余弦与集合Jaccard分别适合文本向量和离散属性。B用倒排索引及离线候选缓存减少在线计算，不声称本项目实现了课堂上的MinHash/LSH。中英文显示文本是显示层，不改变V1原始特征。
+
+3. 推荐与多样性优化
+V1有baseline、vector、diverse三方案。diverse采用MMR思想，权衡候选与起点相关性及与已选作品的冗余；探索越高，允许更大的内容差异。不是随机抽片，也不保证每个小步长都会更换作品。
+V2另有discovery.py：内容线索词典、题材、B文本向量与小权重评分组合；在相关性下限内做探索重排，辅以质量和误关联惩罚。V2用启发式线索，不是预训练语义模型；当前V2仍会扫描候选，不把B的缓存复杂度描述套到V2上。
+产品层提供0–100显式数值、三档快捷控制、新增/保留数量、换批和排除；已看/想看仅保存在当前浏览器，不是全站用户画像或协同过滤。
+
+4. 可解释性与实证评价
+每条推荐返回理由和结构化证据，来源字段可检查。当前默认理由是离线模板。B另实现可选离线LLM润色并保留Qwen调用/缓存记录；此可选实验不能说明当前网站在线用LLM作推荐。
+离线40个起点×两栏比较相关分、ILD、类别覆盖、系列重复与耗时等；这些是内部代理指标，不是准确率或人类满意度。
+V1真实盲测20人，四起点各5人，每人三方案×两栏共6条评价，共120行。全局方案位置分布6或7次，逐种子并非完全平衡；不是每个人独立随机分配。每栏显示5部，共600次展示，作品可重复。
+评分1–5：相关性与多样性；发现意愿为“此前不了解、读完简介愿意尝试”的勾选比例。CSV与冻结的ID/顺序/映射逐条核对。重复阅读、便利样本、每起点仅5人及同人多评分相关限制推断。V1多样性方案并未全面胜出；V2尚无人评。
+
+5. 系统实现与复现
+Python标准库HTTP服务、SQLite盲测、原生JS/CSS页面，主Demo不依赖外部API。3927张海报本地缓存，73部缺图使用文字封面；4000部中文简介含机器译文，保留来源英文、名称暂译标记及来源链接。
+核心：backend/recsys、discovery.py、server.py、web；数据流水线：data-preparation；盲测：study_server.py、study、feedback_report.py；备份生成：make_backup.py。
+冻结研究与改进产品分别管理；只给课程演练副本更换访问凭据，不重写真实评分或原正式数据库。
+
+课程关联重点
+introDM：KDD流程与问题定义；DM：多类型属性、集合相似；similar：高维稀疏表示与余弦相似/候选召回；项目建议中的Recommendation Systems：候选召回、排序、可控多样性及人评。
+本项目没有实现社区发现、图神经网络、流式Sketch或差分隐私机制，不将课程中未使用的方法冒称为已实现。
+</pre></html>

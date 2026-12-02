@@ -1,0 +1,33 @@
+test_actual_slider_membership_changes (test_discovery.TestDiscovery.test_actual_slider_membership_changes) ... ok
+test_all_catalog_has_chinese_descriptions (test_discovery.TestDiscovery.test_all_catalog_has_chinese_descriptions) ... ok
+test_ambitious_musician_and_metaphorical_nightmare_not_dreams (test_discovery.TestDiscovery.test_ambitious_musician_and_metaphorical_nightmare_not_dreams) ... ok
+test_another_batch_excludes_all_previous_works (test_discovery.TestDiscovery.test_another_batch_excludes_all_previous_works) ... ok
+test_cancer_alone_does_not_promote_medical_sitcom (test_discovery.TestDiscovery.test_cancer_alone_does_not_promote_medical_sitcom) ... ok
+test_category_boundaries_and_unique_results (test_discovery.TestDiscovery.test_category_boundaries_and_unique_results) ... ok
+test_frozen_v1_and_raw_catalog_preserved (test_discovery.TestDiscovery.test_frozen_v1_and_raw_catalog_preserved) ... ok
+test_horror_filter (test_discovery.TestDiscovery.test_horror_filter) ... ok
+test_invalid_parameters (test_discovery.TestDiscovery.test_invalid_parameters) ... ok
+test_20_submissions_export_120_rows (test_study_server.TestStandaloneStudy.test_20_submissions_export_120_rows) ... ok
+test_admin_protection (test_study_server.TestStandaloneStudy.test_admin_protection) ... ok
+test_boolean_rating_rejected (test_study_server.TestStandaloneStudy.test_boolean_rating_rejected) ... ok
+test_cached_image_is_public_but_only_known_ids (test_study_server.TestStandaloneStudy.test_cached_image_is_public_but_only_known_ids) ... ok
+test_concurrent_duplicate (test_study_server.TestStandaloneStudy.test_concurrent_duplicate) ... ok
+test_export_six_rows_and_formula_neutralization (test_study_server.TestStandaloneStudy.test_export_six_rows_and_formula_neutralization) ... ok
+test_idempotency_and_restart (test_study_server.TestStandaloneStudy.test_idempotency_and_restart) ... ok
+test_incomplete_ratings_rejected (test_study_server.TestStandaloneStudy.test_incomplete_ratings_rejected) ... ok
+test_invalid_token (test_study_server.TestStandaloneStudy.test_invalid_token) ... ok
+test_invitation_rebase_preserves_tokens (test_study_server.TestStandaloneStudy.test_invitation_rebase_preserves_tokens) ... ok
+test_lightweight_page_uses_local_lazy_posters (test_study_server.TestStandaloneStudy.test_lightweight_page_uses_local_lazy_posters) ... ok
+test_out_of_range_rating (test_study_server.TestStandaloneStudy.test_out_of_range_rating) ... ok
+test_overlong_comment_rejected (test_study_server.TestStandaloneStudy.test_overlong_comment_rejected) ... ok
+test_p20_and_target (test_study_server.TestStandaloneStudy.test_p20_and_target) ... ok
+test_private_files_not_served (test_study_server.TestStandaloneStudy.test_private_files_not_served) ... ok
+test_public_data_has_no_algorithm_mapping (test_study_server.TestStandaloneStudy.test_public_data_has_no_algorithm_mapping) ... ok
+test_qa_never_persists (test_study_server.TestStandaloneStudy.test_qa_never_persists) ... ok
+test_rebase_rejects_unusable_origin (test_study_server.TestStandaloneStudy.test_rebase_rejects_unusable_origin) ... ok
+test_unknown_discovery_rejected (test_study_server.TestStandaloneStudy.test_unknown_discovery_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 18.339s
+
+OK

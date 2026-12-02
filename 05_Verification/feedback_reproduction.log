@@ -1,0 +1,67 @@
+{
+  "version": "V1-human-study-20261127",
+  "source_sha256": "05499dad7ebbd8853ecff4427ef0109dd5677409ddaf11c1e23e17fe1164b2a1",
+  "participants": 20,
+  "rows": 120,
+  "frozen_allocation_matches": 120,
+  "groups": [
+    {
+      "strategy": "baseline",
+      "lane": "cross",
+      "n": 20,
+      "relevance": 2.6,
+      "diversity": 3.15,
+      "discovered": 31,
+      "displayed": 100
+    },
+    {
+      "strategy": "baseline",
+      "lane": "same",
+      "n": 20,
+      "relevance": 2.4,
+      "diversity": 2.9,
+      "discovered": 32,
+      "displayed": 100
+    },
+    {
+      "strategy": "diverse",
+      "lane": "cross",
+      "n": 20,
+      "relevance": 2.15,
+      "diversity": 3.35,
+      "discovered": 18,
+      "displayed": 100
+    },
+    {
+      "strategy": "diverse",
+      "lane": "same",
+      "n": 20,
+      "relevance": 2.7,
+      "diversity": 2.75,
+      "discovered": 24,
+      "displayed": 100
+    },
+    {
+      "strategy": "vector",
+      "lane": "cross",
+      "n": 20,
+      "relevance": 2.2,
+      "diversity": 3.25,
+      "discovered": 29,
+      "displayed": 100
+    },
+    {
+      "strategy": "vector",
+      "lane": "same",
+      "n": 20,
+      "relevance": 2.6,
+      "diversity": 2.65,
+      "discovered": 32,
+      "displayed": 100
+    }
+  ],
+  "pair_comparisons": 120,
+  "mean_pair_overlap_fraction": 0.525,
+  "identical_set_pairs": 20,
+  "identical_order_pairs": 15
+}

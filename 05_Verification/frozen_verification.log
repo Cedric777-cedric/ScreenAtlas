@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "works": 4000,
+  "distribution": {
+    "真人剧集": 1535,
+    "动画电影": 225,
+    "真人电影": 1841,
+    "动画剧集": 399
+  },
+  "study_participants": 20,
+  "study_seed_counts": {
+    "jw_tm92641": 5,
+    "jw_ts4": 5,
+    "jw_tm134967": 5,
+    "jw_ts3371": 5
+  },
+  "position_counts": {
+    "1": {
+      "vector": 7,
+      "baseline": 7,
+      "diverse": 6
+    },
+    "2": {
+      "baseline": 6,
+      "diverse": 7,
+      "vector": 7
+    },
+    "3": {
+      "diverse": 7,
+      "vector": 6,
+      "baseline": 7
+    }
+  },
+  "original_12_preserved": true,
+  "credential_scope": "Sanitized course replay fixtures; see course_archive_provenance.json",
+  "frozen_items_verified": 600,
+  "seed_exploration_changes": "3/4",
+  "data_sha256": "c25973256c35d8f0c49df14145baf88eed306605ebccb1c599422bf4e7e5a061",
+  "study_completed_real_participants": 20,
+  "human_evidence": "User-supplied V1 CSV, 120 rows matched against frozen assignments",
+  "live_database_checked": false,
+  "access": "Live DB not queried by this offline verification script",
+  "browser_visual_QA": "Exploration controls previously verified in a real browser; full site and physical phone acceptance remain pending.",
+  "limits": [
+    "Source metadata and machine translations retain documented limitations.",
+    "Offline relevance/discovery_proxy are model-derived, not human scores.",
+    "V1 has 20 supplied completed invitations; V2 has not had a new human study."
+  ]
+}

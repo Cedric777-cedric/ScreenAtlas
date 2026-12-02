@@ -1,0 +1,42 @@
+{
+  "raw": 5850,
+  "excluded": {
+    "无可核验的IMDb条目、评分或票数": 437,
+    "缺少核心字段或形态未知": 69
+  },
+  "eligible": 5344,
+  "selected": 4000,
+  "distribution": {
+    "动画剧集": 400,
+    "动画电影": 225,
+    "真人剧集": 1534,
+    "真人电影": 1841
+  },
+  "snapshot_sha256": "f1463cbfb3c6ed79bbbe86e89fbc508c6e0417a53ddb10822b229fe41dea94b3",
+  "retrieved_at": "2026-11-27T03:16:34.784153+00:00",
+  "missing": {
+    "work_id": 0,
+    "title": 0,
+    "aliases": 3992,
+    "form": 0,
+    "medium": 0,
+    "category": 0,
+    "synopsis": 0,
+    "genres": 0,
+    "keywords": 0,
+    "year": 0,
+    "regions": 82,
+    "languages": 4000,
+    "directors": 1524,
+    "cast": 304,
+    "imdb_id": 0,
+    "imdb_score": 0,
+    "imdb_votes": 0,
+    "tmdb_score": 96,
+    "source_id": 0,
+    "source_name": 0,
+    "source_url": 0,
+    "detail_url": 0,
+    "retrieved_at": 0
+  }
+}

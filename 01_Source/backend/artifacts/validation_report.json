@@ -1,0 +1,217 @@
+{
+  "source": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\data\\works.json",
+  "fingerprint": "c25973256c35d8f0:5087662",
+  "generated_at": "2026-11-27T11:18:28",
+  "n_records": 4000,
+  "n_works": 4000,
+  "field_coverage": {
+    "title": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "aliases": {
+      "present": 8,
+      "missing": 3992,
+      "ratio": 0.002
+    },
+    "synopsis": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "form": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "presentation": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "genres": {
+      "present": 3966,
+      "missing": 34,
+      "ratio": 0.9915
+    },
+    "keywords": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "year": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "region": {
+      "present": 3918,
+      "missing": 82,
+      "ratio": 0.9795
+    },
+    "language": {
+      "present": 0,
+      "missing": 4000,
+      "ratio": 0.0
+    },
+    "people": {
+      "present": 3749,
+      "missing": 251,
+      "ratio": 0.9373
+    },
+    "ratings": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "source_url": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "source_id": {
+      "present": 4000,
+      "missing": 0,
+      "ratio": 1.0
+    },
+    "series": {
+      "present": 284,
+      "missing": 3716,
+      "ratio": 0.071
+    },
+    "poster_url": {
+      "present": 0,
+      "missing": 4000,
+      "ratio": 0.0
+    }
+  },
+  "category_distribution": {
+    "真人电影": 1841,
+    "真人剧集": 1535,
+    "动画剧集": 399,
+    "动画电影": 225
+  },
+  "form_distribution": {
+    "电影": 2066,
+    "剧集": 1934
+  },
+  "presentation_distribution": {
+    "真人": 3376,
+    "动画": 624
+  },
+  "top_genres": [
+    [
+      "剧情",
+      2185
+    ],
+    [
+      "喜剧",
+      1585
+    ],
+    [
+      "惊悚",
+      1013
+    ],
+    [
+      "动作",
+      981
+    ],
+    [
+      "犯罪",
+      793
+    ],
+    [
+      "爱情",
+      699
+    ],
+    [
+      "奇幻",
+      580
+    ],
+    [
+      "家庭",
+      564
+    ],
+    [
+      "纪录片",
+      560
+    ],
+    [
+      "科幻",
+      536
+    ],
+    [
+      "欧洲片",
+      337
+    ],
+    [
+      "恐怖",
+      323
+    ],
+    [
+      "历史",
+      223
+    ],
+    [
+      "真人秀",
+      214
+    ],
+    [
+      "音乐",
+      159
+    ],
+    [
+      "战争",
+      130
+    ],
+    [
+      "竞技",
+      127
+    ],
+    [
+      "西部",
+      33
+    ]
+  ],
+  "column_mapping": {
+    "work_id": "work_id",
+    "title": "title",
+    "aliases": "aliases",
+    "form": "form",
+    "medium": "presentation",
+    "category": "category",
+    "synopsis": "synopsis",
+    "genres": "genres",
+    "keywords": "keywords",
+    "year": "year",
+    "regions": "region",
+    "languages": "language",
+    "directors": "director",
+    "cast": "cast",
+    "imdb_id": "external_id",
+    "imdb_score": "rating",
+    "imdb_votes": "rating_votes",
+    "tmdb_score": "rating",
+    "source_id": "source_id",
+    "source_name": "source_name",
+    "source_url": "source_url",
+    "detail_url": "source_url",
+    "retrieved_at": "fetched_at"
+  },
+  "unmapped_columns": [],
+  "warnings": [
+    "疑似重复作品「Manhunt」，与 jw_ts58133 同名同年，已保留两条并标记",
+    "数据源未提供 series；已从标题保守派生 284 部作品的系列归属（供同系列抑制与「系列扎堆」指标使用）",
+    "内容类型中检测到维度词共 624 处，已按三维分离规则移出（属既定口径差异，非数据错误）"
+  ],
+  "warnings_total": 3,
+  "errors": [],
+  "duplicate_ids": [],
+  "duplicate_titles": [
+    "Manhunt (2017)"
+  ],
+  "unknown_category_count": 0,
+  "dimension_tokens_removed": 624,
+  "column_inferences": []
+}

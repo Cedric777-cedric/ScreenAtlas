@@ -1,0 +1,1 @@
+build.py与source.zip为A原交付。运行python build.py source.zip会在本目录生成原A数据；不会覆盖../backend/data/works.json。原A真人剧集1534/动画剧集400；集成修正The Flash后为1535/399，详见../provenance/corrections.json。原始数据获取时间由source.zip文件修改时间计算；不同解压软件可能改变mtime，因此重建的retrieved_at字节可能不同，其余业务字段可比较。

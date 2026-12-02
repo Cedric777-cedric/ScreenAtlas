@@ -1,0 +1,1 @@
+V1_offline_*是40起点离线实验，不是真人CSV；其中内部相关分、ILD与discovery_proxy均为代理指标。真实120行评分另见blind-study_v1_20people.csv，V2尚无新的人工测试。原B模块feedback_summary中0条表示该模块独立反馈存储未使用，不表示本项目20人CSV为0人。

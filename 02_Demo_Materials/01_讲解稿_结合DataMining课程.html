@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>课堂关联讲解稿</title><style>body{font:17px/1.85 system-ui,"Microsoft YaHei";max-width:1050px;margin:36px auto;padding:24px;background:#0d151d;color:#edf3ef}h1,h2,a{color:#b8e2c5}pre{white-space:pre-wrap;font:inherit;background:#16232c;padding:24px;border-radius:14px}a{overflow-wrap:anywhere}li{margin:12px 0}.notice{background:#463720;padding:20px;border-radius:12px}small{color:#acb9bf}@media print{body{background:white;color:#14272c}pre{background:white}h1,h2,a{color:#143e32}}</style><h1>课堂关联讲解稿</h1><pre>Screen Atlas 展示讲解稿（约4分钟，可边操作边讲）
+
+大家好，我们的项目是Screen Atlas，一个可解释、探索程度可调的影视推荐系统。我们研究的问题是：推荐能否在保留用户原有兴趣的同时，引导用户尝试电影、剧集、真人和动画之间的其他表达形式？
+
+从Data Mining课程来看，我们把它做成了一条从数据到评价的KDD流程。A负责将公开历史快照中的作品与演职员按ID连接，清洗重复、缺失和不一致字段，最终得到4000部作品。我们把电影/剧集与真人/动画分开建模，所以跨类不等于跨题材：一部真人犯罪剧可以与一部动画作品共享犯罪、道德困境等内容。
+
+接下来是课堂上的高维表示和相似性计算。B将简介、题材和主创等字段转换为加权TF-IDF特征，结合概念词典及语料共现扩展，再用余弦相似衡量内容联系。结构化标签也提供集合相似证据。我们实现基础、文本向量、向量加多样性重排三种V1对照。倒排索引和候选预计算降低在线计算量；我们没有把这个过程称为已经实现LSH。
+
+排序还要解决“越推荐越相似”的问题。MMR思想是在相关性与列表内部冗余之间做权衡。现在屏幕上同类、跨类分别展示；拖动探索程度，可以看到具体数值和新增作品数量。默认的V2进一步结合内容线索、题材和向量分数，在相关性下限内探索，并支持换一批、排除已看与不感兴趣的作品。这是可解释的启发式改进，不是在线大模型随意生成片单。
+
+我们也把课堂上的评价思想落实成两层证据。第一层是40个起点的离线算法比较，观察相关分、ILD、类别覆盖等，不能把这些内部指标叫作准确率。第二层是20名真实参与者的V1盲测，每人比较三方案的同类和跨类，共120条评价。我们逐条核对冻结展示，发现同人同栏的方案列表平均共享52.5%的作品，说明同学对重复的反馈有依据；多样性方案也没有在全部评分上胜出。
+
+因此我们的贡献还包括通过真实反馈发现问题，并在V2中改善探索控制、换批、相关性线索、中文资料和海报覆盖。V2的功能已回归验证，但还没有新的人工盲测，所以我们不宣称它已经提升人类评分或长期欣赏宽度。网站是挖掘结果、解释证据和收集评价的载体；核心工作是数据处理、特征表示、相似性、推荐重排与实证评价之间的完整闭环。
+</pre></html>

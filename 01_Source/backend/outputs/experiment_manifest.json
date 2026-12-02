@@ -1,0 +1,267 @@
+{
+  "title": "推荐算法对比实验报告 · 面向兴趣拓展的影视作品发现与推荐系统",
+  "generated_at": "2026-11-27T11:29:09",
+  "code_version": "1.0.0",
+  "data_fingerprint": "c25973256c35d8f0:5087662",
+  "n_works": 4000,
+  "n_test_works": 40,
+  "test_work_ids": [
+    "jw_tm92641",
+    "jw_ts4",
+    "jw_tm134967",
+    "jw_ts3371",
+    "jw_ts82979",
+    "jw_ts11397",
+    "jw_ts1893",
+    "jw_ts33840",
+    "jw_ts80057",
+    "jw_ts241248",
+    "jw_ts20709",
+    "jw_ts82361",
+    "jw_ts86021",
+    "jw_ts53545",
+    "jw_ts42127",
+    "jw_ts225912",
+    "jw_ts254568",
+    "jw_ts80413",
+    "jw_ts58225",
+    "jw_ts121189",
+    "jw_ts221151",
+    "jw_ts281225",
+    "jw_tm1141346",
+    "jw_tm406831",
+    "jw_tm177044",
+    "jw_tm425138",
+    "jw_tm434625",
+    "jw_tm827304",
+    "jw_tm853113",
+    "jw_tm677746",
+    "jw_tm171885",
+    "jw_tm362198",
+    "jw_tm154729",
+    "jw_tm946604",
+    "jw_tm173066",
+    "jw_tm1102891",
+    "jw_tm832916",
+    "jw_tm140843",
+    "jw_tm406098",
+    "jw_tm1018427"
+  ],
+  "backend": "concept",
+  "parameters": {
+    "seed": 42,
+    "test_size": 40,
+    "strategies": "baseline, vector, diverse",
+    "per_lane_k": 5,
+    "exploration": 0.5,
+    "vector_backend": "concept",
+    "candidate_pool": 100,
+    "redundancy_weights": "{'lsa': 0.35, 'genre': 0.25, 'keyword': 0.2, 'series': 0.1, 'people': 0.1}",
+    "data_path": "data/works.json",
+    "seed_work_ids": "jw_tm92641, jw_ts4, jw_tm134967, jw_ts3371",
+    "evaluation_k": 5
+  },
+  "config": {
+    "schema_version": "1.0.0",
+    "data": {
+      "_note": "已切换到 A 同学正式交付的 works.json（4000 部）。合成样例仍在 data/sample/ 供自测。",
+      "path": "data/works.json",
+      "format": "auto",
+      "encoding": "utf-8-sig",
+      "strict": false,
+      "id_fallback": "title_norm",
+      "derive_series": true
+    },
+    "category": {
+      "same_fields": [
+        "form",
+        "presentation"
+      ],
+      "cross_policy": "different_key",
+      "cross_require_shared_dimension": false,
+      "dimension_separation_check": true,
+      "unknown_bucket": "未知"
+    },
+    "text": {
+      "tokenizer": "english",
+      "field_weights": {
+        "title": 2.0,
+        "aliases": 1.0,
+        "synopsis": 1.0,
+        "genres": 2.5,
+        "keywords": 3.0,
+        "people": 0.6,
+        "region": 0.3,
+        "series": 0.5
+      },
+      "synopsis_keywords": 12,
+      "use_concept_alias": true,
+      "concept_boost": 1.5,
+      "max_features": 60000
+    },
+    "representation": {
+      "_backend_options": "concept(零依赖, 概念+语料共现语义扩展) | lsa(需 numpy, 真·截断SVD) | external(OpenAI兼容embedding接口) | transformer(sentence-transformers)",
+      "backend": "concept",
+      "min_df": 1,
+      "max_df_ratio": 0.85,
+      "sublinear_tf": true,
+      "max_features": 60000,
+      "max_postings": 400,
+      "expansion_alpha": 0.35,
+      "expansion_neighbors": 4,
+      "expansion_top_terms": 30,
+      "lsa_dim": 64,
+      "lsa_iterations": 24,
+      "lsa_seed": 42,
+      "normalize": true,
+      "external": {
+        "provider": "none",
+        "model": "",
+        "endpoint": "",
+        "api_key_env": "RECSYS_EMBEDDING_KEY",
+        "batch_size": 32,
+        "dim": 0
+      }
+    },
+    "baseline": {
+      "use_synopsis_keywords": true,
+      "use_people": true,
+      "use_meta": true,
+      "tag_idf_power": 1.0,
+      "meta_weight": 0.15
+    },
+    "recall": {
+      "candidate_pool": 100,
+      "broad_limit": 400,
+      "per_lane_k": 5,
+      "exclude_self": true,
+      "exclude_duplicate_titles": true,
+      "min_score": 0.0,
+      "_single_signal_note": "孤立关键词证据不可靠（英文关键词存在一词多义），无题材/概念/主创/系列印证时按以下系数打折；设为 1.0 关闭该校正",
+      "single_signal_penalty": 0.6,
+      "weak_signal_penalty": 0.85
+    },
+    "rerank": {
+      "method": "mmr",
+      "exploration": 0.5,
+      "lambda_at_zero_exploration": 0.95,
+      "lambda_at_one_exploration": 0.45,
+      "redundancy_weights": {
+        "lsa": 0.35,
+        "genre": 0.25,
+        "keyword": 0.2,
+        "series": 0.1,
+        "people": 0.1
+      },
+      "max_per_series": 1,
+      "max_per_category_cross": 2,
+      "max_per_genre": 0,
+      "enforce_constraints_as_hard_filter": false
+    },
+    "reason": {
+      "language": "zh",
+      "max_evidence": 4,
+      "_polish_options": "none(默认, 零依赖模板) | llm(OpenAI兼容接口, 离线预生成+在线只读缓存) | 自定义 register_polisher 名称",
+      "polish_provider": "none",
+      "allow_online_call": false,
+      "cache_file": "artifacts/reason_cache.json",
+      "llm": {
+        "endpoint": "https://api.openai.com/v1/chat/completions",
+        "model": "gpt-4o-mini",
+        "api_key_env": "RECSYS_LLM_KEY",
+        "api_key_optional": false,
+        "temperature": 0.3,
+        "max_tokens": 256,
+        "timeout": 15,
+        "retries": 1,
+        "max_chars": 120,
+        "rpm": 0,
+        "tpm": 0,
+        "weekly_tokens": 0,
+        "usage_file": "artifacts/llm_usage.json",
+        "system_prompt": "",
+        "extra_headers": {}
+      }
+    },
+    "experiment": {
+      "seed": 42,
+      "test_size": 40,
+      "blind_trials": 10,
+      "strategies": [
+        "baseline",
+        "vector",
+        "diverse"
+      ],
+      "include_efficiency": true,
+      "seed_work_ids": [
+        "jw_tm92641",
+        "jw_ts4",
+        "jw_tm134967",
+        "jw_ts3371"
+      ],
+      "evaluation_k": 5
+    },
+    "server": {
+      "host": "127.0.0.1",
+      "port": 8000,
+      "cors": true
+    },
+    "paths": {
+      "artifacts": "artifacts",
+      "outputs": "outputs",
+      "feedback": "outputs/feedback.jsonl"
+    }
+  },
+  "metric_definitions": {
+    "relevance_mean": "该栏推荐结果平均内容相关度（0-1，越高越相关）",
+    "relevance_top3": "前 3 条推荐的平均相关度",
+    "evidence_coverage": "推荐理由含至少一条真实共享特征证据的比例（可追溯性代理）",
+    "ild": "列表内多样性 = 1 − 平均两两内容冗余度（越高越多样）",
+    "genre_coverage": "结果覆盖的不同内容类型数量",
+    "concept_coverage": "结果覆盖的不同主题概念数量",
+    "category_coverage": "结果覆盖的不同组合类别数量（跨类栏重点）",
+    "series_repeat_rate": "同系列扎堆比例（越低越好）",
+    "discovery_proxy": "发现意愿离线代理 = 0.4×类别新颖 + 0.3×主题新颖 + 0.3×内容距离",
+    "cross_novel_ratio": "跨类且主题不完全重合的结果占比",
+    "rare_ratio": "评分人数低于全库中位数的结果占比（冷门作品比例）",
+    "elapsed_ms": "单次两栏推荐生成总耗时（毫秒）；分栏表中重复展示该总耗时，不做求和"
+  },
+  "conclusions": [
+    "相关性—多样性权衡：平均相关度 0.096 → 0.190（+98.6%），列表内多样性 ILD 0.882 → 0.845（-4.2%）。基础方案的 ILD 偏高主要来自低相关度的离散标签召回——结果与彼此、与种子都不够像；重排方案是在明显更高的相关度前提下组织列表，两项指标需联合解读，不能只看单一数值。",
+    "同系列扎堆：0.031 → 0.004（-86.7%），MMR 冗余惩罚与同系列配额是最直接的改善来源；跨类栏的类别覆盖也更均衡。",
+    "发现意愿代理：0.612 → 0.609（-0.5%）。该离线代理同时受类别新颖与主题新颖影响，召回松散的方案会天然偏高，因此「此前不了解但愿意尝试」仍需由人工盲评给出，离线值只作方向参考。",
+    "语义向量的作用：文本向量方案相关度 0.196，较基础标签方案 0.096 （+105.3%）；理由可追溯比例 1.000。概念词典 + 语料共现扩展让措辞不同但主题接近的作品被召回。",
+    "效率：最快 文本向量推荐（0.6 ms/次），最慢 向量 + 多样性重排（21.4 ms/次，含 MMR 重排）。候选集已离线预计算，在线只做动态重排，展示时无需等待。",
+    "主观相关性、多样性与「此前不了解但愿意尝试」的比例需由小规模用户盲评补充；盲评表已隐藏算法名称并随机化列表顺序，参与人数与局限须在报告中如实说明。",
+    "本次使用 A 同学交付的 4000 部真实作品快照（英文简介、IMDb/TMDB 双平台评分）；同类/跨类按 form × presentation 组合类别判定。结论仅在该快照与本次参与者范围内成立。",
+    "分栏观察：跨类栏中重排方案平均覆盖 2.80 个组合类别，高于纯向量方案 1.95（+43.6%）；同系列扎堆 0.038 → 0.000。探索空间主要来自类别配额与 MMR 冗余惩罚，而不是简单地把相关度调低。"
+  ],
+  "backend_notes": [
+    "TF-IDF + 概念词典 + 语料共现一阶扩展；零第三方依赖，向量可解释、可追溯。"
+  ],
+  "blind_meta": {
+    "seed": 42,
+    "n_trials": 10,
+    "n_strategies": 3,
+    "lane": "cross",
+    "generated_at": "2026-11-27T11:29:09",
+    "note": "列表顺序已随机，算法名称已隐藏；匿名码对应关系见 blind_mapping.json（勿给参与者）。"
+  },
+  "validation": "见 artifacts/validation_report.json",
+  "reproduce": [
+    "python -m recsys build --data <A 的数据文件>",
+    "python -m recsys experiment --seed 42 --test-size 40"
+  ],
+  "paths": {
+    "recommendations": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\recommendations_all.json",
+    "metrics_by_work": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\metrics_by_work.csv",
+    "metrics_summary": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\metrics_summary.csv",
+    "metrics_by_lane": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\metrics_summary_by_lane.csv",
+    "case_studies": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\case_studies.json",
+    "blind_csv": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\blind_evaluation.csv",
+    "blind_mapping": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\blind_mapping.json",
+    "blind_html": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\blind_evaluation.html",
+    "feedback_summary": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\feedback_summary.json",
+    "report": "D:\\Microsoft Edge file\\大三上作业集合\\Data_Mining\\Final Project\\C_delivery\\backend\\outputs\\experiment_report.html"
+  }
+}

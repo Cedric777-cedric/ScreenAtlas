@@ -1,0 +1,1868 @@
+[
+  {
+    "work_id": "jw_ts11188",
+    "title": "The Flash",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "After a particle accelerator causes a freak storm, CSI Investigator Barry Allen is struck by lightning and falls into a coma. Months later he awakens with the power of super speed, granting him the ability to move through Central City like an unseen guardian angel. Though initially excited by his newfound powers, Barry is shocked to discover he is not the only \"meta-human\" who was created in the wake of the accelerator explosion -- and not everyone is using their new powers for good. Barry partners with S.T.A.R. Labs and dedicates his life to protect the innocent. For now, only a few close friends and associates know that Barry is literally the fastest man alive, but it won't be long before the world learns what Barry Allen has become...The Flash.",
+    "genres": [
+      "drama",
+      "scifi",
+      "family",
+      "animation",
+      "action"
+    ],
+    "keywords": [
+      "barry",
+      "accelerator",
+      "allen",
+      "powers",
+      "dedicates",
+      "fastest"
+    ],
+    "year": 2014,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Grant Gustin",
+      "Candice Patton",
+      "Danielle Panabaker",
+      "Danielle Nicolet",
+      "Kayla Compton"
+    ],
+    "imdb_id": "tt3107288",
+    "imdb_score": 7.6,
+    "imdb_votes": 341393,
+    "tmdb_score": 7.8,
+    "source_id": "ts11188",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt3107288/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts20682",
+    "title": "Attack on Titan",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Several hundred years ago, humans were nearly exterminated by Titans. Titans are typically several stories tall, seem to have no intelligence, devour human beings and, worst of all, seem to do it for the pleasure rather than as a food source. A small percentage of humanity survived by walling themselves in a city protected by extremely high walls, even taller than the biggest Titans. Flash forward to the present and the city has not seen a Titan in over 100 years. Teenage boy Eren and his foster sister Mikasa witness something horrific as the city walls are destroyed by a Colossal Titan that appears out of thin air. As the smaller Titans flood the city, the two kids watch in horror as their mother is eaten alive. Eren vows that he will murder every single Titan and take revenge for all of mankind.",
+    "genres": [
+      "action",
+      "scifi",
+      "animation",
+      "horror",
+      "drama",
+      "fantasy"
+    ],
+    "keywords": [
+      "titans",
+      "titan",
+      "eren",
+      "city",
+      "walls",
+      "seem"
+    ],
+    "year": 2013,
+    "regions": [
+      "JP"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Yuki Kaji",
+      "Yui Ishikawa",
+      "Marina Inoue",
+      "Kisho Taniyama",
+      "Hiro Shimono"
+    ],
+    "imdb_id": "tt2560140",
+    "imdb_score": 9.0,
+    "imdb_votes": 325381,
+    "tmdb_score": 8.6,
+    "source_id": "ts20682",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt2560140/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts11313",
+    "title": "DEATH NOTE",
+    "aliases": [
+      "死亡笔记"
+    ],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Light Yagami is an ace student with great prospects—and he’s bored out of his mind. But all that changes when he finds the Death Note, a notebook dropped by a rogue Shinigami death god. Any human whose name is written in the notebook dies, and Light has vowed to use the power of the Death Note to rid the world of evil. But will Light succeed in his noble goal, or will the Death Note turn him into the very thing he fights against?",
+    "genres": [
+      "animation",
+      "thriller",
+      "scifi",
+      "drama",
+      "fantasy",
+      "crime"
+    ],
+    "keywords": [
+      "note",
+      "light",
+      "death",
+      "notebook",
+      "shinigami",
+      "yagami"
+    ],
+    "year": 2006,
+    "regions": [
+      "JP"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Mamoru Miyano",
+      "Noriko Hidaka",
+      "Nozomu Sasaki"
+    ],
+    "imdb_id": "tt0877057",
+    "imdb_score": 9.0,
+    "imdb_votes": 309445,
+    "tmdb_score": 8.664,
+    "source_id": "ts11313",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0877057/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts3371",
+    "title": "Avatar: The Last Airbender",
+    "aliases": [
+      "降世神通：最后的气宗"
+    ],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "In a war-torn world of elemental magic, a young boy reawakens to undertake a dangerous mystic quest to fulfill his destiny as the Avatar, and bring peace to the world.",
+    "genres": [
+      "scifi",
+      "animation",
+      "action",
+      "family",
+      "fantasy"
+    ],
+    "keywords": [
+      "reawakens",
+      "undertake",
+      "elemental",
+      "mystic",
+      "avatar",
+      "fulfill"
+    ],
+    "year": 2005,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Zach Tyler",
+      "Mae Whitman",
+      "Jack De Sena",
+      "Dante Basco",
+      "Jessie Flower"
+    ],
+    "imdb_id": "tt0417299",
+    "imdb_score": 9.3,
+    "imdb_votes": 303666,
+    "tmdb_score": 8.7,
+    "source_id": "ts3371",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0417299/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts222333",
+    "title": "Arcane",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Amid the stark discord of twin cities Piltover and Zaun, two sisters fight on rival sides of a war between magic technologies and clashing convictions.",
+    "genres": [
+      "scifi",
+      "action",
+      "drama",
+      "animation",
+      "fantasy"
+    ],
+    "keywords": [
+      "piltover",
+      "zaun",
+      "clashing",
+      "discord",
+      "stark",
+      "cities"
+    ],
+    "year": 2021,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Hailee Steinfeld",
+      "Ella Purnell",
+      "Kevin Alejandro",
+      "Jason Spisak",
+      "Toks Olagundoye"
+    ],
+    "imdb_id": "tt11126994",
+    "imdb_score": 9.0,
+    "imdb_votes": 186899,
+    "tmdb_score": 9.081,
+    "source_id": "ts222333",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt11126994/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts37539",
+    "title": "One-Punch Man",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Saitama is a hero who only became a hero for fun. After three years of “special” training, though, he’s become so strong that he’s practically invincible. In fact, he’s too strong — even his mightiest opponents are taken out with a single punch, and it turns out that being devastatingly powerful is actually kind of a bore. With his passion for being a hero lost along with his hair, yet still faced with new enemies every day, how much longer can he keep it going?",
+    "genres": [
+      "action",
+      "animation",
+      "comedy",
+      "fantasy",
+      "scifi",
+      "horror",
+      "drama"
+    ],
+    "keywords": [
+      "hero",
+      "strong",
+      "bore",
+      "mightiest",
+      "punch",
+      "saitama"
+    ],
+    "year": 2015,
+    "regions": [
+      "JP"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Kazuhiro Yamaji",
+      "Yuichi Nakamura",
+      "Kenjiro Tsuda",
+      "Aoi Yuki",
+      "Hiroki Yasumoto"
+    ],
+    "imdb_id": "tt4508902",
+    "imdb_score": 8.7,
+    "imdb_votes": 152231,
+    "tmdb_score": 8.4,
+    "source_id": "ts37539",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt4508902/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts14583",
+    "title": "BoJack Horseman",
+    "aliases": [
+      "马男波杰克"
+    ],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Meet the most beloved sitcom horse of the 90s - 20 years later. BoJack Horseman was the star of the hit TV show \"Horsin' Around,\" but today he's washed up, living in Hollywood, complaining about everything, and wearing colorful sweaters.",
+    "genres": [
+      "comedy",
+      "drama",
+      "animation"
+    ],
+    "keywords": [
+      "bojack",
+      "complaining",
+      "horseman",
+      "horsin",
+      "sweaters",
+      "washed"
+    ],
+    "year": 2014,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Will Arnett",
+      "Aaron Paul",
+      "Alison Brie",
+      "Amy Sedaris",
+      "Paul F. Tompkins"
+    ],
+    "imdb_id": "tt3398228",
+    "imdb_score": 8.8,
+    "imdb_votes": 148127,
+    "tmdb_score": 8.6,
+    "source_id": "ts14583",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt3398228/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts88361",
+    "title": "Love, Death & Robots",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Terrifying creatures, wicked surprises and dark comedy converge in this NSFW anthology of animated stories presented by Tim Miller and David Fincher.",
+    "genres": [
+      "scifi",
+      "animation",
+      "thriller",
+      "horror",
+      "comedy",
+      "fantasy",
+      "drama",
+      "action"
+    ],
+    "keywords": [
+      "fincher",
+      "nsfw",
+      "presented",
+      "miller",
+      "wicked",
+      "converge"
+    ],
+    "year": 2019,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [],
+    "imdb_id": "tt9561862",
+    "imdb_score": 8.4,
+    "imdb_votes": 131937,
+    "tmdb_score": 8.3,
+    "source_id": "ts88361",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt9561862/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts20457",
+    "title": "The Legend of Korra",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Avatar Korra, a headstrong, rebellious, feisty young woman who continually challenges and breaks with tradition, is on her quest to become a fully realized Avatar. In this story, the Avatar struggles to find balance within herself.",
+    "genres": [
+      "animation",
+      "drama",
+      "family",
+      "scifi",
+      "action",
+      "fantasy",
+      "comedy"
+    ],
+    "keywords": [
+      "avatar",
+      "continually",
+      "korra",
+      "realized",
+      "headstrong",
+      "fully"
+    ],
+    "year": 2012,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Janet Varney",
+      "David Faustino",
+      "P.J. Byrne",
+      "Seychelle Gabriel",
+      "J.K. Simmons"
+    ],
+    "imdb_id": "tt1695360",
+    "imdb_score": 8.4,
+    "imdb_votes": 119272,
+    "tmdb_score": 8.307,
+    "source_id": "ts20457",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1695360/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts20339",
+    "title": "One Piece",
+    "aliases": [
+      "海贼王"
+    ],
+    "form": "剧集",
+    "medium": "动画",
+    "category": "动画剧集",
+    "synopsis": "Years ago, the fearsome Pirate King, Gol D. Roger was executed leaving a huge pile of treasure and the famous \"One Piece\" behind. Whoever claims the \"One Piece\" will be named the new King of the Pirates. Monkey D. Luffy, a boy who consumed a \"Devil Fruit,\" decides to follow in the footsteps of his idol, the pirate Shanks, and find the One Piece. It helps, of course, that his body has the properties of rubber and that he's surrounded by a bevy of skilled fighters and thieves to help him along the way. Luffy will do anything to get the One Piece and become King of the Pirates!",
+    "genres": [
+      "animation",
+      "action",
+      "comedy",
+      "drama",
+      "fantasy"
+    ],
+    "keywords": [
+      "piece",
+      "king",
+      "luffy",
+      "pirate",
+      "pirates",
+      "bevy"
+    ],
+    "year": 1999,
+    "regions": [
+      "JP"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Mayumi Tanaka",
+      "Kazuya Nakai",
+      "Akemi Okamura",
+      "Kappei Yamaguchi",
+      "Hiroaki Hirata"
+    ],
+    "imdb_id": "tt0388629",
+    "imdb_score": 8.8,
+    "imdb_votes": 117129,
+    "tmdb_score": 8.764,
+    "source_id": "ts20339",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0388629/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm134967",
+    "title": "How to Train Your Dragon 2",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "Five years have passed since Hiccup and Toothless united the dragons and Vikings of Berk. Now, they spend their time charting unmapped territories. During one of their adventures, the pair discover a secret cave that houses hundreds of wild dragons -- and a mysterious dragon rider who turns out to be Hiccup's mother, Valka. Hiccup and Toothless then find themselves at the center of a battle to protect Berk from a power-hungry warrior named Drago.",
+    "genres": [
+      "action",
+      "animation",
+      "comedy",
+      "family",
+      "fantasy"
+    ],
+    "keywords": [
+      "hiccup",
+      "berk",
+      "toothless",
+      "dragons",
+      "drago",
+      "rider"
+    ],
+    "year": 2014,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Dean DeBlois"
+    ],
+    "cast": [
+      "Jay Baruchel",
+      "Cate Blanchett",
+      "Gerard Butler",
+      "Craig Ferguson",
+      "America Ferrera"
+    ],
+    "imdb_id": "tt1646971",
+    "imdb_score": 7.8,
+    "imdb_votes": 330975,
+    "tmdb_score": 7.67,
+    "source_id": "tm134967",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1646971/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm171885",
+    "title": "Kung Fu Panda 2",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "Po is now living his dream as The Dragon Warrior, protecting the Valley of Peace alongside his friends and fellow kung fu masters, The Furious Five - Tigress, Crane, Mantis, Viper and Monkey. But Po’s new life of awesomeness is threatened by the emergence of a formidable villain, who plans to use a secret, unstoppable weapon to conquer China and destroy kung fu. It is up to Po and The Furious Five to journey across China to face this threat and vanquish it. But how can Po stop a weapon that can stop kung fu? He must look to his past and uncover the secrets of his mysterious origins; only then will he be able to unlock the strength he needs to succeed.",
+    "genres": [
+      "animation",
+      "family",
+      "comedy",
+      "fantasy",
+      "drama",
+      "action"
+    ],
+    "keywords": [
+      "kung",
+      "furious",
+      "weapon",
+      "china",
+      "stop",
+      "five"
+    ],
+    "year": 2011,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Jennifer Yuh Nelson"
+    ],
+    "cast": [
+      "Jack Black",
+      "Angelina Jolie",
+      "Dustin Hoffman",
+      "Gary Oldman",
+      "Jackie Chan"
+    ],
+    "imdb_id": "tt1302011",
+    "imdb_score": 7.2,
+    "imdb_votes": 280433,
+    "tmdb_score": 6.9,
+    "source_id": "tm171885",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1302011/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm150260",
+    "title": "Cloudy with a Chance of Meatballs",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "Inventor Flint Lockwood creates a machine that makes clouds rain food, enabling the down-and-out citizens of Chewandswallow to feed themselves. But when the falling food reaches gargantuan proportions, Flint must scramble to avert disaster. Can he regain control of the machine and put an end to the wild weather before the town is destroyed?",
+    "genres": [
+      "animation",
+      "comedy",
+      "family",
+      "fantasy",
+      "scifi",
+      "romance",
+      "drama"
+    ],
+    "keywords": [
+      "flint",
+      "machine",
+      "food",
+      "chewandswallow",
+      "gargantuan",
+      "proportions"
+    ],
+    "year": 2009,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Phil Lord",
+      "Christopher Miller"
+    ],
+    "cast": [
+      "Bill Hader",
+      "Anna Faris",
+      "James Caan",
+      "Andy Samberg",
+      "Bruce Campbell"
+    ],
+    "imdb_id": "tt0844471",
+    "imdb_score": 6.9,
+    "imdb_votes": 229274,
+    "tmdb_score": 6.6,
+    "source_id": "tm150260",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0844471/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm38980",
+    "title": "Rise of the Guardians",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "When an evil spirit known as Pitch lays down the gauntlet to take over the world, the immortal Guardians must join forces for the first time to protect the hopes, beliefs and imagination of children all over the world.",
+    "genres": [
+      "fantasy",
+      "action",
+      "family",
+      "animation",
+      "thriller",
+      "scifi",
+      "comedy",
+      "drama",
+      "european"
+    ],
+    "keywords": [
+      "lays",
+      "gauntlet",
+      "pitch",
+      "beliefs",
+      "guardians",
+      "imagination"
+    ],
+    "year": 2012,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Peter Ramsey"
+    ],
+    "cast": [
+      "Chris Pine",
+      "Alec Baldwin",
+      "Jude Law",
+      "Isla Fisher",
+      "Hugh Jackman"
+    ],
+    "imdb_id": "tt1446192",
+    "imdb_score": 7.2,
+    "imdb_votes": 173157,
+    "tmdb_score": 7.4,
+    "source_id": "tm38980",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1446192/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm120108",
+    "title": "Kung Fu Panda 3",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "Continuing his \"legendary adventures of awesomeness\", Po must face two hugely epic, but different threats: one supernatural and the other a little closer to his home.",
+    "genres": [
+      "action",
+      "animation",
+      "family",
+      "fantasy",
+      "drama",
+      "comedy"
+    ],
+    "keywords": [
+      "hugely",
+      "awesomeness",
+      "continuing",
+      "threats",
+      "closer",
+      "epic"
+    ],
+    "year": 2016,
+    "regions": [
+      "US",
+      "CN"
+    ],
+    "languages": [],
+    "directors": [
+      "Jennifer Yuh Nelson",
+      "Alessandro Carloni"
+    ],
+    "cast": [
+      "Jack Black",
+      "Bryan Cranston",
+      "Dustin Hoffman",
+      "Angelina Jolie",
+      "J.K. Simmons"
+    ],
+    "imdb_id": "tt2267968",
+    "imdb_score": 7.1,
+    "imdb_votes": 155678,
+    "tmdb_score": 6.851,
+    "source_id": "tm120108",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt2267968/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm375883",
+    "title": "Klaus",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "When Jesper distinguishes himself as the Postal Academy's worst student, he is sent to Smeerensburg, a small village located on an icy island above the Arctic Circle, where grumpy inhabitants barely exchange words, let alone letters. Jesper is about to give up and abandon his duty as a postman when he meets local teacher Alva and Klaus, a mysterious carpenter who lives alone in a cabin full of handmade toys.",
+    "genres": [
+      "fantasy",
+      "comedy",
+      "family",
+      "animation",
+      "european"
+    ],
+    "keywords": [
+      "jesper",
+      "alone",
+      "abandon",
+      "alva",
+      "distinguishes",
+      "handmade"
+    ],
+    "year": 2019,
+    "regions": [
+      "ES"
+    ],
+    "languages": [],
+    "directors": [
+      "Sergio Pablos"
+    ],
+    "cast": [
+      "Jason Schwartzman",
+      "J.K. Simmons",
+      "Rashida Jones",
+      "Joan Cusack",
+      "Norm Macdonald"
+    ],
+    "imdb_id": "tt4729430",
+    "imdb_score": 8.1,
+    "imdb_votes": 143737,
+    "tmdb_score": 8.3,
+    "source_id": "tm375883",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt4729430/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm186589",
+    "title": "Cliffhanger",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "A year after losing his friend in a tragic 4,000-foot fall, former ranger Gabe Walker and his partner, Hal, are called to return to the same peak to rescue a group of stranded climbers, only to learn the climbers are actually thieving hijackers who are looking for boxes full of money.",
+    "genres": [
+      "action",
+      "thriller",
+      "comedy",
+      "animation"
+    ],
+    "keywords": [
+      "climbers",
+      "gabe",
+      "hijackers",
+      "thieving",
+      "boxes",
+      "foot"
+    ],
+    "year": 1993,
+    "regions": [
+      "IT",
+      "US",
+      "FR"
+    ],
+    "languages": [],
+    "directors": [
+      "Renny Harlin"
+    ],
+    "cast": [
+      "Sylvester Stallone",
+      "John Lithgow",
+      "Michael Rooker",
+      "Janine Turner",
+      "Rex Linn"
+    ],
+    "imdb_id": "tt0106582",
+    "imdb_score": 6.5,
+    "imdb_votes": 128972,
+    "tmdb_score": 6.5,
+    "source_id": "tm186589",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0106582/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm27268",
+    "title": "Monster House",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "Monsters under the bed are scary enough, but what happens when an entire house is out to get you? Three teens aim to find out when they go up against a decrepit neighboring home and unlock its frightening secrets.",
+    "genres": [
+      "animation",
+      "comedy",
+      "family",
+      "fantasy"
+    ],
+    "keywords": [
+      "decrepit",
+      "frightening",
+      "neighboring",
+      "unlock",
+      "scary",
+      "enough"
+    ],
+    "year": 2006,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Gil Kenan"
+    ],
+    "cast": [
+      "Mitchel Musso",
+      "Sam Lerner",
+      "Spencer Locke",
+      "Steve Buscemi",
+      "Maggie Gyllenhaal"
+    ],
+    "imdb_id": "tt0385880",
+    "imdb_score": 6.6,
+    "imdb_votes": 117008,
+    "tmdb_score": 6.6,
+    "source_id": "tm27268",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0385880/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm140389",
+    "title": "Paddington",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "A young Peruvian bear travels to London in search of a new home. Finding himself lost and alone at Paddington Station, he meets the kindly Brown family.",
+    "genres": [
+      "comedy",
+      "family",
+      "fantasy",
+      "animation",
+      "european"
+    ],
+    "keywords": [
+      "kindly",
+      "paddington",
+      "peruvian",
+      "brown",
+      "bear",
+      "station"
+    ],
+    "year": 2014,
+    "regions": [
+      "US",
+      "FR",
+      "GB"
+    ],
+    "languages": [],
+    "directors": [
+      "Paul King"
+    ],
+    "cast": [
+      "Ben Whishaw",
+      "Hugh Bonneville",
+      "Sally Hawkins",
+      "Samuel Joslin",
+      "Madeleine Harris"
+    ],
+    "imdb_id": "tt1109624",
+    "imdb_score": 7.2,
+    "imdb_votes": 113735,
+    "tmdb_score": 7.1,
+    "source_id": "tm140389",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1109624/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm370144",
+    "title": "The Mitchells vs. the Machines",
+    "aliases": [],
+    "form": "电影",
+    "medium": "动画",
+    "category": "动画电影",
+    "synopsis": "A quirky, dysfunctional family's road trip is upended when they find themselves in the middle of the robot apocalypse and suddenly become humanity's unlikeliest last hope.",
+    "genres": [
+      "comedy",
+      "family",
+      "scifi",
+      "animation"
+    ],
+    "keywords": [
+      "unlikeliest",
+      "upended",
+      "apocalypse",
+      "dysfunctional",
+      "quirky",
+      "robot"
+    ],
+    "year": 2021,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Michael Rianda"
+    ],
+    "cast": [
+      "Abbi Jacobson",
+      "Danny McBride",
+      "Maya Rudolph",
+      "Olivia Colman",
+      "Michael Rianda"
+    ],
+    "imdb_id": "tt7979580",
+    "imdb_score": 7.6,
+    "imdb_votes": 103825,
+    "tmdb_score": 8.0,
+    "source_id": "tm370144",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt7979580/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts4",
+    "title": "Breaking Bad",
+    "aliases": [
+      "绝命毒师"
+    ],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "When Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.",
+    "genres": [
+      "drama",
+      "crime",
+      "thriller"
+    ],
+    "keywords": [
+      "fearlessness",
+      "prognosis",
+      "chemistry",
+      "unrelenting",
+      "walter",
+      "cancer"
+    ],
+    "year": 2008,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Bryan Cranston",
+      "Aaron Paul",
+      "Anna Gunn",
+      "Dean Norris",
+      "Jonathan Banks"
+    ],
+    "imdb_id": "tt0903747",
+    "imdb_score": 9.5,
+    "imdb_votes": 1775990,
+    "tmdb_score": 8.79,
+    "source_id": "ts4",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0903747/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts38796",
+    "title": "Stranger Things",
+    "aliases": [
+      "怪奇物语"
+    ],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments, terrifying supernatural forces, and one strange little girl.",
+    "genres": [
+      "scifi",
+      "thriller",
+      "drama",
+      "fantasy",
+      "horror"
+    ],
+    "keywords": [
+      "experiments",
+      "vanishes",
+      "involving",
+      "terrifying",
+      "uncovers",
+      "supernatural"
+    ],
+    "year": 2016,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Winona Ryder",
+      "David Harbour",
+      "Millie Bobby Brown",
+      "Finn Wolfhard",
+      "Gaten Matarazzo"
+    ],
+    "imdb_id": "tt4574334",
+    "imdb_score": 8.7,
+    "imdb_votes": 1101055,
+    "tmdb_score": 8.635,
+    "source_id": "ts38796",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt4574334/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts9",
+    "title": "The Walking Dead",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "Sheriff's deputy Rick Grimes awakens from a coma to find a post-apocalyptic world dominated by flesh-eating zombies. He sets out to find his family and encounters many other survivors along the way.",
+    "genres": [
+      "action",
+      "drama",
+      "scifi",
+      "horror",
+      "thriller"
+    ],
+    "keywords": [
+      "grimes",
+      "deputy",
+      "rick",
+      "dominated",
+      "zombies",
+      "flesh"
+    ],
+    "year": 2010,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Norman Reedus",
+      "Melissa McBride",
+      "Lauren Cohan",
+      "Christian Serratos",
+      "Josh McDermitt"
+    ],
+    "imdb_id": "tt1520211",
+    "imdb_score": 8.2,
+    "imdb_votes": 956604,
+    "tmdb_score": 8.1,
+    "source_id": "ts9",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1520211/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts278",
+    "title": "Black Mirror",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "A contemporary British re-working of The Twilight Zone with stories that tap into the collective unease about our modern world. Over the last ten years, technology has transformed almost every aspect of our lives before we've had time to stop and question it. In every home; on every desk; in every palm - a plasma screen; a monitor; a smartphone - a black mirror of our 21st Century existence.",
+    "genres": [
+      "drama",
+      "scifi",
+      "thriller",
+      "european"
+    ],
+    "keywords": [
+      "collective",
+      "monitor",
+      "palm",
+      "plasma",
+      "smartphone",
+      "unease"
+    ],
+    "year": 2011,
+    "regions": [
+      "GB"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [],
+    "imdb_id": "tt2085059",
+    "imdb_score": 8.8,
+    "imdb_votes": 526383,
+    "tmdb_score": 8.3,
+    "source_id": "ts278",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt2085059/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts20110",
+    "title": "Peaky Blinders",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "A gangster family epic set in 1919 Birmingham, England and centered on a gang who sew razor blades in the peaks of their caps, and their fierce boss Tommy Shelby, who means to move up in the world.",
+    "genres": [
+      "crime",
+      "drama",
+      "european"
+    ],
+    "keywords": [
+      "caps",
+      "shelby",
+      "birmingham",
+      "blades",
+      "tommy",
+      "peaks"
+    ],
+    "year": 2013,
+    "regions": [
+      "GB"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Cillian Murphy",
+      "Paul Anderson",
+      "Sophie Rundle",
+      "Natasha O'Keeffe"
+    ],
+    "imdb_id": "tt2442560",
+    "imdb_score": 8.8,
+    "imdb_votes": 511668,
+    "tmdb_score": 8.558,
+    "source_id": "ts20110",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt2442560/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts6",
+    "title": "House of Cards",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "Set in present day Washington, D.C., House of Cards is the story of Frank Underwood, a ruthless and cunning politician, and his wife Claire who will stop at nothing to conquer everything. This wicked political drama penetrates the shadowy world of greed, sex and corruption in modern D.C.",
+    "genres": [
+      "drama"
+    ],
+    "keywords": [
+      "penetrates",
+      "underwood",
+      "claire",
+      "cards",
+      "wicked",
+      "conquer"
+    ],
+    "year": 2013,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Robin Wright",
+      "Michael Kelly",
+      "Constance Zimmer",
+      "Patricia Clarkson",
+      "Derek Cecil"
+    ],
+    "imdb_id": "tt1856010",
+    "imdb_score": 8.7,
+    "imdb_votes": 497650,
+    "tmdb_score": 8.1,
+    "source_id": "ts6",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1856010/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts57327",
+    "title": "The Witcher",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "Geralt of Rivia, a mutated monster-hunter for hire, journeys toward his destiny in a turbulent world where people often prove more wicked than beasts.",
+    "genres": [
+      "scifi",
+      "action",
+      "horror",
+      "drama",
+      "fantasy"
+    ],
+    "keywords": [
+      "geralt",
+      "mutated",
+      "rivia",
+      "wicked",
+      "beasts",
+      "toward"
+    ],
+    "year": 2019,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Henry Cavill",
+      "Anya Chalotra",
+      "Freya Allan",
+      "Mimi Ndiweni"
+    ],
+    "imdb_id": "tt5180504",
+    "imdb_score": 8.2,
+    "imdb_votes": 472202,
+    "tmdb_score": 8.244,
+    "source_id": "ts57327",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt5180504/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts56768",
+    "title": "Money Heist",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "An unusual group of robbers attempt to carry out the most perfect robbery in Spanish history - stealing 2.4 billion euros from the Royal Mint of Spain.",
+    "genres": [
+      "thriller",
+      "action",
+      "crime",
+      "drama",
+      "european"
+    ],
+    "keywords": [
+      "mint",
+      "euros",
+      "billion",
+      "stealing",
+      "robbers",
+      "robbery"
+    ],
+    "year": 2017,
+    "regions": [
+      "ES"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Álvaro Morte",
+      "Pedro Alonso",
+      "Úrsula Corberó",
+      "Itziar Ituño",
+      "Jaime Lorente"
+    ],
+    "imdb_id": "tt6468322",
+    "imdb_score": 8.2,
+    "imdb_votes": 461688,
+    "tmdb_score": null,
+    "source_id": "ts56768",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt6468322/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts8",
+    "title": "Better Call Saul",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "Six years before Saul Goodman meets Walter White. We meet him when the man who will become Saul Goodman is known as Jimmy McGill, a small-time lawyer searching for his destiny, and, more immediately, hustling to make ends meet. Working alongside, and, often, against Jimmy, is “fixer” Mike Ehrmantraut. The series tracks Jimmy’s transformation into Saul Goodman, the man who puts “criminal” in “criminal lawyer\".",
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "keywords": [
+      "goodman",
+      "saul",
+      "jimmy",
+      "lawyer",
+      "criminal",
+      "meet"
+    ],
+    "year": 2015,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Bob Odenkirk",
+      "Jonathan Banks",
+      "Rhea Seehorn",
+      "Patrick Fabian",
+      "Michael Mando"
+    ],
+    "imdb_id": "tt3032476",
+    "imdb_score": 8.8,
+    "imdb_votes": 438575,
+    "tmdb_score": 8.5,
+    "source_id": "ts8",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt3032476/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_ts21465",
+    "title": "Supernatural",
+    "aliases": [],
+    "form": "剧集",
+    "medium": "真人",
+    "category": "真人剧集",
+    "synopsis": "When they were boys, Sam and Dean Winchester lost their mother to a mysterious and demonic supernatural force. Subsequently, their father raised them to be soldiers. He taught them about the paranormal evil that lives in the dark corners and on the back roads of America ... and he taught them how to kill it. Now, the Winchester brothers crisscross the country in their '67 Chevy Impala, battling every kind of supernatural threat they encounter along the way.",
+    "genres": [
+      "scifi",
+      "horror",
+      "thriller",
+      "drama",
+      "fantasy"
+    ],
+    "keywords": [
+      "winchester",
+      "taught",
+      "supernatural",
+      "crisscross",
+      "impala",
+      "chevy"
+    ],
+    "year": 2005,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [],
+    "cast": [
+      "Alexander Calvert",
+      "Misha Collins",
+      "Jared Padalecki",
+      "Jensen Ackles"
+    ],
+    "imdb_id": "tt0460681",
+    "imdb_score": 8.4,
+    "imdb_votes": 434081,
+    "tmdb_score": 8.278,
+    "source_id": "ts21465",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0460681/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm92641",
+    "title": "Inception",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \"inception\", the implantation of another person's idea into a target's subconscious.",
+    "genres": [
+      "action",
+      "scifi",
+      "music",
+      "thriller"
+    ],
+    "keywords": [
+      "subconscious",
+      "cobb",
+      "implantation",
+      "infiltrating",
+      "payment",
+      "inception"
+    ],
+    "year": 2010,
+    "regions": [
+      "US",
+      "GB"
+    ],
+    "languages": [],
+    "directors": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Joseph Gordon-Levitt",
+      "Ken Watanabe",
+      "Tom Hardy",
+      "Elliot Page"
+    ],
+    "imdb_id": "tt1375666",
+    "imdb_score": 8.8,
+    "imdb_votes": 2294231,
+    "tmdb_score": 8.4,
+    "source_id": "tm92641",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1375666/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm122434",
+    "title": "Forrest Gump",
+    "aliases": [
+      "阿甘正传"
+    ],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "A man with a low IQ has accomplished great things in his life and been present during significant historic events—in each case, far exceeding what anyone imagined he could do. But despite all he has achieved, his one true love eludes him.",
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "keywords": [
+      "exceeding",
+      "accomplished",
+      "eludes",
+      "achieved",
+      "significant",
+      "historic"
+    ],
+    "year": 1994,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Robert Zemeckis"
+    ],
+    "cast": [
+      "Tom Hanks",
+      "Robin Wright",
+      "Gary Sinise",
+      "Mykelti Williamson",
+      "Sally Field"
+    ],
+    "imdb_id": "tt0109830",
+    "imdb_score": 8.8,
+    "imdb_votes": 2021343,
+    "tmdb_score": 8.478,
+    "source_id": "tm122434",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0109830/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm39888",
+    "title": "The Dark Knight Rises",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "Following the death of District Attorney Harvey Dent, Batman assumes responsibility for Dent's crimes to protect the late attorney's reputation and is subsequently hunted by the Gotham City Police Department. Eight years later, Batman encounters the mysterious Selina Kyle and the villainous Bane, a new terrorist leader who overwhelms Gotham's finest. The Dark Knight resurfaces to protect a city that has branded him an enemy.",
+    "genres": [
+      "thriller",
+      "action",
+      "drama",
+      "crime"
+    ],
+    "keywords": [
+      "dent",
+      "batman",
+      "attorney",
+      "gotham",
+      "protect",
+      "bane"
+    ],
+    "year": 2012,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Christopher Nolan"
+    ],
+    "cast": [
+      "Christian Bale",
+      "Michael Caine",
+      "Gary Oldman",
+      "Anne Hathaway",
+      "Tom Hardy"
+    ],
+    "imdb_id": "tt1345836",
+    "imdb_score": 8.4,
+    "imdb_votes": 1669067,
+    "tmdb_score": 7.768,
+    "source_id": "tm39888",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1345836/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm15897",
+    "title": "Se7en",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "Two homicide detectives are on a desperate hunt for a serial killer whose crimes are based on the \"seven deadly sins\" in this dark and haunting film that takes viewers from the tortured remains of one victim to the next. The seasoned Det. Sommerset researches each sin in an effort to get inside the killer's mind, while his novice partner, Mills, scoffs at his efforts to unravel the case.",
+    "genres": [
+      "crime",
+      "thriller",
+      "drama"
+    ],
+    "keywords": [
+      "killer",
+      "mills",
+      "researches",
+      "scoffs",
+      "sommerset",
+      "novice"
+    ],
+    "year": 1995,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "David Fincher"
+    ],
+    "cast": [
+      "Brad Pitt",
+      "Morgan Freeman",
+      "Gwyneth Paltrow",
+      "Kevin Spacey",
+      "R. Lee Ermey"
+    ],
+    "imdb_id": "tt0114369",
+    "imdb_score": 8.6,
+    "imdb_votes": 1606270,
+    "tmdb_score": 8.352,
+    "source_id": "tm15897",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0114369/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm41792",
+    "title": "Django Unchained",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+    "genres": [
+      "western",
+      "drama"
+    ],
+    "keywords": [
+      "mississippi",
+      "plantation",
+      "slave",
+      "freed",
+      "bounty",
+      "german"
+    ],
+    "year": 2012,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Quentin Tarantino"
+    ],
+    "cast": [
+      "Jamie Foxx",
+      "Christoph Waltz",
+      "Leonardo DiCaprio",
+      "Kerry Washington",
+      "Samuel L. Jackson"
+    ],
+    "imdb_id": "tt1853728",
+    "imdb_score": 8.4,
+    "imdb_votes": 1472668,
+    "tmdb_score": 8.15,
+    "source_id": "tm41792",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt1853728/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm27911",
+    "title": "The Departed",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "To take down South Boston's Irish Mafia, the police send in one of their own to infiltrate the underworld, not realizing the syndicate has done likewise. While an undercover cop curries favor with the mob kingpin, a career criminal rises through the police ranks. But both sides soon discover there's a mole among them.",
+    "genres": [
+      "drama",
+      "thriller",
+      "crime",
+      "action"
+    ],
+    "keywords": [
+      "curries",
+      "police",
+      "likewise",
+      "ranks",
+      "favor",
+      "mole"
+    ],
+    "year": 2006,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Martin Scorsese"
+    ],
+    "cast": [
+      "Jack Nicholson",
+      "Leonardo DiCaprio",
+      "Matt Damon",
+      "Mark Wahlberg",
+      "Vera Farmiga"
+    ],
+    "imdb_id": "tt0407887",
+    "imdb_score": 8.5,
+    "imdb_votes": 1296244,
+    "tmdb_score": 8.2,
+    "source_id": "tm27911",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0407887/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm191110",
+    "title": "Titanic",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "101-year-old Rose DeWitt Bukater tells the story of her life aboard the Titanic, 84 years later. A young Rose boards the ship with her mother and fiancé. Meanwhile, Jack Dawson and Fabrizio De Rossi win third-class tickets aboard the ship. Rose tells the whole story from Titanic's departure through to its death—on its first and last voyage—on April 15, 1912.",
+    "genres": [
+      "drama",
+      "romance"
+    ],
+    "keywords": [
+      "rose",
+      "titanic",
+      "aboard",
+      "ship",
+      "boards",
+      "bukater"
+    ],
+    "year": 1997,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "James Cameron"
+    ],
+    "cast": [
+      "Kate Winslet",
+      "Leonardo DiCaprio",
+      "Billy Zane",
+      "Gloria Stuart",
+      "Kathy Bates"
+    ],
+    "imdb_id": "tt0120338",
+    "imdb_score": 7.9,
+    "imdb_votes": 1146825,
+    "tmdb_score": 7.878,
+    "source_id": "tm191110",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0120338/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm116655",
+    "title": "Léon: The Professional",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "Léon, the top hit man in New York, has earned a rep as an effective \"cleaner\". But when his next-door neighbors are wiped out by a loose-cannon DEA agent, he becomes the unwilling custodian of 12-year-old Mathilda. Before long, Mathilda's thoughts turn to revenge, and she considers following in Léon's footsteps.",
+    "genres": [
+      "crime",
+      "drama",
+      "action",
+      "thriller",
+      "european"
+    ],
+    "keywords": [
+      "mathilda",
+      "cannon",
+      "custodian",
+      "earned",
+      "effective",
+      "unwilling"
+    ],
+    "year": 1994,
+    "regions": [
+      "US",
+      "FR"
+    ],
+    "languages": [],
+    "directors": [
+      "Luc Besson"
+    ],
+    "cast": [
+      "Jean Reno",
+      "Natalie Portman",
+      "Gary Oldman",
+      "Danny Aiello",
+      "Peter Appel"
+    ],
+    "imdb_id": "tt0110413",
+    "imdb_score": 8.5,
+    "imdb_votes": 1137357,
+    "tmdb_score": 8.323,
+    "source_id": "tm116655",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0110413/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm155787",
+    "title": "GoodFellas",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "The true story of Henry Hill, a half-Irish, half-Sicilian Brooklyn kid who is adopted by neighbourhood gangsters at an early age and climbs the ranks of a Mafia family under the guidance of Jimmy Conway.",
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "keywords": [
+      "half",
+      "climbs",
+      "conway",
+      "neighbourhood",
+      "hill",
+      "ranks"
+    ],
+    "year": 1990,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Martin Scorsese"
+    ],
+    "cast": [
+      "Ray Liotta",
+      "Robert De Niro",
+      "Joe Pesci",
+      "Lorraine Bracco",
+      "Paul Sorvino"
+    ],
+    "imdb_id": "tt0099685",
+    "imdb_score": 8.7,
+    "imdb_votes": 1131681,
+    "tmdb_score": 8.463,
+    "source_id": "tm155787",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0099685/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  },
+  {
+    "work_id": "jw_tm111828",
+    "title": "Catch Me If You Can",
+    "aliases": [],
+    "form": "电影",
+    "medium": "真人",
+    "category": "真人电影",
+    "synopsis": "A true story about Frank Abagnale Jr. who, before his 19th birthday, successfully conned millions of dollars worth of checks as a Pan Am pilot, doctor, and legal prosecutor. An FBI agent makes it his mission to put him behind bars. But Frank not only eludes capture, he revels in the pursuit.",
+    "genres": [
+      "drama",
+      "crime"
+    ],
+    "keywords": [
+      "frank",
+      "abagnale",
+      "conned",
+      "eludes",
+      "revels",
+      "checks"
+    ],
+    "year": 2002,
+    "regions": [
+      "US"
+    ],
+    "languages": [],
+    "directors": [
+      "Steven Spielberg"
+    ],
+    "cast": [
+      "Leonardo DiCaprio",
+      "Tom Hanks",
+      "Christopher Walken",
+      "Martin Sheen",
+      "Nathalie Baye"
+    ],
+    "imdb_id": "tt0264464",
+    "imdb_score": 8.1,
+    "imdb_votes": 952602,
+    "tmdb_score": 8.0,
+    "source_id": "tm111828",
+    "source_name": "JustWatch / Victor Soeiro",
+    "source_url": "https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies",
+    "detail_url": "https://www.imdb.com/title/tt0264464/",
+    "retrieved_at": "2026-11-27T03:16:34.784153+00:00"
+  }
+]

@@ -1,0 +1,1275 @@
+{
+  "version": "V1-human-study-20261127",
+  "source_sha256": "05499dad7ebbd8853ecff4427ef0109dd5677409ddaf11c1e23e17fe1164b2a1",
+  "participants": 20,
+  "rows": 120,
+  "frozen_allocation_matches": 120,
+  "groups": [
+    {
+      "strategy": "baseline",
+      "lane": "cross",
+      "n": 20,
+      "relevance": 2.6,
+      "diversity": 3.15,
+      "discovered": 31,
+      "displayed": 100
+    },
+    {
+      "strategy": "baseline",
+      "lane": "same",
+      "n": 20,
+      "relevance": 2.4,
+      "diversity": 2.9,
+      "discovered": 32,
+      "displayed": 100
+    },
+    {
+      "strategy": "diverse",
+      "lane": "cross",
+      "n": 20,
+      "relevance": 2.15,
+      "diversity": 3.35,
+      "discovered": 18,
+      "displayed": 100
+    },
+    {
+      "strategy": "diverse",
+      "lane": "same",
+      "n": 20,
+      "relevance": 2.7,
+      "diversity": 2.75,
+      "discovered": 24,
+      "displayed": 100
+    },
+    {
+      "strategy": "vector",
+      "lane": "cross",
+      "n": 20,
+      "relevance": 2.2,
+      "diversity": 3.25,
+      "discovered": 29,
+      "displayed": 100
+    },
+    {
+      "strategy": "vector",
+      "lane": "same",
+      "n": 20,
+      "relevance": 2.6,
+      "diversity": 2.65,
+      "discovered": 32,
+      "displayed": 100
+    }
+  ],
+  "pair_comparisons": 120,
+  "mean_pair_overlap_fraction": 0.525,
+  "identical_set_pairs": 20,
+  "identical_order_pairs": 15,
+  "pairs": [
+    {
+      "participant": "P01",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P01",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P01",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P01",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P01",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P01",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P02",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P02",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P02",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P02",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P02",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P02",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P03",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P03",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P03",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P03",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P03",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P03",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P04",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P04",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": false
+    },
+    {
+      "participant": "P04",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P04",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P04",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P04",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P05",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P05",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P05",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P05",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P05",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P05",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P06",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P06",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P06",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P06",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P06",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P06",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P07",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P07",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P07",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P07",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P07",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P07",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P08",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P08",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P08",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": false
+    },
+    {
+      "participant": "P08",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P08",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P08",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P09",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P09",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P09",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P09",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P09",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P09",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P10",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P10",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P10",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P10",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P10",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P10",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P11",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P11",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P11",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P11",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P11",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P11",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P12",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P12",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P12",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": false
+    },
+    {
+      "participant": "P12",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P12",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P12",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P13",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P13",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P13",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P13",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P13",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P13",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P14",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P14",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P14",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P14",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P14",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P14",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P15",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P15",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P15",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P15",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P15",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P15",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P16",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": false
+    },
+    {
+      "participant": "P16",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P16",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P16",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P16",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P16",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P17",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P17",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P17",
+      "seed": "jw_tm92641",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P17",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "diverse",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P17",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 0,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P17",
+      "seed": "jw_tm92641",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P18",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P18",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P18",
+      "seed": "jw_ts4",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P18",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "vector",
+      "b": "diverse",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": true
+    },
+    {
+      "participant": "P18",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P18",
+      "seed": "jw_ts4",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P19",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P19",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P19",
+      "seed": "jw_tm134967",
+      "lane": "same",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P19",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P19",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 2,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P19",
+      "seed": "jw_tm134967",
+      "lane": "cross",
+      "a": "baseline",
+      "b": "vector",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P20",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 5,
+      "same_set": true,
+      "same_order": false
+    },
+    {
+      "participant": "P20",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P20",
+      "seed": "jw_ts3371",
+      "lane": "same",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 3,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P20",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "vector",
+      "intersection": 4,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P20",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "diverse",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    },
+    {
+      "participant": "P20",
+      "seed": "jw_ts3371",
+      "lane": "cross",
+      "a": "vector",
+      "b": "baseline",
+      "intersection": 1,
+      "same_set": false,
+      "same_order": false
+    }
+  ],
+  "limitations": [
+    "20人便利样本，每个起点仅5人，不能推断普遍效果。",
+    "同一人的6条评分相关，不能当成120个独立受试者。",
+    "作品与方案存在重叠，可能造成重复阅读和顺序效应。",
+    "这些结果仅属于V1，不能用于宣称V2人工评分提高。"
+  ]
+}

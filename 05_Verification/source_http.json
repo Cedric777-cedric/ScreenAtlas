@@ -1,0 +1,307 @@
+{
+  "status": "PASS",
+  "checked_at_local": "2026-12-02 15:21:48 +0800",
+  "python": "3.13.7",
+  "checks": [
+    {
+      "name": "catalog health: 4000 works",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /app.js",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /style.css",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /cards.js",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /i18n.js",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /l10n.js",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "HTTP asset /report",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "title search 盗梦空间",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "title search Inception",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "title search 绝命毒师",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "title search 驯龙高手2",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "title search 降世神通",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "category 真人电影",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "category 动画电影",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "category 真人剧集",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "category 动画剧集",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/baseline/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/baseline/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/baseline/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/vector/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/vector/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/vector/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/diverse/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/diverse/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm92641/diverse/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/baseline/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/baseline/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/baseline/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/vector/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/vector/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/vector/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/diverse/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/diverse/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts4/diverse/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/baseline/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/baseline/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/baseline/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/vector/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/vector/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/vector/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/diverse/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/diverse/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_tm134967/diverse/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/baseline/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/baseline/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/baseline/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/vector/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/vector/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/vector/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/diverse/0",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/diverse/0.5",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "recommend jw_ts3371/diverse/1",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "unknown work returns 404",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "missing recommendation seed returns 400",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "all priority posters and titles",
+      "status": "PASS",
+      "detail": "77 cached JPEGs served byte-for-byte; Chinese titles present"
+    },
+    {
+      "name": "catalog posters",
+      "status": "PASS",
+      "detail": "3927 JPEG files indexed; four actual HTTP images match disk"
+    },
+    {
+      "name": "no duplicate poster-hover overlay",
+      "status": "PASS",
+      "detail": null
+    },
+    {
+      "name": "frozen study consistency",
+      "status": "PASS",
+      "detail": "600 frozen recommendations match current service; no live DB queried"
+    }
+  ],
+  "passed": 59,
+  "total": 59,
+  "formal_production_submissions_created": 0,
+  "local_feedback_posts_created": 0,
+  "scope": "Real local HTTP plus on-disk assets; no actual browser rendering, phone UI, online QA, or real human evaluation."
+}

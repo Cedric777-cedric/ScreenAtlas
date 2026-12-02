@@ -1,0 +1,34 @@
+[
+  {
+    "seed": "jw_tm92641",
+    "zero_to_one_new_per_lane": {
+      "same": 2,
+      "cross": 3
+    },
+    "latency_ms": 134.77
+  },
+  {
+    "seed": "jw_ts4",
+    "zero_to_one_new_per_lane": {
+      "same": 3,
+      "cross": 3
+    },
+    "latency_ms": 143.82
+  },
+  {
+    "seed": "jw_tm134967",
+    "zero_to_one_new_per_lane": {
+      "same": 1,
+      "cross": 2
+    },
+    "latency_ms": 118.8
+  },
+  {
+    "seed": "jw_ts3371",
+    "zero_to_one_new_per_lane": {
+      "same": 1,
+      "cross": 3
+    },
+    "latency_ms": 138.86
+  }
+]

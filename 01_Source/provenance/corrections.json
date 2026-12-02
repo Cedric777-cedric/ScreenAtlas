@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-27",
+  "corrections": [
+    {
+      "work_id": "jw_ts11188",
+      "field": "medium/category/genres",
+      "before": "animation / 动画剧集",
+      "after": "真人 / 真人剧集; removed animation genre",
+      "reference": "https://www.dc.com/tv/the-flash-2014-2023"
+    }
+  ],
+  "blind_seed_change": {
+    "before": "jw_ts11188",
+    "after": "jw_ts3371"
+  },
+  "source_archive_hashes": {
+    "A": "2f5870d1094ba4ad9cc1358ba91783700b87a24dbf67fe4af3ffbff0028789b1",
+    "B": "6ccbd3275794dc2330d78121439cad247b63bbba49c1c720941a82cf444539dd"
+  },
+  "original_env_files": "Excluded without disclosure; not shipped"
+}

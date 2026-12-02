@@ -1,0 +1,34 @@
+{
+  "jw_ts38812": {
+    "poster_provider": "Cinemeta / MetaHub",
+    "poster_source": "https://www.imdb.com/title/tt5883700/",
+    "poster_original_url": "https://images.metahub.space/poster/small/tt5883700/img",
+    "poster_url": "https://images.metahub.space/poster/small/tt5883700/img",
+    "poster_cached": true,
+    "poster_match": {
+      "imdb_id": "tt5883700",
+      "source_title": "Fearless",
+      "source_year": "2016"
+    },
+    "poster_identity_override": {
+      "verified_imdb_id": "tt5883700",
+      "evidence": "https://www.netflix.com/title/80078197"
+    }
+  },
+  "jw_ts87364": {
+    "poster_provider": "Cinemeta / MetaHub",
+    "poster_source": "https://www.imdb.com/title/tt9425132/",
+    "poster_original_url": "https://images.metahub.space/poster/small/tt9425132/img",
+    "poster_url": "https://images.metahub.space/poster/small/tt9425132/img",
+    "poster_cached": true,
+    "poster_match": {
+      "imdb_id": "tt9425132",
+      "source_title": "Conversations with a Killer: The Ted Bundy Tapes",
+      "source_year": "2019"
+    },
+    "poster_identity_override": {
+      "verified_imdb_id": "tt9425132",
+      "evidence": "https://www.netflix.com/title/80226612"
+    }
+  }
+}

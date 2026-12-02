@@ -1,0 +1,41 @@
+﻿作品ID,源作品,推荐栏,位次,探索程度,推荐作品,模板理由,最终理由,状态,理由来源,说明,证据
+jw_tm92641,Inception,同类推荐,1,0.5,Homunculus,与《Inception》同属真人电影，均涉及「记忆与梦境」和「惊悚」。,《Homunculus》与《Inception》同为真人电影，都围绕「记忆与梦境」展开，且属于「惊悚」类型。,cached,llm_cache,,记忆与梦境 | subconscious | 惊悚 | subconsciou
+jw_tm92641,Inception,同类推荐,2,0.5,Revenger,与《Inception》同属真人电影，均涉及「动作」和「惊悚」。,《Revenger》和《Inception》都是真人电影，在「动作」与「惊悚」类型上保持一致。,cached,llm_cache,,动作 | 惊悚 | infiltrat
+jw_tm92641,Inception,同类推荐,3,0.5,Message from the King,与《Inception》同属真人电影，均涉及「动作」和「惊悚」。,《Message from the King》与《Inception》同属真人电影，均具备「动作」和「惊悚」的内容特征。,cached,llm_cache,,动作 | 惊悚 | infiltrat
+jw_tm92641,Inception,同类推荐,4,0.5,Freaks – You're One of Us,与《Inception》同属真人电影，均涉及「动作」和「惊悚」。,《Freaks – You're One of Us》与《Inception》同为真人电影，共同涉及「动作」及「惊悚」元素。,cached,llm_cache,,动作 | 惊悚 | 科幻
+jw_tm92641,Inception,同类推荐,5,0.5,How It Ends,与《Inception》同属真人电影，均涉及「动作」和「惊悚」。,《How It Ends》与《Inception》均为真人电影，在「动作」和「惊悚」类型上具有相似性。,cached,llm_cache,,动作 | 惊悚 | 科幻 | 同地区
+jw_tm92641,Inception,跨类推荐,1,0.5,Immortals,两部作品均涉及「动作」和「惊悚」，但推荐作品采用真人剧集形式。,《Immortals》与《Inception》都包含「动作」和「惊悚」元素，不过《Immortals》呈现为真人剧集形式。,cached,llm_cache,,动作 | 惊悚 | 科幻 | 音乐
+jw_tm92641,Inception,跨类推荐,2,0.5,The Sound of Magic,两部作品均涉及「科幻」和「音乐」，但推荐作品采用真人剧集形式。,《The Sound of Magic》与当前作品同属「科幻」和「音乐」类型，但前者为真人剧集。,cached,llm_cache,,科幻 | 音乐 | 真人剧集 | 评分 7.6
+jw_tm92641,Inception,跨类推荐,3,0.5,Spy Kids: Mission Critical,两部作品均涉及「动作」和「惊悚」，但推荐作品采用动画剧集形式。,《Spy Kids: Mission Critical》与当前作品均包含「动作」和「惊悚」元素，且推荐作品为动画剧集。,cached,llm_cache,,动作 | 惊悚 | 科幻 | 音乐
+jw_tm92641,Inception,跨类推荐,4,0.5,DreamWorks Shrek's Swamp Stories,两部作品均涉及「科幻」和「音乐」，但推荐作品采用动画剧集形式。,《DreamWorks Shrek's Swamp Stories》与当前作品都涉及「科幻」和「音乐」，但推荐作品采用动画剧集形式。,cached,llm_cache,,科幻 | 音乐 | 动画剧集 | 年代相近
+jw_tm92641,Inception,跨类推荐,5,0.5,The Loud House Movie,两部作品均涉及「动作」和「惊悚」，但推荐作品采用动画电影形式。,《The Loud House Movie》与当前作品均涉及「动作」和「惊悚」，但推荐作品为动画电影。,cached,llm_cache,,动作 | 惊悚 | 音乐 | 动画电影
+jw_ts4,Breaking Bad,同类推荐,1,0.5,My Name,与《Breaking Bad》同属真人剧集，均涉及「家庭关系」和「悬疑推理」。,《My Name》与《Breaking Bad》同属真人剧集，均涉及「家庭关系」和「悬疑推理」。,cached,llm_cache,,家庭关系 | 悬疑推理 | 犯罪与正义 | 剧情
+jw_ts4,Breaking Bad,同类推荐,2,0.5,Life Sentence,与《Breaking Bad》同属真人剧集，均涉及「剧情」。,《Life Sentence》与《Breaking Bad》一样，都是真人剧集，且内容类型均为「剧情」。,cached,llm_cache,,cancer | 剧情 | cancer | 同地区
+jw_ts4,Breaking Bad,同类推荐,3,0.5,Manhunt,与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。,《Manhunt》和《Breaking Bad》都是真人剧集，共同探讨了「悬疑推理」与「犯罪与正义」主题。,cached,llm_cache,,悬疑推理 | 犯罪与正义 | 剧情 | 惊悚
+jw_ts4,Breaking Bad,同类推荐,5,0.5,The Cartel,与《Breaking Bad》同属真人剧集，均涉及「犯罪与正义」和「剧情」；年代相近。,《The Cartel》与《Breaking Bad》均为真人剧集，共同涉及「犯罪与正义」及「剧情」元素，且年代相近。,cached,llm_cache,,犯罪与正义 | 剧情 | 惊悚 | 犯罪
+jw_ts4,Breaking Bad,跨类推荐,1,0.5,Paddleton,两部作品均涉及「剧情」，但推荐作品采用真人电影形式。,《Paddleton》与《Breaking Bad》都涉及「剧情」，不过前者是真人电影，后者为真人剧集。,cached,llm_cache,,cancer | 剧情 | cancer | diagnos
+jw_ts4,Breaking Bad,跨类推荐,2,0.5,Mudbound,两部作品均涉及「剧情」，但推荐作品采用真人电影形式。,《Mudbound》和《Breaking Bad》均属于「剧情」类型，但推荐作品《Mudbound》呈现为真人电影形式。,cached,llm_cache,,unrelenting | 剧情 | unrelent | 真人电影
+jw_ts4,Breaking Bad,跨类推荐,3,0.5,Blue Period,两部作品均涉及「剧情」，但推荐作品采用动画剧集形式。,《Blue Period》与《Breaking Bad》都涉及「剧情」，然而《Blue Period》采用的是动画剧集形式。,cached,llm_cache,,unrelenting | 剧情 | unrelent | 动画剧集
+jw_ts4,Breaking Bad,跨类推荐,4,0.5,Coin Heist,两部作品均涉及「家庭关系」和「犯罪与正义」，但推荐作品采用真人电影形式。,《Coin Heist》与当前作品同属剧情与惊悚类型，均围绕「家庭关系」及「犯罪与正义」展开，且为真人电影。,cached,llm_cache,,家庭关系 | 犯罪与正义 | 剧情 | 惊悚
+jw_ts4,Breaking Bad,跨类推荐,5,0.5,Twin Murders: The Silence of the White City,两部作品均涉及「犯罪与正义」和「剧情」，但推荐作品采用真人电影形式。,《Twin Murders: The Silence of the White City》与当前作品同属剧情、惊悚及犯罪类型，均探讨「犯罪与正义」，且为真人电影。,cached,llm_cache,,犯罪与正义 | 剧情 | 惊悚 | 犯罪
+jw_tm134967,How to Train Your Dragon 2,同类推荐,1,0.5,Dragons: Rescue Riders: Hunt for the Golden Dragon,与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。,《Dragons: Rescue Riders: Hunt for the Golden Dragon》与《How to Train Your Dragon 2》同为动画电影，均包含「家庭关系」主题及动作元素。,cached,llm_cache,,家庭关系 | 动作 | 喜剧 | 奇幻
+jw_tm134967,How to Train Your Dragon 2,同类推荐,2,0.5,Dragon Rider,与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。,《Dragon Rider》与《How to Train Your Dragon 2》同为动画电影，均包含「家庭关系」主题及动作元素。,cached,llm_cache,,家庭关系 | 动作 | 喜剧 | 奇幻
+jw_tm134967,How to Train Your Dragon 2,同类推荐,3,0.5,Wish Dragon,与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「喜剧」。,《Wish Dragon》与《How to Train Your Dragon 2》同为动画电影，均包含「家庭关系」主题及喜剧元素。,cached,llm_cache,,家庭关系 | 喜剧 | 奇幻 | 家庭
+jw_tm134967,How to Train Your Dragon 2,同类推荐,4,0.5,Kung Fu Panda 2,与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」；年代相近。,《Kung Fu Panda 2》与《How to Train Your Dragon 2》同为动画电影，均包含「家庭关系」主题及动作元素，且年代相近。,cached,llm_cache,,家庭关系 | 动作 | 喜剧 | 奇幻
+jw_tm134967,How to Train Your Dragon 2,同类推荐,5,0.5,Dragon Quest: Your Story,与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」；年代相近。,《Dragon Quest: Your Story》与《How to Train Your Dragon 2》一样，都是动画电影，且都包含「家庭关系」和「动作」元素，年代也相近。,cached,llm_cache,,家庭关系 | 动作 | 喜剧 | 奇幻
+jw_tm134967,How to Train Your Dragon 2,跨类推荐,1,0.5,Dragons: Race to the Edge,两部作品均涉及「家庭关系」和「探险发现」，但推荐作品采用动画剧集形式。,《Dragons: Race to the Edge》与当前作品都围绕「家庭关系」和「探险发现」展开，不过前者是动画剧集。,cached,llm_cache,,家庭关系 | 探险发现 | hiccup | toothless
+jw_tm134967,How to Train Your Dragon 2,跨类推荐,2,0.5,Dreamworks How to Train Your Dragon Legends,两部作品均涉及「dragons」和「hiccup」，但推荐作品采用动画剧集形式。,《Dreamworks How to Train Your Dragon Legends》和当前作品都包含「dragons」与「hiccup」元素，但前者属于动画剧集。,cached,llm_cache,,dragons | hiccup | dragon | hiccup
+jw_tm134967,How to Train Your Dragon 2,跨类推荐,3,0.5,MaveriX,两部作品均涉及「家庭关系」和「动作」，但推荐作品采用真人剧集形式。,《MaveriX》与当前作品都涉及「家庭关系」及「动作」内容，然而前者是以真人剧集形式呈现。,cached,llm_cache,,家庭关系 | 动作 | 家庭 | 真人剧集
+jw_tm134967,How to Train Your Dragon 2,跨类推荐,4,0.5,"Crouching Tiger, Hidden Dragon: Sword of Destiny",两部作品均涉及「动作」和「奇幻」，但推荐作品采用真人电影形式。,"《Crouching Tiger, Hidden Dragon: Sword of Destiny》与当前作品都具备「动作」和「奇幻」属性，但前者是真人电影。",cached,llm_cache,,动作 | 奇幻 | 真人电影 | 年代相近
+jw_tm134967,How to Train Your Dragon 2,跨类推荐,5,0.5,Meenakshi Sundareshwar,两部作品均涉及「喜剧」，但推荐作品采用真人电影形式。,《Meenakshi Sundareshwar》与当前作品都涉及「喜剧」类型，不过前者采用真人电影形式。,cached,llm_cache,,喜剧 | hiccup | 真人电影
+jw_ts11188,The Flash,同类推荐,1,0.5,Kid Cosmic,与《The Flash》同属动画剧集，均涉及「家庭关系」和「动作」。,《Kid Cosmic》与《The Flash》一样是动画剧集，两者都包含「家庭关系」和「动作」元素。,cached,llm_cache,,家庭关系 | 动作 | 家庭 | 科幻
+jw_ts11188,The Flash,同类推荐,2,0.5,Action Pack,与《The Flash》同属动画剧集，均涉及「家庭关系」和「超能力」。,《Action Pack》和《The Flash》同为动画剧集，共同探讨了「家庭关系」与「超能力」主题。,cached,llm_cache,,家庭关系 | 超能力 | 动作 | 家庭
+jw_ts11188,The Flash,同类推荐,3,0.5,She-Ra and the Princesses of Power,与《The Flash》同属动画剧集，均涉及「家庭关系」和「超能力」；年代相近。,《She-Ra and the Princesses of Power》与《The Flash》均属动画剧集，在「家庭关系」和「超能力」方面有着相似之处，且年代相近。,cached,llm_cache,,家庭关系 | 超能力 | 剧情 | 动作
+jw_ts11188,The Flash,同类推荐,4,0.5,Power Players,与《The Flash》同属动画剧集，均涉及「动作」和「科幻」；年代相近。,《Power Players》与《The Flash》同为动画剧集，都涉及「动作」和「科幻」类型，且年代相近。,cached,llm_cache,,powers | 动作 | 科幻 | power
+jw_ts11188,The Flash,同类推荐,5,0.5,Attack on Titan,与《The Flash》同属动画剧集，均涉及「家庭关系」和「剧情」；年代相近。,《Attack on Titan》与《The Flash》同属动画剧集，均涉及「家庭关系」和「剧情」，且年代相近。,cached,llm_cache,,家庭关系 | 剧情 | 动作 | 科幻
+jw_ts11188,The Flash,跨类推荐,1,0.5,Freaks – You're One of Us,两部作品均涉及「家庭关系」和「超能力」，但推荐作品采用真人电影形式。,《Freaks – You're One of Us》与《The Flash》都涉及「家庭关系」和「超能力」，不过前者是真人电影。,cached,llm_cache,,家庭关系 | 超能力 | 剧情 | 动作
+jw_ts11188,The Flash,跨类推荐,2,0.5,The Truth Seekers,两部作品均涉及「剧情」和「动作」，但推荐作品采用真人剧集形式。,推荐作品《The Truth Seekers》与当前作品同属「剧情」和「动作」类型，且为真人剧集。,cached,llm_cache,,剧情 | 动作 | 真人剧集 | 年代相近
+jw_ts11188,The Flash,跨类推荐,3,0.5,Minnal Murali,两部作品均涉及「超能力」和「剧情」，但推荐作品采用真人电影形式。,推荐作品《Minnal Murali》与当前作品都包含「超能力」和「剧情」元素，且为真人电影。,cached,llm_cache,,超能力 | 剧情 | 动作 | 科幻
+jw_ts11188,The Flash,跨类推荐,4,0.5,Wish Dragon,两部作品均涉及「家庭关系」和「超能力」，但推荐作品采用动画电影形式。,推荐作品《Wish Dragon》与当前作品均涉及「家庭关系」和「超能力」，且为动画电影。,cached,llm_cache,,家庭关系 | 超能力 | 家庭 | 动画电影
+jw_ts11188,The Flash,跨类推荐,5,0.5,Creeped Out,两部作品均涉及「家庭关系」和「超能力」，但推荐作品采用真人剧集形式。,推荐作品《Creeped Out》与当前作品都涉及「家庭关系」和「超能力」，且为真人剧集。,cached,llm_cache,,家庭关系 | 超能力 | 剧情 | 动作
+jw_ts4,Breaking Bad,同类推荐,4,0.5,Victim Number 8,与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。,《Victim Number 8》与《Breaking Bad》一样，都是真人剧集，且都涉及「悬疑推理」和「犯罪与正义」。,polished,llm_live,,悬疑推理 | 犯罪与正义 | 剧情 | 惊悚

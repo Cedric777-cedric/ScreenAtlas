@@ -1,0 +1,39 @@
+{
+  "works": 4,
+  "explorations": [
+    0.5
+  ],
+  "strategy": "diverse",
+  "recommendation_items": 40,
+  "unique_templates": 40,
+  "model": "qwen",
+  "endpoint": "https://models.sjtu.edu.cn/api/v1/chat/completions",
+  "cache_file": "artifacts\\reason_cache.json",
+  "limits": {
+    "rpm": 10,
+    "tpm": 300000,
+    "weekly_tokens": 1000000000
+  },
+  "counts": {
+    "cached": 39,
+    "polished": 1
+  },
+  "llm_calls": 1,
+  "cache_hits": 39,
+  "cached_size": 53,
+  "last_error": "",
+  "usage": {
+    "total_calls": 12,
+    "total_tokens": 11388,
+    "minute_start": 1795702099.8619711,
+    "minute_tokens": 320,
+    "week_key": "2026-W48",
+    "week_tokens": 9779,
+    "updated_at": "2026-11-26T22:08:24",
+    "rpm_limit": 10,
+    "tpm_limit": 300000,
+    "weekly_limit": 1000000000,
+    "usage_file": "artifacts/llm_usage.json"
+  },
+  "review_path": "outputs\\reason_polish_review.csv"
+}

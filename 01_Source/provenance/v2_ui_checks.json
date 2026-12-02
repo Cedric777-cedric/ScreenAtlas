@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "method": "jsdom DOM interactions using live 4000-work localhost backend; image rendering needs browser QA",
+  "checks": [
+    "24 initial catalog cards and working pagination",
+    "V2 default, 10 real recommendation cards",
+    "Chinese synopsis, 0–100 value, no duplicate hover overlay",
+    "Another batch replaces all 10 works; added counts and badges match",
+    "Watchlist persisted in current browser",
+    "Not interested actually removes work",
+    "Slider pending/apply states and applied value",
+    "Horror filter reaches real backend",
+    "V1 control disables unsupported product preferences; reactivation works",
+    "English synopsis and V2 reasons, stable filter values",
+    "Chinese restored without losing preferences",
+    "No page script errors"
+  ]
+}

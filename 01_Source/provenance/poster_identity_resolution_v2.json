@@ -1,0 +1,1582 @@
+{
+  "resolved": {
+    "jw_tm232797": {
+      "catalog_imdb_id": "tt5013758",
+      "verified_imdb_id": "tt5013056",
+      "evidence": "https://www.imdb.com/title/tt5013056/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts57213": {
+      "catalog_imdb_id": "tt6905690",
+      "verified_imdb_id": "tt6905542",
+      "evidence": "https://www.imdb.com/title/tt6905542/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm164557": {
+      "catalog_imdb_id": "tt5320634",
+      "verified_imdb_id": "tt0439630",
+      "evidence": "https://www.imdb.com/title/tt0439630/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts255037": {
+      "catalog_imdb_id": "tt13175788",
+      "verified_imdb_id": "tt13173144",
+      "evidence": "https://www.imdb.com/title/tt13173144/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm524282": {
+      "catalog_imdb_id": "tt6739816",
+      "verified_imdb_id": "tt6739094",
+      "evidence": "https://www.imdb.com/title/tt6739094/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts225522": {
+      "catalog_imdb_id": "tt7607544",
+      "verified_imdb_id": "tt9815454",
+      "evidence": "https://www.imdb.com/title/tt9815454/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts81542": {
+      "catalog_imdb_id": "tt2372708",
+      "verified_imdb_id": "tt6193336",
+      "evidence": "https://www.imdb.com/title/tt6193336/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm270987": {
+      "catalog_imdb_id": "tt5246762",
+      "verified_imdb_id": "tt4466894",
+      "evidence": "https://www.imdb.com/title/tt4466894/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm897732": {
+      "catalog_imdb_id": "tt19363230",
+      "verified_imdb_id": "tt9204164",
+      "evidence": "https://www.imdb.com/title/tt9204164/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts256311": {
+      "catalog_imdb_id": "tt13357164",
+      "verified_imdb_id": "tt13352232",
+      "evidence": "https://www.imdb.com/title/tt13352232/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts55720": {
+      "catalog_imdb_id": "tt0784878",
+      "verified_imdb_id": "tt5770786",
+      "evidence": "https://www.imdb.com/title/tt5770786/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts255486": {
+      "catalog_imdb_id": "tt13229964",
+      "verified_imdb_id": "tt13229934",
+      "evidence": "https://www.imdb.com/title/tt13229934/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts38116": {
+      "catalog_imdb_id": "tt15432108",
+      "verified_imdb_id": "tt5344382",
+      "evidence": "https://www.imdb.com/title/tt5344382/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm152273": {
+      "catalog_imdb_id": "tt4625302",
+      "verified_imdb_id": "tt3204012",
+      "evidence": "https://www.imdb.com/title/tt3204012/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm103095": {
+      "imdb_id": "tt1386932",
+      "source_title": "Ip Man 2",
+      "source_year": 2010,
+      "catalog_title": "Ip Man 2",
+      "matched_format": "movie"
+    },
+    "jw_tm410435": {
+      "catalog_imdb_id": "tt8179390",
+      "verified_imdb_id": "tt3846674",
+      "evidence": "https://www.imdb.com/title/tt3846674/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts20709": {
+      "catalog_imdb_id": "tt2943280",
+      "verified_imdb_id": "tt2942228",
+      "evidence": "https://www.imdb.com/title/tt2942228/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts56201": {
+      "catalog_imdb_id": "tt7584168",
+      "verified_imdb_id": "tt4123482",
+      "evidence": "https://www.imdb.com/title/tt4123482/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts99814": {
+      "imdb_id": "tt6298258",
+      "source_title": "Masameer",
+      "source_year": 2011,
+      "catalog_title": "Masameer",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm853113": {
+      "imdb_id": "tt12692980",
+      "source_title": "Thomas & Friends: Marvelous Machinery",
+      "source_year": 2020,
+      "catalog_title": "Thomas & Friends: Marvelous Machinery",
+      "matched_format": "movie"
+    },
+    "jw_ts81858": {
+      "catalog_imdb_id": "tt5906984",
+      "verified_imdb_id": "tt6966158",
+      "evidence": "https://www.imdb.com/title/tt6966158/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm59372": {
+      "catalog_imdb_id": "tt2404173",
+      "verified_imdb_id": "tt2404027",
+      "evidence": "https://www.imdb.com/title/tt2404027/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts42155": {
+      "imdb_id": "tt5759196",
+      "source_title": "Home: Adventures with Tip & Oh",
+      "source_year": 2016,
+      "catalog_title": "Home: Adventures with Tip & Oh",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts26091": {
+      "catalog_imdb_id": "tt8178674",
+      "verified_imdb_id": "tt0388644",
+      "evidence": "https://www.imdb.com/title/tt0388644/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts84785": {
+      "catalog_imdb_id": "tt15438396",
+      "verified_imdb_id": "tt7945720",
+      "evidence": "https://www.imdb.com/title/tt7945720/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts317297": {
+      "imdb_id": "tt13351614",
+      "source_title": "The Orbital Children",
+      "source_year": 2022,
+      "catalog_title": "The Orbital Children",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts280693": {
+      "catalog_imdb_id": "tt13940396",
+      "verified_imdb_id": "tt14556544",
+      "evidence": "https://www.imdb.com/title/tt14556544/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts84993": {
+      "catalog_imdb_id": "tt12374132",
+      "verified_imdb_id": "tt8755226",
+      "evidence": "https://www.imdb.com/title/tt8755226/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts217045": {
+      "imdb_id": "tt10619444",
+      "source_title": "Levius",
+      "source_year": 2019,
+      "catalog_title": "Levius",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts284800": {
+      "catalog_imdb_id": "tt9860676",
+      "verified_imdb_id": "tt9348692",
+      "evidence": "https://www.imdb.com/title/tt9348692/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts26776": {
+      "catalog_imdb_id": "tt5315490",
+      "verified_imdb_id": "tt2230557",
+      "evidence": "https://www.imdb.com/title/tt2230557/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm192431": {
+      "catalog_imdb_id": "tt0962637",
+      "verified_imdb_id": "tt0118972",
+      "evidence": "https://www.imdb.com/title/tt0118972/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts83491": {
+      "catalog_imdb_id": "tt20873518",
+      "verified_imdb_id": "tt8860450",
+      "evidence": "https://www.imdb.com/title/tt8860450/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm82718": {
+      "imdb_id": "tt0384116",
+      "source_title": "G.O.R.A.",
+      "source_year": 2004,
+      "catalog_title": "G.O.R.A.",
+      "matched_format": "movie"
+    },
+    "jw_ts21223": {
+      "catalog_imdb_id": "tt14053732",
+      "verified_imdb_id": "tt0168366",
+      "evidence": "https://www.imdb.com/title/tt0168366/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts271247": {
+      "imdb_id": "tt10332322",
+      "source_title": "Lego City Adventures",
+      "source_year": 2019,
+      "catalog_title": "LEGO City Adventures",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm312676": {
+      "catalog_imdb_id": "tt8324306",
+      "verified_imdb_id": "tt3892172",
+      "evidence": "https://www.imdb.com/title/tt3892172/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts105825": {
+      "catalog_imdb_id": "tt11073588",
+      "verified_imdb_id": "tt9100822",
+      "evidence": "https://www.imdb.com/title/tt9100822/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm47171": {
+      "imdb_id": "tt2283748",
+      "source_title": "OMG: Oh My God!",
+      "source_year": 2012,
+      "catalog_title": "OMG: Oh My God!",
+      "matched_format": "movie"
+    },
+    "jw_tm143642": {
+      "catalog_imdb_id": "tt4426376",
+      "verified_imdb_id": "tt3042408",
+      "evidence": "https://www.imdb.com/title/tt3042408/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm230551": {
+      "imdb_id": "tt2888046",
+      "source_title": "Ip Man 3",
+      "source_year": 2015,
+      "catalog_title": "Ip Man 3",
+      "matched_format": "movie"
+    },
+    "jw_ts229123": {
+      "imdb_id": "tt11151836",
+      "source_title": "Little Singham",
+      "source_year": 2018,
+      "catalog_title": "Little Singham",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts98252": {
+      "catalog_imdb_id": "tt6953650",
+      "verified_imdb_id": "tt6929194",
+      "evidence": "https://www.imdb.com/title/tt6929194/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts191698": {
+      "imdb_id": "tt10051854",
+      "source_title": "Little Baby Bum",
+      "source_year": 2011,
+      "catalog_title": "Little Baby Bum",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts76417": {
+      "catalog_imdb_id": "tt9389514",
+      "verified_imdb_id": "tt5197860",
+      "evidence": "https://www.imdb.com/title/tt5197860/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts251061": {
+      "imdb_id": "tt14994658",
+      "source_title": "Legend of Exorcism",
+      "source_year": 2020,
+      "catalog_title": "Legend of Exorcism",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts90095": {
+      "catalog_imdb_id": "tt10751504",
+      "verified_imdb_id": "tt8923396",
+      "evidence": "https://www.imdb.com/title/tt8923396/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts31593": {
+      "imdb_id": "tt3968668",
+      "source_title": "Pororo: The Little Penguin",
+      "source_year": 2003,
+      "catalog_title": "Pororo the Little Penguin",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm281935": {
+      "catalog_imdb_id": "tt6360762",
+      "verified_imdb_id": "tt6359956",
+      "evidence": "https://www.imdb.com/title/tt6359956/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts288350": {
+      "catalog_imdb_id": "tt14337216",
+      "verified_imdb_id": "tt10183988",
+      "evidence": "https://www.imdb.com/title/tt10183988/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm428557": {
+      "catalog_imdb_id": "tt5868244",
+      "verified_imdb_id": "tt5865326",
+      "evidence": "https://www.imdb.com/title/tt5865326/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts268099": {
+      "imdb_id": "tt13783758",
+      "source_title": "LEGO Marvel Avengers: Climate Conundrum",
+      "source_year": 2020,
+      "catalog_title": "LEGO Marvel Avengers: Climate Conundrum",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_tm244317": {
+      "catalog_imdb_id": "tt6143418",
+      "verified_imdb_id": "tt5541240",
+      "evidence": "https://www.imdb.com/title/tt5541240/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts55966": {
+      "catalog_imdb_id": "tt7598452",
+      "verified_imdb_id": "tt6464612",
+      "evidence": "https://www.imdb.com/title/tt6464612/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts228255": {
+      "imdb_id": "tt11067738",
+      "source_title": "Cry Babies Magic Tears",
+      "source_year": 2018,
+      "catalog_title": "Cry Babies Magic Tears",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm239760": {
+      "catalog_imdb_id": "tt4426214",
+      "verified_imdb_id": "tt1540011",
+      "evidence": "https://www.imdb.com/title/tt1540011/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts74823": {
+      "catalog_imdb_id": "tt5669422",
+      "verified_imdb_id": "tt5669272",
+      "evidence": "https://www.imdb.com/title/tt5669272/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts330422": {
+      "imdb_id": "tt18274176",
+      "source_title": "Team Zenko Go",
+      "source_year": 2022,
+      "catalog_title": "Team Zenko Go",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm1027081": {
+      "catalog_imdb_id": "tt11607896",
+      "verified_imdb_id": "tt6402468",
+      "evidence": "https://www.imdb.com/title/tt6402468/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts243189": {
+      "imdb_id": "tt12319946",
+      "source_title": "Booba: Food Puzzle",
+      "source_year": 2020,
+      "catalog_title": "Booba: Food Puzzle",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts77405": {
+      "imdb_id": "tt12404980",
+      "source_title": "Bad Guys: Vile City",
+      "source_year": 2017,
+      "catalog_title": "Bad Guys: Vile City",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm73058": {
+      "catalog_imdb_id": "tt1423972",
+      "verified_imdb_id": "tt1024943",
+      "evidence": "https://www.imdb.com/title/tt1024943/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts82281": {
+      "imdb_id": "tt12317724",
+      "source_title": "Zoids Wild",
+      "source_year": 2018,
+      "catalog_title": "Zoids Wild",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm243326": {
+      "catalog_imdb_id": "tt5419536",
+      "verified_imdb_id": "tt5397194",
+      "evidence": "https://www.imdb.com/title/tt5397194/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts216744": {
+      "imdb_id": "tt10589932",
+      "source_title": "Heroes of Goo Jit Zu",
+      "source_year": 2019,
+      "catalog_title": "Heroes of Goo Jit Zu",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts321614": {
+      "imdb_id": "tt19315934",
+      "source_title": "Blippi Wonders",
+      "source_year": 2021,
+      "catalog_title": "Blippi Wonders",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts56595": {
+      "imdb_id": "tt9892608",
+      "source_title": "Cocomong",
+      "source_year": 2008,
+      "catalog_title": "Cocomong",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts282133": {
+      "catalog_imdb_id": "tt15477516",
+      "verified_imdb_id": "tt10380896",
+      "evidence": "https://www.imdb.com/title/tt10380896/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts298837": {
+      "imdb_id": "tt14857600",
+      "source_title": "Badanamu Stories",
+      "source_year": 2020,
+      "catalog_title": "Badanamu Stories",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts55194": {
+      "catalog_imdb_id": "tt6026278",
+      "verified_imdb_id": "tt6021260",
+      "evidence": "https://www.imdb.com/title/tt6021260/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm315255": {
+      "imdb_id": "tt2076298",
+      "source_title": "Ip Man 4: The Finale",
+      "source_year": 2019,
+      "catalog_title": "Ip Man 4: The Finale",
+      "matched_format": "movie"
+    },
+    "jw_tm359978": {
+      "catalog_imdb_id": "tt4236484",
+      "verified_imdb_id": "tt7057496",
+      "evidence": "https://www.imdb.com/title/tt7057496/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm368040": {
+      "catalog_imdb_id": "tt6973848",
+      "verified_imdb_id": "tt4986098",
+      "evidence": "https://www.imdb.com/title/tt4986098/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm307910": {
+      "catalog_imdb_id": "tt6089582",
+      "verified_imdb_id": "tt5541848",
+      "evidence": "https://www.imdb.com/title/tt5541848/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts75477": {
+      "catalog_imdb_id": "tt15149776",
+      "verified_imdb_id": "tt7349602",
+      "evidence": "https://www.imdb.com/title/tt7349602/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm365824": {
+      "catalog_imdb_id": "tt9082316",
+      "verified_imdb_id": "tt6527426",
+      "evidence": "https://www.imdb.com/title/tt6527426/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts116814": {
+      "catalog_imdb_id": "tt19354884",
+      "verified_imdb_id": "tt7605396",
+      "evidence": "https://www.imdb.com/title/tt7605396/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts42038": {
+      "catalog_imdb_id": "tt10936232",
+      "verified_imdb_id": "tt5595688",
+      "evidence": "https://www.imdb.com/title/tt5595688/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts257345": {
+      "imdb_id": "tt13317478",
+      "source_title": "Wild Abandon",
+      "source_year": 2022,
+      "catalog_title": "Wild Abandon",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts86912": {
+      "catalog_imdb_id": "tt10713450",
+      "verified_imdb_id": "tt8385496",
+      "evidence": "https://www.imdb.com/title/tt8385496/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm139545": {
+      "catalog_imdb_id": "tt6276110",
+      "verified_imdb_id": "tt2011311",
+      "evidence": "https://www.imdb.com/title/tt2011311/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm367185": {
+      "catalog_imdb_id": "tt7681968",
+      "verified_imdb_id": "tt7681902",
+      "evidence": "https://www.imdb.com/title/tt7681902/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm1018427": {
+      "catalog_imdb_id": "tt7737700",
+      "verified_imdb_id": "tt6432466",
+      "evidence": "https://www.imdb.com/title/tt6432466/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts75263": {
+      "catalog_imdb_id": "tt1149367",
+      "verified_imdb_id": "tt7306056",
+      "evidence": "https://www.imdb.com/title/tt7306056/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts57300": {
+      "catalog_imdb_id": "tt5722376",
+      "verified_imdb_id": "tt5720168",
+      "evidence": "https://www.imdb.com/title/tt5720168/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm211554": {
+      "catalog_imdb_id": "tt6856700",
+      "verified_imdb_id": "tt1724970",
+      "evidence": "https://www.imdb.com/title/tt1724970/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm1083293": {
+      "catalog_imdb_id": "tt15035360",
+      "verified_imdb_id": "tt15033192",
+      "evidence": "https://www.imdb.com/title/tt15033192/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm86051": {
+      "imdb_id": "tt0400234",
+      "source_title": "Black Friday",
+      "source_year": 2004,
+      "catalog_title": "Black Friday",
+      "matched_format": "movie"
+    },
+    "jw_tm307751": {
+      "catalog_imdb_id": "tt10453170",
+      "verified_imdb_id": "tt5997666",
+      "evidence": "https://www.imdb.com/title/tt5997666/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm135543": {
+      "catalog_imdb_id": "tt3883986",
+      "verified_imdb_id": "tt3707106",
+      "evidence": "https://www.imdb.com/title/tt3707106/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts5145": {
+      "catalog_imdb_id": "tt6274074",
+      "verified_imdb_id": "tt0176095",
+      "evidence": "https://www.imdb.com/title/tt0176095/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts223948": {
+      "imdb_id": "tt11561206",
+      "source_title": "The Goop Lab",
+      "source_year": 2020,
+      "catalog_title": "The Goop Lab",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm824165": {
+      "catalog_imdb_id": "tt9860752",
+      "verified_imdb_id": "tt9860728",
+      "evidence": "https://www.imdb.com/title/tt9860728/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm368449": {
+      "catalog_imdb_id": "tt6394284",
+      "verified_imdb_id": "tt5536610",
+      "evidence": "https://www.imdb.com/title/tt5536610/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm371952": {
+      "catalog_imdb_id": "tt8591968",
+      "verified_imdb_id": "tt7715202",
+      "evidence": "https://www.imdb.com/title/tt7715202/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts21684": {
+      "catalog_imdb_id": "tt5582224",
+      "verified_imdb_id": "tt0108800",
+      "evidence": "https://www.imdb.com/title/tt0108800/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts346959": {
+      "catalog_imdb_id": "tt19758756",
+      "verified_imdb_id": "tt19757508",
+      "evidence": "https://www.imdb.com/title/tt19757508/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts225708": {
+      "imdb_id": "tt11874042",
+      "source_title": "Six Windows in the Desert",
+      "source_year": 2020,
+      "catalog_title": "Six Windows in the Desert",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts287149": {
+      "imdb_id": "tt15257704",
+      "source_title": "Hype House",
+      "source_year": 2022,
+      "catalog_title": "Hype House",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm883189": {
+      "catalog_imdb_id": "tt10061766",
+      "verified_imdb_id": "tt10183816",
+      "evidence": "https://www.imdb.com/title/tt10183816/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts38230": {
+      "catalog_imdb_id": "tt5155576",
+      "verified_imdb_id": "tt5135336",
+      "evidence": "https://www.imdb.com/title/tt5135336/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm182586": {
+      "imdb_id": "tt2070649",
+      "source_title": "Silenced",
+      "source_year": 2011,
+      "catalog_title": "Silenced",
+      "matched_format": "movie"
+    },
+    "jw_tm464888": {
+      "catalog_imdb_id": "tt1275863",
+      "verified_imdb_id": "tt10023024",
+      "evidence": "https://www.imdb.com/title/tt10023024/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts42014": {
+      "catalog_imdb_id": "tt10112398",
+      "verified_imdb_id": "tt5564124",
+      "evidence": "https://www.imdb.com/title/tt5564124/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts101874": {
+      "imdb_id": "tt9641192",
+      "source_title": "Frontera Verde",
+      "source_year": 2019,
+      "catalog_title": "Frontera Verde",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts268890": {
+      "imdb_id": "tt13394544",
+      "source_title": "Lovestruck in the City",
+      "source_year": 2020,
+      "catalog_title": "Lovestruck in the City",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_tm283581": {
+      "catalog_imdb_id": "tt7822432",
+      "verified_imdb_id": "tt7019942",
+      "evidence": "https://www.imdb.com/title/tt7019942/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts89130": {
+      "catalog_imdb_id": "tt9817268",
+      "verified_imdb_id": "tt8517780",
+      "evidence": "https://www.imdb.com/title/tt8517780/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts222864": {
+      "imdb_id": "tt11290960",
+      "source_title": "Falling Into Your Smile",
+      "source_year": 2021,
+      "catalog_title": "Falling Into Your Smile",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts113637": {
+      "catalog_imdb_id": "tt8035424",
+      "verified_imdb_id": "tt8033244",
+      "evidence": "https://www.imdb.com/title/tt8033244/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts88744": {
+      "catalog_imdb_id": "tt2499764",
+      "verified_imdb_id": "tt9817218",
+      "evidence": "https://www.imdb.com/title/tt9817218/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts287838": {
+      "imdb_id": "tt14596414",
+      "source_title": "Mad for Each Other",
+      "source_year": 2021,
+      "catalog_title": "Mad for Each Other",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts52981": {
+      "catalog_imdb_id": "tt10767386",
+      "verified_imdb_id": "tt6048644",
+      "evidence": "https://www.imdb.com/title/tt6048644/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts77545": {
+      "catalog_imdb_id": "tt6545162",
+      "verified_imdb_id": "tt7782022",
+      "evidence": "https://www.imdb.com/title/tt7782022/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm893816": {
+      "catalog_imdb_id": "tt10050362",
+      "verified_imdb_id": "tt1545304",
+      "evidence": "https://www.imdb.com/title/tt1545304/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts254916": {
+      "catalog_imdb_id": "tt13148876",
+      "verified_imdb_id": "tt11666848",
+      "evidence": "https://www.imdb.com/title/tt11666848/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm497383": {
+      "catalog_imdb_id": "tt6468740",
+      "verified_imdb_id": "tt8750570",
+      "evidence": "https://www.imdb.com/title/tt8750570/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm822099": {
+      "catalog_imdb_id": "tt10635720",
+      "verified_imdb_id": "tt10515086",
+      "evidence": "https://www.imdb.com/title/tt10515086/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts88352": {
+      "catalog_imdb_id": "tt10340990",
+      "verified_imdb_id": "tt10405394",
+      "evidence": "https://www.imdb.com/title/tt10405394/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts58225": {
+      "catalog_imdb_id": "tt15250768",
+      "verified_imdb_id": "tt7107518",
+      "evidence": "https://www.imdb.com/title/tt7107518/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm311898": {
+      "catalog_imdb_id": "tt6158968",
+      "verified_imdb_id": "tt5717492",
+      "evidence": "https://www.imdb.com/title/tt5717492/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm351214": {
+      "catalog_imdb_id": "tt2702692",
+      "verified_imdb_id": "tt7344360",
+      "evidence": "https://www.imdb.com/title/tt7344360/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts237751": {
+      "imdb_id": "tt12508898",
+      "source_title": "Gameboys",
+      "source_year": 2020,
+      "catalog_title": "Gameboys",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts320872": {
+      "imdb_id": "tt16369694",
+      "source_title": "Queer Eye: Germany",
+      "source_year": 2022,
+      "catalog_title": "Queer Eye Germany",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm38896": {
+      "catalog_imdb_id": "tt1673402",
+      "verified_imdb_id": "tt1063056",
+      "evidence": "https://www.imdb.com/title/tt1063056/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts300274": {
+      "imdb_id": "tt15036422",
+      "source_title": "Cooking with Paris",
+      "source_year": 2021,
+      "catalog_title": "Cooking With Paris",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm495609": {
+      "catalog_imdb_id": "tt7360648",
+      "verified_imdb_id": "tt8914492",
+      "evidence": "https://www.imdb.com/title/tt8914492/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts329700": {
+      "imdb_id": "tt18217272",
+      "source_title": "Life After Death with Tyler Henry",
+      "source_year": 2022,
+      "catalog_title": "Life After Death with Tyler Henry",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts82739": {
+      "imdb_id": "tt7785420",
+      "source_title": "Women of the Night",
+      "source_year": 2019,
+      "catalog_title": "Women of the Night",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts90511": {
+      "imdb_id": "tt10242266",
+      "source_title": "Crime Diaries: Night Out",
+      "source_year": 2019,
+      "catalog_title": "Crime Diaries: Night Out",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts52825": {
+      "imdb_id": "tt6353308",
+      "source_title": "The Princess Weiyoung",
+      "source_year": 2016,
+      "catalog_title": "The Princess Weiyoung",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts310335": {
+      "imdb_id": "tt15436028",
+      "source_title": "Insiders",
+      "source_year": 2021,
+      "catalog_title": "Insiders",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts320502": {
+      "imdb_id": "tt16584084",
+      "source_title": "Getting Curious with Jonathan Van Ness",
+      "source_year": 2022,
+      "catalog_title": "Getting Curious with Jonathan Van Ness",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts233530": {
+      "imdb_id": "tt11718294",
+      "source_title": "Win the Wilderness: Alaska",
+      "source_year": 2020,
+      "catalog_title": "Win the Wilderness: Alaska",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts273317": {
+      "imdb_id": "tt13878800",
+      "source_title": "Pitta Kathalu",
+      "source_year": 2021,
+      "catalog_title": "Pitta Kathalu",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm976632": {
+      "catalog_imdb_id": "tt17081346",
+      "verified_imdb_id": "tt11112526",
+      "evidence": "https://www.imdb.com/title/tt11112526/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm315850": {
+      "catalog_imdb_id": "tt6598734",
+      "verified_imdb_id": "tt6598626",
+      "evidence": "https://www.imdb.com/title/tt6598626/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts74959": {
+      "imdb_id": "tt7172230",
+      "source_title": "Yummy Mummies",
+      "source_year": 2017,
+      "catalog_title": "Yummy Mummies",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm315424": {
+      "catalog_imdb_id": "tt6520524",
+      "verified_imdb_id": "tt6518270",
+      "evidence": "https://www.imdb.com/title/tt6518270/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts283614": {
+      "imdb_id": "tt14164238",
+      "source_title": "Haunted: Latin America",
+      "source_year": 2021,
+      "catalog_title": "Haunted: Latin America",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts90645": {
+      "catalog_imdb_id": "tt8478108",
+      "verified_imdb_id": "tt8476166",
+      "evidence": "https://www.imdb.com/title/tt8476166/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts317612": {
+      "imdb_id": "tt15943826",
+      "source_title": "Love Is Blind: Japan",
+      "source_year": 2022,
+      "catalog_title": "Love is Blind: Japan",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts331449": {
+      "imdb_id": "tt18274172",
+      "source_title": "The Great Robbery of Brazil's Central Bank",
+      "source_year": 2022,
+      "catalog_title": "Hei$t: The Great Robbery of Brazil's Central Bank",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts83070": {
+      "catalog_imdb_id": "tt8989864",
+      "verified_imdb_id": "tt8728268",
+      "evidence": "https://www.imdb.com/title/tt8728268/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts240807": {
+      "imdb_id": "tt12360292",
+      "source_title": "Power Rangers Dino Fury",
+      "source_year": 2021,
+      "catalog_title": "Power Rangers Dino Fury",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts82398": {
+      "catalog_imdb_id": "tt11515942",
+      "verified_imdb_id": "tt7428106",
+      "evidence": "https://www.imdb.com/title/tt7428106/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts238316": {
+      "imdb_id": "tt12486430",
+      "source_title": "Twogether",
+      "source_year": 2020,
+      "catalog_title": "Twogether",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm321627": {
+      "imdb_id": "tt2782692",
+      "source_title": "Ali's Wedding",
+      "source_year": 2017,
+      "catalog_title": "Ali's Wedding",
+      "matched_format": "movie"
+    },
+    "jw_ts250872": {
+      "imdb_id": "tt12588286",
+      "source_title": "Southern Survival",
+      "source_year": 2020,
+      "catalog_title": "Southern Survival",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts310331": {
+      "imdb_id": "tt15204216",
+      "source_title": "Twentysomethings: Austin",
+      "source_year": 2021,
+      "catalog_title": "Twenty Somethings: Austin",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts81944": {
+      "catalog_imdb_id": "tt10777324",
+      "verified_imdb_id": "tt8687584",
+      "evidence": "https://www.imdb.com/title/tt8687584/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts309930": {
+      "imdb_id": "tt15268768",
+      "source_title": "Remarriage & Desires",
+      "source_year": 2022,
+      "catalog_title": "Remarriage & Desires",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts41899": {
+      "imdb_id": "tt6209442",
+      "source_title": "Nightmare Teacher",
+      "source_year": 2016,
+      "catalog_title": "Nightmare Teacher",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts273275": {
+      "imdb_id": "tt14037542",
+      "source_title": "Marriage or Mortgage",
+      "source_year": 2021,
+      "catalog_title": "Marriage or Mortgage",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts251272": {
+      "imdb_id": "tt12588326",
+      "source_title": "Skin Decision: Before and After",
+      "source_year": 2020,
+      "catalog_title": "Skin Decision: Before and After",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts257243": {
+      "imdb_id": "tt13329282",
+      "source_title": "Voices of Fire",
+      "source_year": 2020,
+      "catalog_title": "Voices of Fire",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts215869": {
+      "imdb_id": "tt10521644",
+      "source_title": "Extreme Engagement",
+      "source_year": 2019,
+      "catalog_title": "Extreme Engagement",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts293814": {
+      "imdb_id": "tt14550060",
+      "source_title": "Sparking Joy with Marie Kondo",
+      "source_year": 2021,
+      "catalog_title": "Sparking Joy with Marie Kondo",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts72196": {
+      "imdb_id": "tt15674202",
+      "source_title": "Swap Shop",
+      "source_year": 2021,
+      "catalog_title": "Swap Shop",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm426274": {
+      "catalog_imdb_id": "tt7395452",
+      "verified_imdb_id": "tt3960240",
+      "evidence": "https://www.imdb.com/title/tt3960240/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm436470": {
+      "imdb_id": "tt9099102",
+      "source_title": "No Escape Room",
+      "source_year": 2018,
+      "catalog_title": "No Escape Room",
+      "matched_format": "tvMovie"
+    },
+    "jw_ts302056": {
+      "imdb_id": "tt15192032",
+      "source_title": "Titletown High",
+      "source_year": 2021,
+      "catalog_title": "Titletown High",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts53166": {
+      "imdb_id": "tt5779222",
+      "source_title": "Julie's Greenroom",
+      "source_year": 2017,
+      "catalog_title": "Julie's Greenroom",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts87465": {
+      "catalog_imdb_id": "tt6474054",
+      "verified_imdb_id": "tt5113032",
+      "evidence": "https://www.imdb.com/title/tt5113032/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts61384": {
+      "imdb_id": "tt14267526",
+      "source_title": "My Love: Six Stories of True Love",
+      "source_year": 2021,
+      "catalog_title": "My Love: Six Stories of True Love",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts222802": {
+      "imdb_id": "tt11261994",
+      "source_title": "Once Upon A Time in Lingjian Mountain",
+      "source_year": 2019,
+      "catalog_title": "Once Upon a Time in Lingjian Mountain",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts45996": {
+      "catalog_imdb_id": "tt5632186",
+      "verified_imdb_id": "tt4345548",
+      "evidence": "https://www.imdb.com/title/tt4345548/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts89656": {
+      "imdb_id": "tt10628250",
+      "source_title": "The Legend of White Snake",
+      "source_year": 2019,
+      "catalog_title": "The Legend of White Snake",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts83450": {
+      "imdb_id": "tt6506806",
+      "source_title": "Close Your Eyes Before It's Dark",
+      "source_year": 2016,
+      "catalog_title": "Close Your Eyes Before It's Dark",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts308053": {
+      "imdb_id": "tt15320436",
+      "source_title": "Jailbirds New Orleans",
+      "source_year": 2021,
+      "catalog_title": "Jailbirds New Orleans",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts224906": {
+      "imdb_id": "tt11569628",
+      "source_title": "Find Yourself",
+      "source_year": 2020,
+      "catalog_title": "Find Yourself",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts75887": {
+      "imdb_id": "tt7936386",
+      "source_title": "Paul Hollywood's Big Continental Road Trip",
+      "source_year": 2017,
+      "catalog_title": "Paul Hollywood's Big Continental Road Trip",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts85515": {
+      "catalog_imdb_id": "tt10438662",
+      "verified_imdb_id": "tt9905660",
+      "evidence": "https://www.imdb.com/title/tt9905660/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts218367": {
+      "imdb_id": "tt10702412",
+      "source_title": "Secreto bien guardado",
+      "source_year": 2019,
+      "catalog_title": "Secreto bien guardado",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts21876": {
+      "imdb_id": "tt6131630",
+      "source_title": "My Sunshine",
+      "source_year": 2015,
+      "catalog_title": "My Sunshine",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts222606": {
+      "imdb_id": "tt11377920",
+      "source_title": "Black Dog",
+      "source_year": 2019,
+      "catalog_title": "Black Dog",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts253288": {
+      "imdb_id": "tt12875768",
+      "source_title": "Felipe Esparza: Bad Decisions",
+      "source_year": 2020,
+      "catalog_title": "Felipe Esparza: Bad Decisions",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts87599": {
+      "imdb_id": "tt10472296",
+      "source_title": "Somewhere Only We Know",
+      "source_year": 2019,
+      "catalog_title": "Somewhere Only We Know",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts314648": {
+      "imdb_id": "tt12748032",
+      "source_title": "The Witcher: A Look Inside the Episodes",
+      "source_year": 2020,
+      "catalog_title": "The Witcher: A Look Inside the Episodes",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts32561": {
+      "imdb_id": "tt4381290",
+      "source_title": "Office Girls",
+      "source_year": 2011,
+      "catalog_title": "Office Girls",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts304468": {
+      "catalog_imdb_id": "tt15309342",
+      "verified_imdb_id": "tt15181094",
+      "evidence": "https://www.imdb.com/title/tt15181094/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts249161": {
+      "imdb_id": "tt5528490",
+      "source_title": "Tariqi: My Way",
+      "source_year": 2015,
+      "catalog_title": "Tariqi: My Way",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts214463": {
+      "imdb_id": "tt10348478",
+      "source_title": "Los Briceño, una familia todo terreno",
+      "source_year": 2019,
+      "catalog_title": "Los Briceño, una familia todo terreno",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm244923": {
+      "catalog_imdb_id": "tt5684860",
+      "verified_imdb_id": "tt4994736",
+      "evidence": "https://www.imdb.com/title/tt4994736/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm283559": {
+      "catalog_imdb_id": "tt5805298",
+      "verified_imdb_id": "tt5370828",
+      "evidence": "https://www.imdb.com/title/tt5370828/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts234505": {
+      "imdb_id": "tt11823028",
+      "source_title": "Fary: Hexagone",
+      "source_year": 2020,
+      "catalog_title": "Fary: Hexagone",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts45322": {
+      "imdb_id": "tt12071466",
+      "source_title": "Wait, My Youth",
+      "source_year": 2019,
+      "catalog_title": "Wait, My Youth",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts266966": {
+      "imdb_id": "tt12567164",
+      "source_title": "Juman",
+      "source_year": 2019,
+      "catalog_title": "Juman",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts343251": {
+      "imdb_id": "tt15060900",
+      "source_title": "Green Mothers Club",
+      "source_year": 2022,
+      "catalog_title": "Green Mothers' Club",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts255823": {
+      "imdb_id": "tt13280838",
+      "source_title": "The House Arrest of Us",
+      "source_year": 2020,
+      "catalog_title": "The House Arrest of Us",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts235689": {
+      "imdb_id": "tt11942052",
+      "source_title": "J-Style Trip",
+      "source_year": 2020,
+      "catalog_title": "J-Style Trip",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts235862": {
+      "imdb_id": "tt12458252",
+      "source_title": "My Unfamiliar Family",
+      "source_year": 2020,
+      "catalog_title": "My Unfamiliar Family",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts32460": {
+      "imdb_id": "tt6357282",
+      "source_title": "Inborn Pair",
+      "source_year": 2011,
+      "catalog_title": "Inborn Pair",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts77219": {
+      "imdb_id": "tt8835780",
+      "source_title": "Part-Time Idol",
+      "source_year": 2017,
+      "catalog_title": "Part-Time Idol",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts103918": {
+      "imdb_id": "tt9328616",
+      "source_title": "The Good Bandit",
+      "source_year": 2019,
+      "catalog_title": "The Good Bandit",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts52950": {
+      "imdb_id": "tt6954524",
+      "source_title": "Miss in Kiss",
+      "source_year": 2016,
+      "catalog_title": "Miss in Kiss",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts12444": {
+      "imdb_id": "tt4304720",
+      "source_title": "The Fierce Wife",
+      "source_year": 2010,
+      "catalog_title": "The Fierce Wife",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts285471": {
+      "imdb_id": "tt14210424",
+      "source_title": "The Wedding Coach",
+      "source_year": 2021,
+      "catalog_title": "The Wedding Coach",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts101883": {
+      "imdb_id": "tt9642576",
+      "source_title": "Regiment Diaries",
+      "source_year": 2018,
+      "catalog_title": "Regiment Diaries",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts53017": {
+      "imdb_id": "tt9874364",
+      "source_title": "Best Lover",
+      "source_year": 2016,
+      "catalog_title": "Best Lover",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm246485": {
+      "catalog_imdb_id": "tt5559394",
+      "verified_imdb_id": "tt5377564",
+      "evidence": "https://www.imdb.com/title/tt5377564/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts270742": {
+      "imdb_id": "tt14017966",
+      "source_title": "Korean Pork Belly Rhapsody",
+      "source_year": 2020,
+      "catalog_title": "Korean Pork Belly Rhapsody",
+      "matched_format": "tvSeries"
+    },
+    "jw_tm407775": {
+      "catalog_imdb_id": "tt9817230",
+      "verified_imdb_id": "tt7530986",
+      "evidence": "https://www.imdb.com/title/tt7530986/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts32752": {
+      "imdb_id": "tt6707142",
+      "source_title": "Two Fathers",
+      "source_year": 2013,
+      "catalog_title": "Two Fathers",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts90696": {
+      "imdb_id": "tt10397430",
+      "source_title": "In The Bosom of a Thorn",
+      "source_year": 2019,
+      "catalog_title": "In the Bosom of a Thorn",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts91990": {
+      "imdb_id": "tt9583184",
+      "source_title": "The Creative Indians",
+      "source_year": 2016,
+      "catalog_title": "The Creative Indians",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts58528": {
+      "catalog_imdb_id": "tt8358972",
+      "verified_imdb_id": "tt1885855",
+      "evidence": "https://www.imdb.com/title/tt1885855/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm270555": {
+      "catalog_imdb_id": "tt5952534",
+      "verified_imdb_id": "tt5952266",
+      "evidence": "https://www.imdb.com/title/tt5952266/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts287687": {
+      "imdb_id": "tt14492912",
+      "source_title": "Lava Ka Dhaava",
+      "source_year": 2021,
+      "catalog_title": "Lava Ka Dhaava",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts297685": {
+      "imdb_id": "tt16077338",
+      "source_title": "I Need Romance",
+      "source_year": 2021,
+      "catalog_title": "I Need Romance",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts326029": {
+      "catalog_imdb_id": "tt17076336",
+      "verified_imdb_id": "tt14494806",
+      "evidence": "https://www.imdb.com/title/tt14494806/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm211571": {
+      "catalog_imdb_id": "tt5016660",
+      "verified_imdb_id": "tt4505260",
+      "evidence": "https://www.imdb.com/title/tt4505260/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts97584": {
+      "imdb_id": "tt7201224",
+      "source_title": "Highland: Thailand's Marijuana Awakening",
+      "source_year": 2017,
+      "catalog_title": "Highland: Thailand's Marijuana Awakening",
+      "matched_format": "tvMiniSeries"
+    },
+    "jw_ts35628": {
+      "catalog_imdb_id": "tt2931868",
+      "verified_imdb_id": "tt3441810",
+      "evidence": "https://www.imdb.com/title/tt3441810/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts231260": {
+      "imdb_id": "tt11465292",
+      "source_title": "Last One Standing",
+      "source_year": 2019,
+      "catalog_title": "Last One Standing",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts223115": {
+      "imdb_id": "tt13846404",
+      "source_title": "The Charming Stepmom",
+      "source_year": 2019,
+      "catalog_title": "The Charming Stepmom",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts283159": {
+      "imdb_id": "tt14592684",
+      "source_title": "A Perfect Day for Arsenide",
+      "source_year": 2020,
+      "catalog_title": "A Perfect Day for Arsenide",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts107543": {
+      "imdb_id": "tt8834748",
+      "source_title": "Mystic Whispers",
+      "source_year": 2014,
+      "catalog_title": "Mystic Whispers",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts39465": {
+      "imdb_id": "tt7131690",
+      "source_title": "Yours Fatefully",
+      "source_year": 2012,
+      "catalog_title": "Yours Fatefully",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts56648": {
+      "catalog_imdb_id": "tt6502890",
+      "verified_imdb_id": "tt6792200",
+      "evidence": "https://www.imdb.com/title/tt6792200/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts82475": {
+      "imdb_id": "tt7131688",
+      "source_title": "The Dream Job",
+      "source_year": 2016,
+      "catalog_title": "The Dream Job",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts250172": {
+      "imdb_id": "tt12467250",
+      "source_title": "Afronta!",
+      "source_year": 2017,
+      "catalog_title": "Afronta!",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts82268": {
+      "catalog_imdb_id": "tt5811766",
+      "verified_imdb_id": "tt5909930",
+      "evidence": "https://www.imdb.com/title/tt5909930/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts90466": {
+      "catalog_imdb_id": "tt10282734",
+      "verified_imdb_id": "tt10282684",
+      "evidence": "https://www.imdb.com/title/tt10282684/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_ts288861": {
+      "imdb_id": "tt15978704",
+      "source_title": "Let's Eat",
+      "source_year": 2021,
+      "catalog_title": "Let's Eat",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts296581": {
+      "imdb_id": "tt15134080",
+      "source_title": "The Mystic River",
+      "source_year": 2021,
+      "catalog_title": "The Mystic River",
+      "matched_format": "tvSeries"
+    },
+    "jw_ts312094": {
+      "catalog_imdb_id": "tt15569106",
+      "verified_imdb_id": "tt15567434",
+      "evidence": "https://www.imdb.com/title/tt15567434/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm434553": {
+      "imdb_id": "tt3547306",
+      "source_title": "Cut Throat City",
+      "source_year": 2020,
+      "catalog_title": "Cut Throat City",
+      "matched_format": "movie"
+    },
+    "jw_tm857397": {
+      "catalog_imdb_id": "tt11829302",
+      "verified_imdb_id": "tt6668212",
+      "evidence": "https://www.imdb.com/title/tt6668212/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm420800": {
+      "catalog_imdb_id": "tt15739130",
+      "verified_imdb_id": "tt6290418",
+      "evidence": "https://www.imdb.com/title/tt6290418/",
+      "rule": "Unique title (exact or >=0.90 similarity), exact catalog year and compatible title format"
+    },
+    "jw_tm283938": {
+      "imdb_id": "tt4796634",
+      "source_title": "Selfie 69",
+      "source_year": 2016,
+      "catalog_title": "Selfie 69",
+      "matched_format": "movie"
+    }
+  },
+  "failures": {
+    "jw_ts58025": "No unambiguous title/year/format match",
+    "jw_tm528287": "Not portrait art",
+    "jw_tm835414": "No unambiguous title/year/format match",
+    "jw_ts241486": "No unambiguous title/year/format match",
+    "jw_ts75897": "No unambiguous title/year/format match",
+    "jw_ts268592": "No unambiguous title/year/format match",
+    "jw_ts82327": "No unambiguous title/year/format match",
+    "jw_tm812998": "No unambiguous title/year/format match",
+    "jw_ts74931": "No unambiguous title/year/format match",
+    "jw_ts98353": "Not portrait art",
+    "jw_ts231159": "Not portrait art",
+    "jw_ts75002": "No unambiguous title/year/format match",
+    "jw_tm414285": "No unambiguous title/year/format match",
+    "jw_ts54028": "No unambiguous title/year/format match",
+    "jw_tm239739": "No unambiguous title/year/format match",
+    "jw_tm193211": "No unambiguous title/year/format match",
+    "jw_ts84646": "No unambiguous title/year/format match",
+    "jw_ts76313": "No unambiguous title/year/format match",
+    "jw_tm234586": "No unambiguous title/year/format match",
+    "jw_tm316311": "No unambiguous title/year/format match",
+    "jw_tm361746": "No unambiguous title/year/format match",
+    "jw_ts85138": "No unambiguous title/year/format match",
+    "jw_ts306526": "No unambiguous title/year/format match",
+    "jw_ts87361": "No unambiguous title/year/format match",
+    "jw_tm447261": "No unambiguous title/year/format match",
+    "jw_ts88821": "No unambiguous title/year/format match",
+    "jw_ts80466": "No unambiguous title/year/format match",
+    "jw_tm203056": "No unambiguous title/year/format match",
+    "jw_ts313849": "Not portrait art",
+    "jw_ts521": "No unambiguous title/year/format match",
+    "jw_ts83449": "No unambiguous title/year/format match",
+    "jw_ts67595": "No unambiguous title/year/format match",
+    "jw_ts23797": "No unambiguous title/year/format match",
+    "jw_ts80692": "Not portrait art",
+    "jw_tm294696": "No unambiguous title/year/format match",
+    "jw_ts98316": "Not portrait art",
+    "jw_tm22989": "No unambiguous title/year/format match",
+    "jw_tm494531": "No unambiguous title/year/format match",
+    "jw_ts345200": "No unambiguous title/year/format match",
+    "jw_ts252695": "No unambiguous title/year/format match",
+    "jw_ts87591": "Not portrait art",
+    "jw_ts86302": "No unambiguous title/year/format match",
+    "jw_tm375302": "No unambiguous title/year/format match",
+    "jw_ts285470": "Not portrait art",
+    "jw_ts54112": "No unambiguous title/year/format match",
+    "jw_ts95011": "No unambiguous title/year/format match",
+    "jw_tm835432": "No unambiguous title/year/format match",
+    "jw_ts44064": "No unambiguous title/year/format match",
+    "jw_ts188031": "No unambiguous title/year/format match",
+    "jw_ts39604": "No unambiguous title/year/format match",
+    "jw_ts319608": "No unambiguous title/year/format match",
+    "jw_ts137477": "No unambiguous title/year/format match",
+    "jw_ts87884": "No unambiguous title/year/format match",
+    "jw_ts84341": "No unambiguous title/year/format match",
+    "jw_ts126804": "No unambiguous title/year/format match",
+    "jw_ts20556": "No unambiguous title/year/format match",
+    "jw_ts322267": "No unambiguous title/year/format match",
+    "jw_ts251119": "No unambiguous title/year/format match",
+    "jw_ts29581": "Not portrait art",
+    "jw_ts82825": "No unambiguous title/year/format match",
+    "jw_ts222901": "No unambiguous title/year/format match",
+    "jw_tm242755": "No unambiguous title/year/format match",
+    "jw_ts55939": "No unambiguous title/year/format match",
+    "jw_ts154625": "No unambiguous title/year/format match",
+    "jw_ts144323": "Not portrait art",
+    "jw_ts261583": "Not portrait art",
+    "jw_ts111582": "No unambiguous title/year/format match",
+    "jw_ts40702": "No unambiguous title/year/format match",
+    "jw_ts63001": "No unambiguous title/year/format match",
+    "jw_tm326624": "No unambiguous title/year/format match",
+    "jw_tm320727": "No unambiguous title/year/format match",
+    "jw_tm1022912": "No unambiguous title/year/format match",
+    "jw_tm348392": "No unambiguous title/year/format match"
+  },
+  "rate_limited": false,
+  "raw_catalog_unchanged": true
+}

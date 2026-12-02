@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0.0",
+  "data": {
+    "_note": "已切换到 A 同学正式交付的 works.json（4000 部）。合成样例仍在 data/sample/ 供自测。",
+    "path": "data/works.json",
+    "format": "auto",
+    "encoding": "utf-8-sig",
+    "strict": false,
+    "id_fallback": "title_norm",
+    "derive_series": true
+  },
+  "category": {
+    "same_fields": [
+      "form",
+      "presentation"
+    ],
+    "cross_policy": "different_key",
+    "cross_require_shared_dimension": false,
+    "dimension_separation_check": true,
+    "unknown_bucket": "未知"
+  },
+  "text": {
+    "tokenizer": "english",
+    "field_weights": {
+      "title": 2.0,
+      "aliases": 1.0,
+      "synopsis": 1.0,
+      "genres": 2.5,
+      "keywords": 3.0,
+      "people": 0.6,
+      "region": 0.3,
+      "series": 0.5
+    },
+    "synopsis_keywords": 12,
+    "use_concept_alias": true,
+    "concept_boost": 1.5,
+    "max_features": 60000
+  },
+  "representation": {
+    "_backend_options": "concept(零依赖, 概念+语料共现语义扩展) | lsa(需 numpy, 真·截断SVD) | external(OpenAI兼容embedding接口) | transformer(sentence-transformers)",
+    "backend": "concept",
+    "min_df": 1,
+    "max_df_ratio": 0.85,
+    "sublinear_tf": true,
+    "max_features": 60000,
+    "max_postings": 400,
+    "expansion_alpha": 0.35,
+    "expansion_neighbors": 4,
+    "expansion_top_terms": 30,
+    "lsa_dim": 64,
+    "lsa_iterations": 24,
+    "lsa_seed": 42,
+    "normalize": true,
+    "external": {
+      "provider": "none",
+      "model": "",
+      "endpoint": "",
+      "api_key_env": "RECSYS_EMBEDDING_KEY",
+      "batch_size": 32,
+      "dim": 0
+    }
+  },
+  "baseline": {
+    "use_synopsis_keywords": true,
+    "use_people": true,
+    "use_meta": true,
+    "tag_idf_power": 1.0,
+    "meta_weight": 0.15
+  },
+  "recall": {
+    "candidate_pool": 100,
+    "broad_limit": 400,
+    "per_lane_k": 5,
+    "exclude_self": true,
+    "exclude_duplicate_titles": true,
+    "min_score": 0.0,
+    "_single_signal_note": "孤立关键词证据不可靠（英文关键词存在一词多义），无题材/概念/主创/系列印证时按以下系数打折；设为 1.0 关闭该校正",
+    "single_signal_penalty": 0.6,
+    "weak_signal_penalty": 0.85
+  },
+  "rerank": {
+    "method": "mmr",
+    "exploration": 0.5,
+    "lambda_at_zero_exploration": 0.95,
+    "lambda_at_one_exploration": 0.45,
+    "redundancy_weights": {
+      "lsa": 0.35,
+      "genre": 0.25,
+      "keyword": 0.2,
+      "series": 0.1,
+      "people": 0.1
+    },
+    "max_per_series": 1,
+    "max_per_category_cross": 2,
+    "max_per_genre": 0,
+    "enforce_constraints_as_hard_filter": false
+  },
+  "reason": {
+    "language": "zh",
+    "max_evidence": 4,
+    "_polish_options": "none(默认, 零依赖模板) | llm(OpenAI兼容接口, 离线预生成+在线只读缓存) | 自定义 register_polisher 名称",
+    "polish_provider": "none",
+    "allow_online_call": false,
+    "cache_file": "artifacts/reason_cache.json",
+    "llm": {
+      "endpoint": "https://api.openai.com/v1/chat/completions",
+      "model": "gpt-4o-mini",
+      "api_key_env": "RECSYS_LLM_KEY",
+      "api_key_optional": false,
+      "temperature": 0.3,
+      "max_tokens": 256,
+      "timeout": 15,
+      "retries": 1,
+      "max_chars": 120,
+      "rpm": 0,
+      "tpm": 0,
+      "weekly_tokens": 0,
+      "usage_file": "artifacts/llm_usage.json",
+      "system_prompt": "",
+      "extra_headers": {}
+    }
+  },
+  "experiment": {
+    "seed": 42,
+    "test_size": 40,
+    "blind_trials": 10,
+    "strategies": [
+      "baseline",
+      "vector",
+      "diverse"
+    ],
+    "include_efficiency": true,
+    "seed_work_ids": [
+      "jw_tm92641",
+      "jw_ts4",
+      "jw_tm134967",
+      "jw_ts3371"
+    ],
+    "evaluation_k": 5
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000,
+    "cors": true
+  },
+  "paths": {
+    "artifacts": "artifacts",
+    "outputs": "outputs",
+    "feedback": "outputs/feedback.jsonl"
+  }
+}

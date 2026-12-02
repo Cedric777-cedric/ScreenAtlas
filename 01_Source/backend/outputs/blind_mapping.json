@@ -1,0 +1,146 @@
+{
+  "_note": "仅 B 同学汇总时使用，请勿提供给评测参与者",
+  "seed": 42,
+  "mapping": {
+    "T01": {
+      "列表甲": {
+        "code": "L1516",
+        "strategy": "diverse"
+      },
+      "列表乙": {
+        "code": "L1411",
+        "strategy": "vector"
+      },
+      "列表丙": {
+        "code": "L1832",
+        "strategy": "baseline"
+      }
+    },
+    "T02": {
+      "列表甲": {
+        "code": "L2026",
+        "strategy": "baseline"
+      },
+      "列表乙": {
+        "code": "L2993",
+        "strategy": "diverse"
+      },
+      "列表丙": {
+        "code": "L1908",
+        "strategy": "vector"
+      }
+    },
+    "T03": {
+      "列表甲": {
+        "code": "L6662",
+        "strategy": "vector"
+      },
+      "列表乙": {
+        "code": "L7840",
+        "strategy": "diverse"
+      },
+      "列表丙": {
+        "code": "L3055",
+        "strategy": "baseline"
+      }
+    },
+    "T04": {
+      "列表甲": {
+        "code": "L3659",
+        "strategy": "diverse"
+      },
+      "列表乙": {
+        "code": "L1224",
+        "strategy": "baseline"
+      },
+      "列表丙": {
+        "code": "L9395",
+        "strategy": "vector"
+      }
+    },
+    "T05": {
+      "列表甲": {
+        "code": "L1883",
+        "strategy": "diverse"
+      },
+      "列表乙": {
+        "code": "L8829",
+        "strategy": "vector"
+      },
+      "列表丙": {
+        "code": "L2480",
+        "strategy": "baseline"
+      }
+    },
+    "T06": {
+      "列表甲": {
+        "code": "L9574",
+        "strategy": "baseline"
+      },
+      "列表乙": {
+        "code": "L6492",
+        "strategy": "vector"
+      },
+      "列表丙": {
+        "code": "L7925",
+        "strategy": "diverse"
+      }
+    },
+    "T07": {
+      "列表甲": {
+        "code": "L4131",
+        "strategy": "vector"
+      },
+      "列表乙": {
+        "code": "L8221",
+        "strategy": "diverse"
+      },
+      "列表丙": {
+        "code": "L2839",
+        "strategy": "baseline"
+      }
+    },
+    "T08": {
+      "列表甲": {
+        "code": "L2339",
+        "strategy": "baseline"
+      },
+      "列表乙": {
+        "code": "L7769",
+        "strategy": "vector"
+      },
+      "列表丙": {
+        "code": "L3267",
+        "strategy": "diverse"
+      }
+    },
+    "T09": {
+      "列表甲": {
+        "code": "L9765",
+        "strategy": "diverse"
+      },
+      "列表乙": {
+        "code": "L5237",
+        "strategy": "vector"
+      },
+      "列表丙": {
+        "code": "L2687",
+        "strategy": "baseline"
+      }
+    },
+    "T10": {
+      "列表甲": {
+        "code": "L9382",
+        "strategy": "baseline"
+      },
+      "列表乙": {
+        "code": "L3220",
+        "strategy": "vector"
+      },
+      "列表丙": {
+        "code": "L2099",
+        "strategy": "diverse"
+      }
+    }
+  }
+}

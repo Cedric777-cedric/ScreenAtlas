@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-02",
+  "scope": "Replace access credentials only in the course copy; retained original deployment and real database untouched.",
+  "assignment_by_anonymous_id_before_sha256": "10c2de2224e055c4c4975ee5a9d9f35e6b4734c83494e21459203ac5d63b67e7",
+  "assignment_by_anonymous_id_after_sha256": "10c2de2224e055c4c4975ee5a9d9f35e6b4734c83494e21459203ac5d63b67e7",
+  "all_assignment_content_identical": true,
+  "original_hash_evidence": {
+    "study/frozen_study_private.json": "78273e78b64b42e58ffee4bd14bad1dabf84b90ef9a205c16f63d6bef399778b",
+    "study/frozen_recommendations.json": "bcd0c5ad0e8413ee57ee901b627d53c6d113ff76241685ee4673feef5e612d80",
+    "study/private_invites.json": "1896232dfad048e83f750deed036d3a324da3e49ad6ba79d452098c1a709cf46",
+    "backend/data/works.json": "c25973256c35d8f0c49df14145baf88eed306605ebccb1c599422bf4e7e5a061"
+  },
+  "packaged_fixture_hashes": {
+    "study/frozen_study_private.json": "4375406c75bfedde58895d4f21d31bed0d16dc01418f17514b191a97d42bc526",
+    "study/frozen_recommendations.json": "bcd0c5ad0e8413ee57ee901b627d53c6d113ff76241685ee4673feef5e612d80",
+    "study/private_invites.json": "a7a666249a136594f41cad7157f7d53d4dd1b084f2b13e261ee998eb49dcaaf5",
+    "backend/data/works.json": "c25973256c35d8f0c49df14145baf88eed306605ebccb1c599422bf4e7e5a061"
+  },
+  "real_csv_sha256": "05499dad7ebbd8853ecff4427ef0109dd5677409ddaf11c1e23e17fe1164b2a1",
+  "important": "preserved_sha256 and study_plan credential digests in this copy check sanitized fixtures; not a claim that the token bytes remain original."
+}

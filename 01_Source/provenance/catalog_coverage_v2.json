@@ -1,0 +1,303 @@
+{
+  "catalog": 4000,
+  "chinese_descriptions": 4000,
+  "chinese_script_titles": 3898,
+  "cached_posters": 3927,
+  "poster_coverage": 0.98175,
+  "all_cached_images_decoded": true,
+  "remaining_without_verified_art": [
+    {
+      "work_id": "jw_ts58025",
+      "title": "My Little Pony: Equestria Girls"
+    },
+    {
+      "work_id": "jw_tm528287",
+      "title": "Chhota Bheem in African Safari"
+    },
+    {
+      "work_id": "jw_tm835414",
+      "title": "Sitara"
+    },
+    {
+      "work_id": "jw_ts241486",
+      "title": "Pokémon Journeys: The Series"
+    },
+    {
+      "work_id": "jw_ts75897",
+      "title": "Kulipari: An Army of Frogs"
+    },
+    {
+      "work_id": "jw_ts268592",
+      "title": "Beyblade Burst Rise"
+    },
+    {
+      "work_id": "jw_ts82327",
+      "title": "Три кота"
+    },
+    {
+      "work_id": "jw_tm812998",
+      "title": "Miracle in Cell No. 7"
+    },
+    {
+      "work_id": "jw_ts74931",
+      "title": "Kung Fu Panda Awesome Secrets"
+    },
+    {
+      "work_id": "jw_ts98353",
+      "title": "DreamWorks Spooky Stories"
+    },
+    {
+      "work_id": "jw_ts231159",
+      "title": "Learning Songs by Little Baby Bum: Nursery Rhyme Friends"
+    },
+    {
+      "work_id": "jw_ts75002",
+      "title": "Borderliner"
+    },
+    {
+      "work_id": "jw_tm414285",
+      "title": "Abducted in Plain Sight"
+    },
+    {
+      "work_id": "jw_ts54028",
+      "title": "Case"
+    },
+    {
+      "work_id": "jw_tm239739",
+      "title": "Raman Raghav 2.0"
+    },
+    {
+      "work_id": "jw_tm193211",
+      "title": "Mucize"
+    },
+    {
+      "work_id": "jw_ts84646",
+      "title": "Warrior"
+    },
+    {
+      "work_id": "jw_ts76313",
+      "title": "Sisters"
+    },
+    {
+      "work_id": "jw_tm234586",
+      "title": "Visaranai"
+    },
+    {
+      "work_id": "jw_tm316311",
+      "title": "Wasp Network"
+    },
+    {
+      "work_id": "jw_tm361746",
+      "title": "Ophelia"
+    },
+    {
+      "work_id": "jw_ts85138",
+      "title": "Dogs"
+    },
+    {
+      "work_id": "jw_ts306526",
+      "title": "Queen"
+    },
+    {
+      "work_id": "jw_ts87361",
+      "title": "Back with the Ex"
+    },
+    {
+      "work_id": "jw_tm447261",
+      "title": "Free Rein: The Twelve Neighs of Christmas"
+    },
+    {
+      "work_id": "jw_ts88821",
+      "title": "I Hear You"
+    },
+    {
+      "work_id": "jw_ts80466",
+      "title": "Secret Agent Selection: WW2"
+    },
+    {
+      "work_id": "jw_tm203056",
+      "title": "Husband Factor"
+    },
+    {
+      "work_id": "jw_ts313849",
+      "title": "Blown Away: Christmas"
+    },
+    {
+      "work_id": "jw_ts521",
+      "title": "Black Ink Crew New York"
+    },
+    {
+      "work_id": "jw_ts83449",
+      "title": "Love Storm"
+    },
+    {
+      "work_id": "jw_ts67595",
+      "title": "El Escamoso"
+    },
+    {
+      "work_id": "jw_ts23797",
+      "title": "Black & White"
+    },
+    {
+      "work_id": "jw_ts80692",
+      "title": "REA(L)OVE"
+    },
+    {
+      "work_id": "jw_tm294696",
+      "title": "Bygones Be Bygones"
+    },
+    {
+      "work_id": "jw_ts98316",
+      "title": "Edge of the Universe"
+    },
+    {
+      "work_id": "jw_tm22989",
+      "title": "Jim Gaffigan: Beyond the Pale"
+    },
+    {
+      "work_id": "jw_tm494531",
+      "title": "Seventeen"
+    },
+    {
+      "work_id": "jw_ts345200",
+      "title": "Borgen - Power & Glory"
+    },
+    {
+      "work_id": "jw_ts252695",
+      "title": "Bookmarks: Celebrating Black Voices"
+    },
+    {
+      "work_id": "jw_ts87591",
+      "title": "Justice: Qalb Al Adala"
+    },
+    {
+      "work_id": "jw_ts86302",
+      "title": "Check The Store Next Door"
+    },
+    {
+      "work_id": "jw_tm375302",
+      "title": "Derren Brown: The Push"
+    },
+    {
+      "work_id": "jw_ts285470",
+      "title": "Pet Stars"
+    },
+    {
+      "work_id": "jw_ts54112",
+      "title": "Life Plan A and B"
+    },
+    {
+      "work_id": "jw_ts95011",
+      "title": "Move"
+    },
+    {
+      "work_id": "jw_tm835432",
+      "title": "Sky High"
+    },
+    {
+      "work_id": "jw_ts44064",
+      "title": "Drunken to Love You"
+    },
+    {
+      "work_id": "jw_ts188031",
+      "title": "Pink Zone"
+    },
+    {
+      "work_id": "jw_ts39604",
+      "title": "The Hospital"
+    },
+    {
+      "work_id": "jw_ts319608",
+      "title": "The Family That Sings Together: The Camargos"
+    },
+    {
+      "work_id": "jw_ts137477",
+      "title": "Behind Enemy Lines"
+    },
+    {
+      "work_id": "jw_ts87884",
+      "title": "Sons of the Caliphate"
+    },
+    {
+      "work_id": "jw_ts84341",
+      "title": "What She Put on the Table"
+    },
+    {
+      "work_id": "jw_ts126804",
+      "title": "My MVP Valentine"
+    },
+    {
+      "work_id": "jw_ts20556",
+      "title": "Teen Mom 2"
+    },
+    {
+      "work_id": "jw_ts322267",
+      "title": "The Big Shot Game Show"
+    },
+    {
+      "work_id": "jw_ts251119",
+      "title": "Hook"
+    },
+    {
+      "work_id": "jw_ts29581",
+      "title": "Unriddle"
+    },
+    {
+      "work_id": "jw_ts82825",
+      "title": "La Casa"
+    },
+    {
+      "work_id": "jw_ts222901",
+      "title": "糖糖Online"
+    },
+    {
+      "work_id": "jw_tm242755",
+      "title": "Ordinary World"
+    },
+    {
+      "work_id": "jw_ts55939",
+      "title": "Bonus Family"
+    },
+    {
+      "work_id": "jw_ts154625",
+      "title": "Dérapages"
+    },
+    {
+      "work_id": "jw_ts144323",
+      "title": "Unnatural Selection"
+    },
+    {
+      "work_id": "jw_ts261583",
+      "title": "Ojo's in d' House"
+    },
+    {
+      "work_id": "jw_ts111582",
+      "title": "The Platform"
+    },
+    {
+      "work_id": "jw_ts40702",
+      "title": "The Ultimatum"
+    },
+    {
+      "work_id": "jw_ts63001",
+      "title": "High Risk"
+    },
+    {
+      "work_id": "jw_tm326624",
+      "title": "Unrest"
+    },
+    {
+      "work_id": "jw_tm320727",
+      "title": "Norm Macdonald: Hitler's Dog, Gossip & Trickery"
+    },
+    {
+      "work_id": "jw_tm1022912",
+      "title": "One"
+    },
+    {
+      "work_id": "jw_tm348392",
+      "title": "The Last Shaman"
+    }
+  ],
+  "review_note": "Machine translations and provisional names are labeled; coverage is not a claim of perfect translation quality."
+}

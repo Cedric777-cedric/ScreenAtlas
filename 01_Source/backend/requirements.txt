@@ -1,0 +1,20 @@
+# 核心实现零第三方依赖，仅 Python 3.10+ 标准库即可运行全部功能。
+# 以下均为「可选增强」，不安装不影响任何交付物；安装后程序会自动检测并启用。
+
+# --- 可选：jieba 中文分词（config: text.tokenizer=jieba） ---
+# jieba>=0.42.1
+
+# --- 可选：LSA 潜在语义向量后端（config: representation.backend=lsa） ---
+# numpy>=1.24
+
+# --- 可选：本地句向量后端（config: representation.backend=transformer） ---
+# sentence-transformers>=2.2
+
+# --- 可选：外部 embedding 接口（config: representation.backend=external） ---
+# 使用标准库 urllib，无需额外包；需配置 representation.external.* 与环境变量密钥
+
+# --- 可选：大模型润色推荐理由（config: reason.polish_provider=llm） ---
+# 同样使用标准库 urllib 调用 OpenAI 兼容 /v1/chat/completions，无需额外包；
+# .env 也由标准库解析（无需 python-dotenv）；默认关闭且失败自动回退模板
+
+# 运行自测：python -m unittest discover -s tests -v

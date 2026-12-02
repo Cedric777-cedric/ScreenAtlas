@@ -1,0 +1,3623 @@
+[
+  {
+    "work_id": "jw_tm92641",
+    "title": "Inception",
+    "category": "真人电影",
+    "strategies": {
+      "baseline": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm979688",
+              "title": "Homunculus",
+              "score": 0.1321,
+              "relevance": 0.1321,
+              "category": "真人电影",
+              "rank": 1,
+              "reason": "与《Inception》同属真人电影，均涉及「记忆与梦境」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "subconscious",
+                  "detail": "关键词都包含「subconscious」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "subconsciou",
+                  "detail": "两部作品的简介都提到「subconsciou」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm363103",
+              "title": "Perfect Bid: The Contestant Who Knew Too Much",
+              "score": 0.0531,
+              "relevance": 0.0531,
+              "category": "真人电影",
+              "rank": 2,
+              "reason": "与《Inception》同属真人电影，均涉及「记忆与梦境」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "inception",
+                  "detail": "两部作品的简介都提到「inception」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm886464",
+              "title": "The Wrong Missy",
+              "score": 0.0515,
+              "relevance": 0.0515,
+              "category": "真人电影",
+              "rank": 3,
+              "reason": "简介与关键词的文本内容与《Inception》接近（相似度 0.05），可作为同一兴趣方向下的延伸观看。",
+              "evidence": [
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "corporate",
+                  "detail": "两部作品的简介都提到「corporate」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm437631",
+              "title": "Derren Brown: Sacrifice",
+              "score": 0.0471,
+              "relevance": 0.0471,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "与《Inception》同属真人电影，均涉及「记忆与梦境」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm102337",
+              "title": "A Nightmare on Elm Street",
+              "score": 0.046,
+              "relevance": 0.046,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "与《Inception》同属真人电影，均涉及「记忆与梦境」和「惊悚」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "meta",
+                  "label": "年代相近",
+                  "detail": "上映/首播年份相近（2010 与 2010）",
+                  "weight": 0.35,
+                  "source_field": "year"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts112733",
+              "title": "Bard of Blood",
+              "score": 0.0394,
+              "relevance": 0.0394,
+              "category": "真人剧集",
+              "rank": 1,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "espionage",
+                  "detail": "两部作品的简介都提到「espionage」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人剧集",
+                  "detail": "当前作品为真人电影，推荐作品为真人剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts22337",
+              "title": "NCIS",
+              "score": 0.0369,
+              "relevance": 0.0369,
+              "category": "真人剧集",
+              "rank": 2,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "espionage",
+                  "detail": "两部作品的简介都提到「espionage」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人剧集",
+                  "detail": "当前作品为真人电影，推荐作品为真人剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts12787",
+              "title": "Code Geass: Lelouch of the Rebellion",
+              "score": 0.0364,
+              "relevance": 0.0364,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「记忆与梦境」和「动作」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm1065041",
+              "title": "The Seven Deadly Sins: Cursed by Light",
+              "score": 0.0363,
+              "relevance": 0.0363,
+              "category": "动画电影",
+              "rank": 4,
+              "reason": "两部作品均涉及「动作」，但推荐作品采用动画电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "regain",
+                  "detail": "两部作品的简介都提到「regain」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画电影",
+                  "detail": "当前作品为真人电影，推荐作品为动画电影；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts20429",
+              "title": "Sword Art Online",
+              "score": 0.036,
+              "relevance": 0.036,
+              "category": "动画剧集",
+              "rank": 5,
+              "reason": "两部作品均涉及「记忆与梦境」和「动作」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        }
+      },
+      "vector": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm979688",
+              "title": "Homunculus",
+              "score": 0.1838,
+              "relevance": 0.1838,
+              "category": "真人电影",
+              "rank": 1,
+              "reason": "与《Inception》同属真人电影，均涉及「记忆与梦境」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "subconscious",
+                  "detail": "关键词都包含「subconscious」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "subconsciou",
+                  "detail": "两部作品的简介都提到「subconsciou」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm440678",
+              "title": "Revenger",
+              "score": 0.178,
+              "relevance": 0.178,
+              "category": "真人电影",
+              "rank": 2,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "infiltrat",
+                  "detail": "两部作品的简介都提到「infiltrat」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm205870",
+              "title": "Message from the King",
+              "score": 0.1505,
+              "relevance": 0.1505,
+              "category": "真人电影",
+              "rank": 3,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "infiltrat",
+                  "detail": "两部作品的简介都提到「infiltrat」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm922532",
+              "title": "Freaks – You're One of Us",
+              "score": 0.1117,
+              "relevance": 0.1117,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm420745",
+              "title": "How It Ends",
+              "score": 0.1061,
+              "relevance": 0.1061,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts83561",
+              "title": "Immortals",
+              "score": 0.1345,
+              "relevance": 0.1345,
+              "category": "真人剧集",
+              "rank": 1,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts288744",
+              "title": "The Sound of Magic",
+              "score": 0.114,
+              "relevance": 0.114,
+              "category": "真人剧集",
+              "rank": 2,
+              "reason": "两部作品均涉及「科幻」和「音乐」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人剧集",
+                  "detail": "当前作品为真人电影，推荐作品为真人剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                },
+                {
+                  "type": "score",
+                  "label": "评分 7.6",
+                  "detail": "JustWatch / Victor Soeiro评分 7.6/10",
+                  "weight": 0.2,
+                  "source_field": "ratings"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts80519",
+              "title": "Spy Kids: Mission Critical",
+              "score": 0.1121,
+              "relevance": 0.1121,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts121176",
+              "title": "DreamWorks Shrek's Swamp Stories",
+              "score": 0.1115,
+              "relevance": 0.1115,
+              "category": "动画剧集",
+              "rank": 4,
+              "reason": "两部作品均涉及「科幻」和「音乐」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画剧集",
+                  "detail": "当前作品为真人电影，推荐作品为动画剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                },
+                {
+                  "type": "meta",
+                  "label": "年代相近",
+                  "detail": "上映/首播年份相近（2010 与 2010）",
+                  "weight": 0.35,
+                  "source_field": "year"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts22489",
+              "title": "Goosebumps",
+              "score": 0.1093,
+              "relevance": 0.1093,
+              "category": "真人剧集",
+              "rank": 5,
+              "reason": "两部作品均涉及「惊悚」和「科幻」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人剧集",
+                  "detail": "当前作品为真人电影，推荐作品为真人剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        }
+      },
+      "diverse": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm979688",
+              "title": "Homunculus",
+              "score": 0.7,
+              "relevance": 0.1838,
+              "category": "真人电影",
+              "rank": 1,
+              "reason": "与《Inception》同属真人电影，均涉及「记忆与梦境」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "记忆与梦境",
+                  "detail": "两部作品都涉及「记忆与梦境」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "subconscious",
+                  "detail": "关键词都包含「subconscious」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "subconsciou",
+                  "detail": "两部作品的简介都提到「subconsciou」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 1.0
+            },
+            {
+              "work_id": "jw_tm440678",
+              "title": "Revenger",
+              "score": 0.649352,
+              "relevance": 0.178,
+              "category": "真人电影",
+              "rank": 2,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "infiltrat",
+                  "detail": "两部作品的简介都提到「infiltrat」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.939788
+            },
+            {
+              "work_id": "jw_tm205870",
+              "title": "Message from the King",
+              "score": 0.436637,
+              "relevance": 0.1505,
+              "category": "真人电影",
+              "rank": 3,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "infiltrat",
+                  "detail": "两部作品的简介都提到「infiltrat」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.745718
+            },
+            {
+              "work_id": "jw_tm922532",
+              "title": "Freaks – You're One of Us",
+              "score": 0.24195,
+              "relevance": 0.1117,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.823354
+            },
+            {
+              "work_id": "jw_tm420745",
+              "title": "How It Ends",
+              "score": 0.174861,
+              "relevance": 0.1061,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "与《Inception》同属真人电影，均涉及「动作」和「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.704592
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts83561",
+              "title": "Immortals",
+              "score": 0.7,
+              "relevance": 0.1345,
+              "category": "真人剧集",
+              "rank": 1,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 1.0
+            },
+            {
+              "work_id": "jw_ts288744",
+              "title": "The Sound of Magic",
+              "score": 0.413166,
+              "relevance": 0.114,
+              "category": "真人剧集",
+              "rank": 2,
+              "reason": "两部作品均涉及「科幻」和「音乐」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人剧集",
+                  "detail": "当前作品为真人电影，推荐作品为真人剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                },
+                {
+                  "type": "score",
+                  "label": "评分 7.6",
+                  "detail": "JustWatch / Victor Soeiro评分 7.6/10",
+                  "weight": 0.2,
+                  "source_field": "ratings"
+                }
+              ],
+              "diversity_gain": 0.75253
+            },
+            {
+              "work_id": "jw_ts80519",
+              "title": "Spy Kids: Mission Critical",
+              "score": 0.404843,
+              "relevance": 0.1121,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.790465
+            },
+            {
+              "work_id": "jw_ts121176",
+              "title": "DreamWorks Shrek's Swamp Stories",
+              "score": 0.402332,
+              "relevance": 0.1115,
+              "category": "动画剧集",
+              "rank": 4,
+              "reason": "两部作品均涉及「科幻」和「音乐」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "科幻",
+                  "detail": "内容类型都属于「科幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画剧集",
+                  "detail": "当前作品为真人电影，推荐作品为动画剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                },
+                {
+                  "type": "meta",
+                  "label": "年代相近",
+                  "detail": "上映/首播年份相近（2010 与 2010）",
+                  "weight": 0.35,
+                  "source_field": "year"
+                }
+              ],
+              "diversity_gain": 0.802836
+            },
+            {
+              "work_id": "jw_tm319224",
+              "title": "The Loud House Movie",
+              "score": 0.239595,
+              "relevance": 0.0969,
+              "category": "动画电影",
+              "rank": 5,
+              "reason": "两部作品均涉及「动作」和「惊悚」，但推荐作品采用动画电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "音乐",
+                  "detail": "内容类型都属于「音乐」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画电影",
+                  "detail": "当前作品为真人电影，推荐作品为动画电影；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.765071
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "work_id": "jw_ts4",
+    "title": "Breaking Bad",
+    "category": "真人剧集",
+    "strategies": {
+      "baseline": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts57464",
+              "title": "Life Sentence",
+              "score": 0.1103,
+              "relevance": 0.1103,
+              "category": "真人剧集",
+              "rank": 1,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「剧情」。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts82419",
+              "title": "Zac & Mia",
+              "score": 0.1077,
+              "relevance": 0.1077,
+              "category": "真人剧集",
+              "rank": 2,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「剧情」。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts297675",
+              "title": "Sexy Beasts",
+              "score": 0.0717,
+              "relevance": 0.0717,
+              "category": "真人剧集",
+              "rank": 3,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「chemistry」。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "chemistry",
+                  "detail": "关键词都包含「chemistry」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "chemistry",
+                  "detail": "两部作品的简介都提到「chemistry」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts28516",
+              "title": "Okupas",
+              "score": 0.0603,
+              "relevance": 0.0603,
+              "category": "真人剧集",
+              "rank": 4,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "犯罪",
+                  "detail": "内容类型都属于「犯罪」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts83071",
+              "title": "Afflicted",
+              "score": 0.0589,
+              "relevance": 0.0589,
+              "category": "真人剧集",
+              "rank": 5,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「惊悚」。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cost",
+                  "detail": "两部作品的简介都提到「cost」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "diagnos",
+                  "detail": "两部作品的简介都提到「diagnos」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm455568",
+              "title": "Paddleton",
+              "score": 0.1387,
+              "relevance": 0.1387,
+              "category": "真人电影",
+              "rank": 1,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "diagnos",
+                  "detail": "两部作品的简介都提到「diagnos」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm300615",
+              "title": "Mudbound",
+              "score": 0.1134,
+              "relevance": 0.1134,
+              "category": "真人电影",
+              "rank": 2,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "unrelenting",
+                  "detail": "关键词都包含「unrelenting」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "unrelent",
+                  "detail": "两部作品的简介都提到「unrelent」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为真人剧集，推荐作品为真人电影；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts271604",
+              "title": "Blue Period",
+              "score": 0.113,
+              "relevance": 0.113,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "unrelenting",
+                  "detail": "关键词都包含「unrelenting」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "unrelent",
+                  "detail": "两部作品的简介都提到「unrelent」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画剧集",
+                  "detail": "当前作品为真人剧集，推荐作品为动画剧集；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm31564",
+              "title": "Linewatch",
+              "score": 0.0659,
+              "relevance": 0.0659,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "两部作品均涉及「家庭关系」和「犯罪与正义」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm845532",
+              "title": "Mucho Mucho Amor: The Legend of Walter Mercado",
+              "score": 0.0624,
+              "relevance": 0.0624,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "两部作品均涉及「walter」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "walter",
+                  "detail": "关键词都包含「walter」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "walter",
+                  "detail": "两部作品的简介都提到「walter」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为真人剧集，推荐作品为真人电影；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        }
+      },
+      "vector": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts328194",
+              "title": "My Name",
+              "score": 0.1351,
+              "relevance": 0.1351,
+              "category": "真人剧集",
+              "rank": 1,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「家庭关系」和「悬疑推理」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts57464",
+              "title": "Life Sentence",
+              "score": 0.1207,
+              "relevance": 0.1207,
+              "category": "真人剧集",
+              "rank": 2,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「剧情」。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts58133",
+              "title": "Manhunt",
+              "score": 0.118,
+              "relevance": 0.118,
+              "category": "真人剧集",
+              "rank": 3,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts84799",
+              "title": "Victim Number 8",
+              "score": 0.1134,
+              "relevance": 0.1134,
+              "category": "真人剧集",
+              "rank": 4,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts1464",
+              "title": "The Cartel",
+              "score": 0.1103,
+              "relevance": 0.1103,
+              "category": "真人剧集",
+              "rank": 5,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「犯罪与正义」和「剧情」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "犯罪",
+                  "detail": "内容类型都属于「犯罪」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm455568",
+              "title": "Paddleton",
+              "score": 0.1454,
+              "relevance": 0.1454,
+              "category": "真人电影",
+              "rank": 1,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "diagnos",
+                  "detail": "两部作品的简介都提到「diagnos」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm300615",
+              "title": "Mudbound",
+              "score": 0.1305,
+              "relevance": 0.1305,
+              "category": "真人电影",
+              "rank": 2,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "unrelenting",
+                  "detail": "关键词都包含「unrelenting」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "unrelent",
+                  "detail": "两部作品的简介都提到「unrelent」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为真人剧集，推荐作品为真人电影；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts271604",
+              "title": "Blue Period",
+              "score": 0.1291,
+              "relevance": 0.1291,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "unrelenting",
+                  "detail": "关键词都包含「unrelenting」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "unrelent",
+                  "detail": "两部作品的简介都提到「unrelent」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画剧集",
+                  "detail": "当前作品为真人剧集，推荐作品为动画剧集；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm275437",
+              "title": "Coin Heist",
+              "score": 0.1151,
+              "relevance": 0.1151,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "两部作品均涉及「家庭关系」和「犯罪与正义」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm501222",
+              "title": "Twin Murders: The Silence of the White City",
+              "score": 0.1122,
+              "relevance": 0.1122,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "两部作品均涉及「犯罪与正义」和「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "犯罪",
+                  "detail": "内容类型都属于「犯罪」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        }
+      },
+      "diverse": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts328194",
+              "title": "My Name",
+              "score": 0.7,
+              "relevance": 0.1351,
+              "category": "真人剧集",
+              "rank": 1,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「家庭关系」和「悬疑推理」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 1.0
+            },
+            {
+              "work_id": "jw_ts57464",
+              "title": "Life Sentence",
+              "score": 0.524732,
+              "relevance": 0.1207,
+              "category": "真人剧集",
+              "rank": 2,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「剧情」。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "meta",
+                  "label": "同地区",
+                  "detail": "均来自美国",
+                  "weight": 0.3,
+                  "source_field": "region"
+                }
+              ],
+              "diversity_gain": 0.941594
+            },
+            {
+              "work_id": "jw_ts58133",
+              "title": "Manhunt",
+              "score": 0.427183,
+              "relevance": 0.118,
+              "category": "真人剧集",
+              "rank": 3,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.715025
+            },
+            {
+              "work_id": "jw_ts84799",
+              "title": "Victim Number 8",
+              "score": 0.380306,
+              "relevance": 0.1134,
+              "category": "真人剧集",
+              "rank": 4,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「悬疑推理」和「犯罪与正义」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "悬疑推理",
+                  "detail": "两部作品都涉及「悬疑推理」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.726737
+            },
+            {
+              "work_id": "jw_ts1464",
+              "title": "The Cartel",
+              "score": 0.338138,
+              "relevance": 0.1103,
+              "category": "真人剧集",
+              "rank": 5,
+              "reason": "与《Breaking Bad》同属真人剧集，均涉及「犯罪与正义」和「剧情」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "犯罪",
+                  "detail": "内容类型都属于「犯罪」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.699375
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm455568",
+              "title": "Paddleton",
+              "score": 0.7,
+              "relevance": 0.1454,
+              "category": "真人电影",
+              "rank": 1,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "cancer",
+                  "detail": "关键词都包含「cancer」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "cancer",
+                  "detail": "两部作品的简介都提到「cancer」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "diagnos",
+                  "detail": "两部作品的简介都提到「diagnos」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 1.0
+            },
+            {
+              "work_id": "jw_tm300615",
+              "title": "Mudbound",
+              "score": 0.521837,
+              "relevance": 0.1305,
+              "category": "真人电影",
+              "rank": 2,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "unrelenting",
+                  "detail": "关键词都包含「unrelenting」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "unrelent",
+                  "detail": "两部作品的简介都提到「unrelent」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为真人剧集，推荐作品为真人电影；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.912187
+            },
+            {
+              "work_id": "jw_ts271604",
+              "title": "Blue Period",
+              "score": 0.468784,
+              "relevance": 0.1291,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「剧情」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "unrelenting",
+                  "detail": "关键词都包含「unrelenting」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "unrelent",
+                  "detail": "两部作品的简介都提到「unrelent」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画剧集",
+                  "detail": "当前作品为真人剧集，推荐作品为动画剧集；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.782894
+            },
+            {
+              "work_id": "jw_tm275437",
+              "title": "Coin Heist",
+              "score": 0.02268,
+              "relevance": 0.1151,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "两部作品均涉及「家庭关系」和「犯罪与正义」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.938045
+            },
+            {
+              "work_id": "jw_tm501222",
+              "title": "Twin Murders: The Silence of the White City",
+              "score": -0.037335,
+              "relevance": 0.1122,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "两部作品均涉及「犯罪与正义」和「剧情」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "犯罪与正义",
+                  "detail": "两部作品都涉及「犯罪与正义」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "剧情",
+                  "detail": "内容类型都属于「剧情」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "惊悚",
+                  "detail": "内容类型都属于「惊悚」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "犯罪",
+                  "detail": "内容类型都属于「犯罪」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.836491
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "work_id": "jw_tm134967",
+    "title": "How to Train Your Dragon 2",
+    "category": "动画电影",
+    "strategies": {
+      "baseline": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm917325",
+              "title": "Dragons: Rescue Riders: Secrets of the Songwing",
+              "score": 0.1171,
+              "relevance": 0.1171,
+              "category": "动画电影",
+              "rank": 1,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm1000296",
+              "title": "New Gods: Nezha Reborn",
+              "score": 0.0917,
+              "relevance": 0.0917,
+              "category": "动画电影",
+              "rank": 2,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「动作」和「奇幻」。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "dragon",
+                  "detail": "两部作品的简介都提到「dragon」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm518467",
+              "title": "Dragon Rider",
+              "score": 0.0513,
+              "relevance": 0.0513,
+              "category": "动画电影",
+              "rank": 3,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm878995",
+              "title": "Dragons: Rescue Riders: Hunt for the Golden Dragon",
+              "score": 0.0508,
+              "relevance": 0.0508,
+              "category": "动画电影",
+              "rank": 4,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm460829",
+              "title": "Children of the Sea",
+              "score": 0.0495,
+              "relevance": 0.0495,
+              "category": "动画电影",
+              "rank": 5,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "家庭",
+                  "detail": "内容类型都属于「家庭」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts79799",
+              "title": "Dragons: Race to the Edge",
+              "score": 0.3568,
+              "relevance": 0.3568,
+              "category": "动画剧集",
+              "rank": 1,
+              "reason": "两部作品均涉及「家庭关系」和「探险发现」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "探险发现",
+                  "detail": "两部作品都涉及「探险发现」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "hiccup",
+                  "detail": "关键词都包含「hiccup」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "toothless",
+                  "detail": "关键词都包含「toothless」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts98110",
+              "title": "Dreamworks How to Train Your Dragon Legends",
+              "score": 0.2151,
+              "relevance": 0.2151,
+              "category": "动画剧集",
+              "rank": 2,
+              "reason": "两部作品均涉及「dragons」和「hiccup」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "hiccup",
+                  "detail": "关键词都包含「hiccup」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "dragon",
+                  "detail": "两部作品的简介都提到「dragon」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "hiccup",
+                  "detail": "两部作品的简介都提到「hiccup」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts218500",
+              "title": "Dragons: Rescue Riders",
+              "score": 0.114,
+              "relevance": 0.114,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「家庭关系」和「动作」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts218890",
+              "title": "Drifting Dragons",
+              "score": 0.0948,
+              "relevance": 0.0948,
+              "category": "动画剧集",
+              "rank": 4,
+              "reason": "两部作品均涉及「动作」和「奇幻」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "dragon",
+                  "detail": "两部作品的简介都提到「dragon」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm1109843",
+              "title": "Meenakshi Sundareshwar",
+              "score": 0.0635,
+              "relevance": 0.0635,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "两部作品均涉及「喜剧」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "hiccup",
+                  "detail": "两部作品的简介都提到「hiccup」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为动画电影，推荐作品为真人电影；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        }
+      },
+      "vector": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm878995",
+              "title": "Dragons: Rescue Riders: Hunt for the Golden Dragon",
+              "score": 0.4054,
+              "relevance": 0.4054,
+              "category": "动画电影",
+              "rank": 1,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm518467",
+              "title": "Dragon Rider",
+              "score": 0.3187,
+              "relevance": 0.3187,
+              "category": "动画电影",
+              "rank": 2,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm917325",
+              "title": "Dragons: Rescue Riders: Secrets of the Songwing",
+              "score": 0.3007,
+              "relevance": 0.3007,
+              "category": "动画电影",
+              "rank": 3,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm434625",
+              "title": "Wish Dragon",
+              "score": 0.2513,
+              "relevance": 0.2513,
+              "category": "动画电影",
+              "rank": 4,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「喜剧」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "家庭",
+                  "detail": "内容类型都属于「家庭」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_tm171885",
+              "title": "Kung Fu Panda 2",
+              "score": 0.16,
+              "relevance": 0.16,
+              "category": "动画电影",
+              "rank": 5,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts79799",
+              "title": "Dragons: Race to the Edge",
+              "score": 0.6905,
+              "relevance": 0.6905,
+              "category": "动画剧集",
+              "rank": 1,
+              "reason": "两部作品均涉及「家庭关系」和「探险发现」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "探险发现",
+                  "detail": "两部作品都涉及「探险发现」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "hiccup",
+                  "detail": "关键词都包含「hiccup」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "toothless",
+                  "detail": "关键词都包含「toothless」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts218500",
+              "title": "Dragons: Rescue Riders",
+              "score": 0.3426,
+              "relevance": 0.3426,
+              "category": "动画剧集",
+              "rank": 2,
+              "reason": "两部作品均涉及「家庭关系」和「动作」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts98110",
+              "title": "Dreamworks How to Train Your Dragon Legends",
+              "score": 0.2665,
+              "relevance": 0.2665,
+              "category": "动画剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「dragons」和「hiccup」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "hiccup",
+                  "detail": "关键词都包含「hiccup」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "dragon",
+                  "detail": "两部作品的简介都提到「dragon」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "hiccup",
+                  "detail": "两部作品的简介都提到「hiccup」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts82597",
+              "title": "The Dragon Prince",
+              "score": 0.1853,
+              "relevance": 0.1853,
+              "category": "动画剧集",
+              "rank": 4,
+              "reason": "两部作品均涉及「家庭关系」和「探险发现」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "探险发现",
+                  "detail": "两部作品都涉及「探险发现」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.0
+            },
+            {
+              "work_id": "jw_ts273100",
+              "title": "DOTA: Dragon's Blood",
+              "score": 0.1827,
+              "relevance": 0.1827,
+              "category": "动画剧集",
+              "rank": 5,
+              "reason": "两部作品均涉及「动作」和「奇幻」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "dragon",
+                  "detail": "两部作品的简介都提到「dragon」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "动画剧集",
+                  "detail": "当前作品为动画电影，推荐作品为动画剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.0
+            }
+          ]
+        }
+      },
+      "diverse": {
+        "same": {
+          "rule": "同类 = 作品形态 + 表现形式 均相同（组合类别一致）",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_tm878995",
+              "title": "Dragons: Rescue Riders: Hunt for the Golden Dragon",
+              "score": 0.7,
+              "relevance": 0.4054,
+              "category": "动画电影",
+              "rank": 1,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 1.0
+            },
+            {
+              "work_id": "jw_tm518467",
+              "title": "Dragon Rider",
+              "score": 0.415546,
+              "relevance": 0.3187,
+              "category": "动画电影",
+              "rank": 2,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.632975
+            },
+            {
+              "work_id": "jw_tm434625",
+              "title": "Wish Dragon",
+              "score": 0.304736,
+              "relevance": 0.2513,
+              "category": "动画电影",
+              "rank": 3,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「喜剧」。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "家庭",
+                  "detail": "内容类型都属于「家庭」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.715395
+            },
+            {
+              "work_id": "jw_tm171885",
+              "title": "Kung Fu Panda 2",
+              "score": 0.125316,
+              "relevance": 0.16,
+              "category": "动画电影",
+              "rank": 4,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.729317
+            },
+            {
+              "work_id": "jw_tm466832",
+              "title": "Dragon Quest: Your Story",
+              "score": 0.083448,
+              "relevance": 0.1476,
+              "category": "动画电影",
+              "rank": 5,
+              "reason": "与《How to Train Your Dragon 2》同属动画电影，均涉及「家庭关系」和「动作」；年代相近。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                }
+              ],
+              "diversity_gain": 0.672874
+            }
+          ]
+        },
+        "cross": {
+          "rule": "跨类 = 组合类别不同；按主题/内容关联度排序",
+          "count": 5,
+          "items": [
+            {
+              "work_id": "jw_ts79799",
+              "title": "Dragons: Race to the Edge",
+              "score": 0.7,
+              "relevance": 0.6905,
+              "category": "动画剧集",
+              "rank": 1,
+              "reason": "两部作品均涉及「家庭关系」和「探险发现」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_concept",
+                  "label": "探险发现",
+                  "detail": "两部作品都涉及「探险发现」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "hiccup",
+                  "detail": "关键词都包含「hiccup」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "toothless",
+                  "detail": "关键词都包含「toothless」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                }
+              ],
+              "diversity_gain": 1.0
+            },
+            {
+              "work_id": "jw_ts98110",
+              "title": "Dreamworks How to Train Your Dragon Legends",
+              "score": 0.157139,
+              "relevance": 0.2665,
+              "category": "动画剧集",
+              "rank": 2,
+              "reason": "两部作品均涉及「dragons」和「hiccup」，但推荐作品采用动画剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_keyword",
+                  "label": "dragons",
+                  "detail": "关键词都包含「dragons」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_keyword",
+                  "label": "hiccup",
+                  "detail": "关键词都包含「hiccup」",
+                  "weight": 0.85,
+                  "source_field": "keywords"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "dragon",
+                  "detail": "两部作品的简介都提到「dragon」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "hiccup",
+                  "detail": "两部作品的简介都提到「hiccup」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                }
+              ],
+              "diversity_gain": 0.856569
+            },
+            {
+              "work_id": "jw_ts310628",
+              "title": "MaveriX",
+              "score": 0.027011,
+              "relevance": 0.1714,
+              "category": "真人剧集",
+              "rank": 3,
+              "reason": "两部作品均涉及「家庭关系」和「动作」，但推荐作品采用真人剧集形式。",
+              "evidence": [
+                {
+                  "type": "shared_concept",
+                  "label": "家庭关系",
+                  "detail": "两部作品都涉及「家庭关系」主题",
+                  "weight": 0.95,
+                  "source_field": "synopsis/genres/keywords（概念词典映射）"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "家庭",
+                  "detail": "内容类型都属于「家庭」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人剧集",
+                  "detail": "当前作品为动画电影，推荐作品为真人剧集；形态与表现形式均不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.796503
+            },
+            {
+              "work_id": "jw_tm134516",
+              "title": "Crouching Tiger, Hidden Dragon: Sword of Destiny",
+              "score": 0.021209,
+              "relevance": 0.1686,
+              "category": "真人电影",
+              "rank": 4,
+              "reason": "两部作品均涉及「动作」和「奇幻」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "动作",
+                  "detail": "内容类型都属于「动作」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_genre",
+                  "label": "奇幻",
+                  "detail": "内容类型都属于「奇幻」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为动画电影，推荐作品为真人电影；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                },
+                {
+                  "type": "meta",
+                  "label": "年代相近",
+                  "detail": "上映/首播年份相近（2014 与 2016）",
+                  "weight": 0.35,
+                  "source_field": "year"
+                }
+              ],
+              "diversity_gain": 0.788167
+            },
+            {
+              "work_id": "jw_tm1109843",
+              "title": "Meenakshi Sundareshwar",
+              "score": 0.003139,
+              "relevance": 0.1226,
+              "category": "真人电影",
+              "rank": 5,
+              "reason": "两部作品均涉及「喜剧」，但推荐作品采用真人电影形式。",
+              "evidence": [
+                {
+                  "type": "shared_genre",
+                  "label": "喜剧",
+                  "detail": "内容类型都属于「喜剧」",
+                  "weight": 0.8,
+                  "source_field": "genres"
+                },
+                {
+                  "type": "shared_synopsis_term",
+                  "label": "hiccup",
+                  "detail": "两部作品的简介都提到「hiccup」",
+                  "weight": 0.6,
+                  "source_field": "synopsis"
+                },
+                {
+                  "type": "category_shift",
+                  "label": "真人电影",
+                  "detail": "当前作品为动画电影，推荐作品为真人电影；作品形态相同，表现形式不同",
+                  "weight": 0.55,
+                  "source_field": "form,presentation"
+                }
+              ],
+              "diversity_gain": 0.908689
+            }
+          ]
+        }
+      }
+    }
+  }
+]

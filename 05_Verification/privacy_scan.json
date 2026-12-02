@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "original_credentials_checked": 22,
+  "matched_files": 0,
+  "database_files_included": 0,
+  "scope": "Known original admin, QA and 20 invitation strings scanned in every packaged file; no real SQLite DB included."
+}

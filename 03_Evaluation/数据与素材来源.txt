@@ -1,0 +1,7 @@
+数据、素材与复现口径
+主数据：Victor Soeiro发布的Netflix TV Shows and Movies历史快照（JustWatch资料，含IMDb/TMDB历史评分）。原始公开快照titles.csv/credits.csv保存在01_Source/data-preparation/source.zip；来源发布页：https://www.kaggle.com/datasets/victorsoeiro/netflix-tv-shows-and-movies 。本项目不是IMDb、豆瓣或Netflix官方产品。
+图片：3927张本地缓存海报。逐作品来源与匹配信息见01_Source/web/display_metadata.json及provenance中海报匹配报告，网页提供来源链接；没有可靠图片的73条保留文字封面。图片为第三方作品素材，不声明原创或重新授权。
+译文：4000部中文介绍含Google Translate机器翻译与少量Codex辅助译写，保留来源英文/哈希与暂译标记，未逐句人工事实审校；中文资料不进入V1原始特征。数字或简写等片名可能保持原名。
+代码：当前核心运行依赖Python标准库和原生浏览器；可选页面逻辑测试使用jsdom 31.0.1。可选模型/分词依赖见01_Source/backend/requirements.txt；本提交默认不启用。
+研究：匿名20人CSV来自实际测试导出；QA、单元测试、Worker模拟都不是新增真人数据。课程版仅替换演练访问凭据，规范化展示内容摘要一致。
+素材、数据与代码均保留各自来源；本压缩包用于本课程项目归档，不把第三方海报/简介声明为本组著作。

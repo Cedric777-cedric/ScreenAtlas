@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "tests": [
+    "slider disabled for similarity-only methods",
+    "one-click exploration activation",
+    "diverse exploration endpoints change displayed cross recommendations",
+    "bilingual exploration help",
+    "main language toggle",
+    "Chinese and original titles",
+    "static posters without duplicate hover overlays",
+    "ten study poster images",
+    "all ten recommendation cards",
+    "Chinese synopsis and English original",
+    "filter API values unchanged",
+    "study option wording",
+    "study labels in English",
+    "ratings and discovery choices preserved",
+    "no page script errors"
+  ],
+  "method": "jsdom page-logic checks; not a real-browser visual test"
+}

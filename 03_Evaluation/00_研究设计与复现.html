@@ -1,0 +1,19 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>V1研究设计与复现</title><style>body{font:17px/1.85 system-ui,"Microsoft YaHei";max-width:1050px;margin:36px auto;padding:24px;background:#0d151d;color:#edf3ef}h1,h2,a{color:#b8e2c5}pre{white-space:pre-wrap;font:inherit;background:#16232c;padding:24px;border-radius:14px}a{overflow-wrap:anywhere}li{margin:12px 0}.notice{background:#463720;padding:20px;border-radius:12px}small{color:#acb9bf}@media print{body{background:white;color:#14272c}pre{background:white}h1,h2,a{color:#143e32}}</style><h1>V1研究设计与复现</h1><pre>V1真实研究与复现说明
+数据为用户提供的20人CSV副本，不含姓名、账号、邀请链接或管理员码。匿名P01–P20是研究编号；不是对参与者身份的独立核实。
+设计：四起点各5人，三方案、两栏每栏5作品，每人6条评价；120行、600次展示。算法顺序固定冻结且全局近似平衡，每位置每方案6或7次，不冒称独立随机分配。
+relevance/diversity为1–5分；discovered_ids是此前不了解、读简介后愿意尝试的勾选。发现意愿不是实际长期观看行为。
+source_sha256与CSV字节匹配；feedback_report.py按匿名ID、列表、栏目、展示ID顺序、方法映射、勾选及评分逐条验证120行。
+
+在01_Source目录运行：
+  python feedback_report.py
+  python verify_project.py
+输出分别为provenance/feedback_v1_20261127/verified_analysis.json与project_verification.json；网页结果在web/study-results.html。
+03_Evaluation中的独立副本仅供阅览，复算脚本使用01_Source内的相同CSV。
+
+跨类：baseline相关性2.60/多样性3.15/发现31%；vector 2.20/3.25/29%；diverse 2.15/3.35/18%。
+同类：baseline 2.40/2.90/32%；vector 2.60/2.65/32%；diverse 2.70/2.75/24%。每组20条评价、100次作品展示。
+同人同栏三方案两两共120对列表，平均共享作品数/5=52.5%，20对同集合，15对同顺序。保留不利结果，不宣称多样性方案全面胜出。
+限制：便利样本20人，每起点5人；同人6行非独立样本；重复阅读、语言与顺序影响无法完全排除；未开展V2新盲测、未测长期欣赏宽度。
+
+归档演练：正式凭据已移除，推荐/评分没有被改写。study内COURSE_REPLAY凭据仅用于本机问卷演练，启动新空库；不代表新采集数据，不包含原数据库回执。研究内容按匿名ID规范化的摘要见course_archive_provenance.json，可证明更换token前后展示及映射一致。
+</pre></html>

@@ -1,0 +1,37 @@
+{
+  "target": 20,
+  "original_participants_preserved": 12,
+  "new_participants": 8,
+  "original_frozen_participants_sha256": "dc2bafc410f34ee9652fe60d984fc962b396796f8f6c602b7bf9d0ebaf41335c",
+  "original_tokens_sha256": "34eec9b7ec4efc72b8ff75f13c2aad75d78abb26f7f482c307801aaa27d5de23",
+  "seeds": {
+    "jw_tm92641": 5,
+    "jw_ts4": 5,
+    "jw_tm134967": 5,
+    "jw_ts3371": 5
+  },
+  "position_counts": {
+    "1": {
+      "vector": 7,
+      "baseline": 7,
+      "diverse": 6
+    },
+    "2": {
+      "baseline": 6,
+      "diverse": 7,
+      "vector": 7
+    },
+    "3": {
+      "diverse": 7,
+      "vector": 6,
+      "baseline": 7
+    }
+  },
+  "note": "20 is not divisible by 3. Each method occurs 6 or 7 times in each position; each seed has five distinct orders and at most two occurrences of a method in any position.",
+  "formal_results_created": 0,
+  "credential_scope": "Course replay only; digest baselines refer to sanitized archive fixtures, not retained live secrets.",
+  "historical_original_digest_evidence": {
+    "original_frozen_participants_sha256": "c0e6ddd148aac4278a57397c7f24b6a023bc42e4cdd1d3ffaf74eddc1d884625",
+    "original_tokens_sha256": "ad7cc63183be7b949a729e44dcccaa0a471631001a5561c475e65a3af0b36dec"
+  }
+}

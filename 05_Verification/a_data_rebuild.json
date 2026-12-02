@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "original_snapshot_sha256": "f1463cbfb3c6ed79bbbe86e89fbc508c6e0417a53ddb10822b229fe41dea94b3",
+  "rebuilt_records": 4000,
+  "all_business_fields_match_original_A": true,
+  "retrieved_at_excluded_reason": "A derives this field from archive modification time; extraction software may alter it.",
+  "integration_changes": {
+    "jw_ts11188": [
+      "medium",
+      "category",
+      "genres"
+    ]
+  },
+  "integration_correction": "The Flash animation -> live action; documented separately."
+}
